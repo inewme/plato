@@ -1,0 +1,54 @@
+[{"stream_name":"stdout","time":10.781672726,"data":"shape: (356213, 17)\n"}
+,{"stream_name":"stdout","time":10.781742683000001,"data":"columns: ['index', 'age', 'batch', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_counts', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'louvain', 'leiden']\n"}
+,{"stream_name":"stdout","time":10.781750812,"data":"resolved columns: method subtissue mouse.id sex age cell_ontology_class\n"}
+,{"stream_name":"stdout","time":10.848549204,"data":"method levels: ['droplet', 'facs']\n"}
+,{"stream_name":"stdout","time":10.895721029,"data":"sex levels: ['female', 'male']\n"}
+,{"stream_name":"stdout","time":10.929954615,"data":"age levels: ['18m', '1m', '21m', '24m', '30m', '3m']\n"}
+,{"stream_name":"stdout","time":11.072149907,"data":"\n"}
+,{"stream_name":"stdout","time":11.072181464,"data":"== Liver coverage ==\n"}
+,{"stream_name":"stdout","time":11.080743594,"data":" method                  tissue age    sex  n_animals\n"}
+,{"stream_name":"stdout","time":11.080779098,"data":"droplet                   LIVER 30m   male          1\n"}
+,{"stream_name":"stdout","time":11.080784081,"data":"droplet       LIVER HEPATOCYTES 30m   male          1\n"}
+,{"stream_name":"stdout","time":11.080788104,"data":"droplet               LIVER-NPC  1m   male          1\n"}
+,{"stream_name":"stdout","time":11.080791632,"data":"droplet               LIVER_HEP 30m   male          1\n"}
+,{"stream_name":"stdout","time":11.08079527,"data":"droplet               LIVER_NPC 30m   male          1\n"}
+,{"stream_name":"stdout","time":11.080798919,"data":"   facs    Liver non-hepato/SCs 18m female          1\n"}
+,{"stream_name":"stdout","time":11.080802318,"data":"   facs    Liver non-hepato/SCs 18m   male          1\n"}
+,{"stream_name":"stdout","time":11.080806315,"data":"   facs Liver non-hepato/SCs_st 18m female          1\n"}
+,{"stream_name":"stdout","time":11.080810275,"data":"   facs Liver non-hepato/SCs_st 18m   male          1\n"}
+,{"stream_name":"stdout","time":11.085593383,"data":"\n"}
+,{"stream_name":"stdout","time":11.085626907,"data":"method=droplet: 37 tissues, ages=['18m', '1m', '21m', '24m', '30m', '3m']\n"}
+,{"stream_name":"stdout","time":11.085632255,"data":"\n"}
+,{"stream_name":"stdout","time":11.085635978,"data":"method=facs: 46 tissues, ages=['18m', '21m', '24m', '3m']\n"}
+,{"stream_name":"stdout","time":11.085640123,"data":"\n"}
+,{"stream_name":"stdout","time":11.085643908,"data":"== animals per method ==\n"}
+,{"stream_name":"stdout","time":11.135770929,"data":"method\n"}
+,{"stream_name":"stdout","time":11.135820395,"data":"droplet    23\n"}
+,{"stream_name":"stdout","time":11.135827861,"data":"facs       21\n"}
+,{"stream_name":"stdout","time":11.135833622,"data":"Name: mouse.id, dtype: int64\n"}
+,{"stream_name":"stdout","time":11.367251441,"data":"\n"}
+,{"stream_name":"stdout","time":11.367282742,"data":"== FACS animal x celltype cell counts (QC-2 预判) ==\n"}
+,{"stream_name":"stdout","time":11.370552618,"data":" count  mean  std  min  25%  50%  75%   90%   max  share_lt100  share_ge100\n"}
+,{"stream_name":"stdout","time":11.370583432,"data":"2618.0  35.5 62.6  1.0  3.0  9.0 37.0 101.0 416.0       0.8988       0.1012\n"}
+,{"stream_name":"stdout","time":11.37319176,"data":"\n"}
+,{"stream_name":"stdout","time":11.373283234,"data":"== Liver FACS celltype sample counts ==\n"}
+,{"stream_name":"stdout","time":11.391340032,"data":"     count  mean   std  min  25%   50%   75%    max\n"}
+,{"stream_name":"stdout","time":11.391374239,"data":"age                                                \n"}
+,{"stream_name":"stdout","time":11.391379972,"data":"18m   42.0  28.1  42.9  1.0  5.0  11.5  33.2  226.0\n"}
+,{"stream_name":"stdout","time":11.626656624,"data":"\n"}
+,{"stream_name":"stdout","time":11.626687087,"data":"== droplet cells per animal x tissue ==\n"}
+,{"stream_name":"stdout","time":11.628836411,"data":"count      81.0\n"}
+,{"stream_name":"stdout","time":11.628868412,"data":"mean     1260.3\n"}
+,{"stream_name":"stdout","time":11.628873799,"data":"std      1440.9\n"}
+,{"stream_name":"stdout","time":11.628878337,"data":"min         9.0\n"}
+,{"stream_name":"stdout","time":11.628882142,"data":"25%       399.0\n"}
+,{"stream_name":"stdout","time":11.628885944,"data":"50%       936.0\n"}
+,{"stream_name":"stdout","time":11.628889887,"data":"75%      1596.0\n"}
+,{"stream_name":"stdout","time":11.6288937,"data":"max      8014.0\n"}
+,{"stream_name":"stderr","time":14.981773657,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14.981822372,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15.403213168,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15.403247746,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":17.948152184,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19.479539901,"data":"[NbConvertApp] Writing 291219 bytes to __results__.html\n"}
+]

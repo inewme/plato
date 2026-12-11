@@ -1,0 +1,10 @@
+method,tissue,age,sex,n_animals
+droplet,LIVER,30m,male,1
+droplet,LIVER HEPATOCYTES,30m,male,1
+droplet,LIVER-NPC,1m,male,1
+droplet,LIVER_HEP,30m,male,1
+droplet,LIVER_NPC,30m,male,1
+facs,Liver non-hepato/SCs,18m,female,1
+facs,Liver non-hepato/SCs,18m,male,1
+facs,Liver non-hepato/SCs_st,18m,female,1
+facs,Liver non-hepato/SCs_st,18m,male,1

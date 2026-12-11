@@ -1,0 +1,194 @@
+method,tissue,age,sex,n_animals
+droplet,4Chambers,18m,male,1
+droplet,4Chambers,21m,female,2
+droplet,BAT+GAT+MAT,30m,male,1
+droplet,BLADDER,1m,male,1
+droplet,BM,1m,male,2
+droplet,BM,30m,male,1
+droplet,BM (NON-STC),30m,male,2
+droplet,Bat,18m,male,1
+droplet,"COLON - ""PROM Tm""",30m,male,1
+droplet,COLON PROXIMAL,30m,male,1
+droplet,COLON:P+D,30m,male,1
+droplet,Endocrine,18m,female,1
+droplet,Endocrine,18m,male,1
+droplet,Endocrine,21m,female,1
+droplet,Exocrine,18m,female,1
+droplet,Exocrine,18m,male,1
+droplet,Exocrine,21m,female,1
+droplet,Exocrine,24m,male,1
+droplet,Gat,18m,female,1
+droplet,Gat,18m,male,1
+droplet,HEART,1m,male,1
+droplet,HEART (ALL 4:4:4:1:1),30m,male,1
+droplet,HEART (ALL MINUS AORTA),30m,male,1
+droplet,HEART (LV+RV ONLY),30m,male,2
+droplet,HEPATOCYTES,1m,male,2
+droplet,Hepatocytes,18m,female,1
+droplet,Hepatocytes,21m,female,1
+droplet,Hepatocytes,24m,male,2
+droplet,KIDNEY,1m,male,2
+droplet,KIDNEY,30m,male,4
+droplet,LIVER,30m,male,1
+droplet,LIVER HEPATOCYTES,30m,male,1
+droplet,LIVER-NPC,1m,male,1
+droplet,LIVER_HEP,30m,male,1
+droplet,LIVER_NPC,30m,male,1
+droplet,LUNG,1m,male,2
+droplet,LUNG,30m,male,4
+droplet,MUSCLE,1m,male,2
+droplet,MUSCLE,30m,male,2
+droplet,Mat,18m,female,1
+droplet,Mat,18m,male,1
+droplet,Npc,18m,female,1
+droplet,Npc,21m,female,1
+droplet,PANCREAS,30m,male,3
+droplet,Pre-Sort,18m,female,2
+droplet,SCAT,30m,male,1
+droplet,SPLEEN,1m,male,1
+droplet,SPLEEN,30m,male,4
+droplet,Scat,18m,female,1
+droplet,Scat,18m,male,2
+droplet,Scat,21m,female,2
+droplet,TONGUE,1m,male,2
+droplet,Unstain,18m,male,1
+droplet,hepatocytes,3m,male,1
+droplet,immune-endo-depleted,3m,male,2
+facs,Anagen,24m,male,2
+facs,Anagen,3m,male,4
+facs,B-cells,18m,female,2
+facs,B-cells,18m,male,2
+facs,B-cells,24m,male,4
+facs,B-cells,3m,female,2
+facs,B-cells,3m,male,3
+facs,Cerebellum,24m,male,4
+facs,Cerebellum,3m,female,3
+facs,Cerebellum,3m,male,4
+facs,Cerebellum ,18m,female,2
+facs,Cerebellum ,18m,male,2
+facs,Cortex,24m,male,4
+facs,Cortex,3m,female,2
+facs,Cortex,3m,male,3
+facs,Cortex ,18m,female,2
+facs,Cortex ,18m,male,2
+facs,Distal,18m,female,2
+facs,Distal,18m,male,2
+facs,Distal,24m,male,4
+facs,Distal,3m,female,3
+facs,Distal,3m,male,3
+facs,ENDOMUCIN,18m,female,2
+facs,ENDOMUCIN,18m,male,1
+facs,EPCAM,18m,female,2
+facs,EPCAM,18m,male,2
+facs,EPCAM,24m,male,4
+facs,EPCAM,3m,female,2
+facs,Endocrine,18m,female,1
+facs,Endocrine,18m,male,1
+facs,Endocrine,24m,male,2
+facs,Endocrine,3m,female,2
+facs,Endocrine,3m,male,2
+facs,Endomucin,24m,male,4
+facs,Endomucin,3m,female,2
+facs,Endomucin ,18m,male,1
+facs,Epithelium,24m,male,4
+facs,Epithelium,3m,female,2
+facs,Exocrine,18m,female,1
+facs,Exocrine,18m,male,1
+facs,Exocrine,24m,male,2
+facs,Exocrine,3m,female,2
+facs,Exocrine,3m,male,2
+facs,Fat,18m,female,2
+facs,Fat,18m,male,2
+facs,Fat,24m,male,4
+facs,Fat,3m,female,3
+facs,Fat,3m,male,4
+facs,Flowthrough,24m,male,4
+facs,Flowthrough,3m,female,2
+facs,ForelimbandHindlimb,24m,male,4
+facs,ForelimbandHindlimb,3m,female,2
+facs,ForelimbandHindlimb,3m,male,4
+facs,Granulocytes,18m,female,2
+facs,Granulocytes,18m,male,2
+facs,Granulocytes,24m,male,4
+facs,Granulocytes,3m,female,2
+facs,Granulocytes,3m,male,3
+facs,Heart,18m,female,2
+facs,Heart,18m,male,2
+facs,Heart,24m,male,4
+facs,Heart,3m,female,2
+facs,Heart,3m,male,4
+facs,Hepatocytes,24m,male,2
+facs,Hepatocytes,3m,female,2
+facs,Hepatocytes,3m,male,2
+facs,Hippocampus,24m,male,4
+facs,Hippocampus,3m,female,3
+facs,Hippocampus,3m,male,4
+facs,Hippocampus ,18m,female,2
+facs,Hippocampus ,18m,male,2
+facs,KLS,18m,female,2
+facs,KLS,18m,male,1
+facs,KLS,24m,male,4
+facs,KLS,3m,female,2
+facs,KLS,3m,male,3
+facs,LA,18m,female,2
+facs,LA,18m,male,1
+facs,LA,24m,male,4
+facs,LA,3m,female,3
+facs,LA,3m,male,4
+facs,LA/RA,3m,female,1
+facs,LV,18m,female,1
+facs,LV,18m,male,1
+facs,LV,24m,male,4
+facs,LV,3m,female,3
+facs,LV,3m,male,4
+facs,Limb_Muscle,18m,male,1
+facs,Limb_Muscle,24m,male,3
+facs,Limb_Muscle,3m,female,2
+facs,Limb_Muscle,3m,male,2
+facs,Liver non-hepato/SCs,18m,female,1
+facs,Liver non-hepato/SCs,18m,male,1
+facs,Liver non-hepato/SCs_st,18m,female,1
+facs,Liver non-hepato/SCs_st,18m,male,1
+facs,Mammary_Gland,18m,female,2
+facs,Mammary_Gland,21m,female,3
+facs,Mammary_Gland,3m,female,4
+facs,Muscle Diaphragm,18m,female,2
+facs,Muscle forelimb and hindlimb,18m,female,2
+facs,Muscle forelimb and hindlimb,18m,male,1
+facs,Non-hepatocytes,24m,male,2
+facs,Non-hepatocytes,3m,male,2
+facs,Proximal,18m,female,2
+facs,Proximal,18m,male,2
+facs,Proximal,24m,male,4
+facs,Proximal,3m,female,3
+facs,Proximal,3m,male,4
+facs,RA,18m,female,2
+facs,RA,18m,male,1
+facs,RA,24m,male,4
+facs,RA,3m,female,3
+facs,RA,3m,male,4
+facs,RV,18m,female,2
+facs,RV,18m,male,1
+facs,RV,24m,male,4
+facs,RV,3m,female,2
+facs,RV,3m,male,4
+facs,Skin Anagen,18m,female,2
+facs,Striatum,24m,male,4
+facs,Striatum,3m,female,3
+facs,Striatum,3m,male,4
+facs,Striatum ,18m,female,2
+facs,Striatum ,18m,male,2
+facs,T cells,18m,female,2
+facs,T cells,18m,male,2
+facs,T-cells,24m,male,4
+facs,T-cells,3m,female,2
+facs,T-cells,3m,male,3
+facs,Telogen,3m,female,2
+facs,Telogen,3m,male,3
+facs,Thymus Epithelium,18m,female,2
+facs,Thymus Epithelium,18m,male,2
+facs,Thymus Flowthrough,18m,female,2
+facs,Thymus Flowthrough,18m,male,2
+facs,Unknown,3m,female,1
+facs,Unknown,3m,male,1
+facs,forelimb and hindlimb,18m,male,1

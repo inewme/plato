@@ -1,0 +1,43 @@
+subtissue,age,mouse.id,cell_ontology_class,n_cells
+Liver non-hepato/SCs,18m,18_46_F,B cell,69
+Liver non-hepato/SCs,18m,18_46_F,"CD4-positive, alpha-beta T cell",11
+Liver non-hepato/SCs,18m,18_46_F,"CD8-positive, alpha-beta T cell",8
+Liver non-hepato/SCs,18m,18_46_F,Kupffer cell,10
+Liver non-hepato/SCs,18m,18_46_F,NK cell,14
+Liver non-hepato/SCs,18m,18_46_F,T cell,6
+Liver non-hepato/SCs,18m,18_46_F,endothelial cell of hepatic sinusoid,42
+Liver non-hepato/SCs,18m,18_46_F,hepatocyte,45
+Liver non-hepato/SCs,18m,18_46_F,mature NK T cell,51
+Liver non-hepato/SCs,18m,18_46_F,myeloid leukocyte,16
+Liver non-hepato/SCs,18m,18_46_F,neutrophil,5
+Liver non-hepato/SCs,18m,18_53_M,B cell,13
+Liver non-hepato/SCs,18m,18_53_M,"CD4-positive, alpha-beta T cell",1
+Liver non-hepato/SCs,18m,18_53_M,"CD8-positive, alpha-beta T cell",2
+Liver non-hepato/SCs,18m,18_53_M,Kupffer cell,12
+Liver non-hepato/SCs,18m,18_53_M,NK cell,1
+Liver non-hepato/SCs,18m,18_53_M,T cell,5
+Liver non-hepato/SCs,18m,18_53_M,endothelial cell of hepatic sinusoid,87
+Liver non-hepato/SCs,18m,18_53_M,hepatocyte,226
+Liver non-hepato/SCs,18m,18_53_M,mature NK T cell,9
+Liver non-hepato/SCs,18m,18_53_M,myeloid leukocyte,10
+Liver non-hepato/SCs,18m,18_53_M,neutrophil,6
+Liver non-hepato/SCs_st,18m,18_45_M,B cell,15
+Liver non-hepato/SCs_st,18m,18_45_M,Kupffer cell,19
+Liver non-hepato/SCs_st,18m,18_45_M,NK cell,2
+Liver non-hepato/SCs_st,18m,18_45_M,T cell,3
+Liver non-hepato/SCs_st,18m,18_45_M,endothelial cell of hepatic sinusoid,118
+Liver non-hepato/SCs_st,18m,18_45_M,hepatocyte,94
+Liver non-hepato/SCs_st,18m,18_45_M,mature NK T cell,8
+Liver non-hepato/SCs_st,18m,18_45_M,myeloid leukocyte,13
+Liver non-hepato/SCs_st,18m,18_45_M,neutrophil,3
+Liver non-hepato/SCs_st,18m,18_46_F,B cell,22
+Liver non-hepato/SCs_st,18m,18_46_F,"CD4-positive, alpha-beta T cell",1
+Liver non-hepato/SCs_st,18m,18_46_F,"CD8-positive, alpha-beta T cell",3
+Liver non-hepato/SCs_st,18m,18_46_F,Kupffer cell,66
+Liver non-hepato/SCs_st,18m,18_46_F,NK cell,3
+Liver non-hepato/SCs_st,18m,18_46_F,T cell,7
+Liver non-hepato/SCs_st,18m,18_46_F,endothelial cell of hepatic sinusoid,83
+Liver non-hepato/SCs_st,18m,18_46_F,hepatocyte,18
+Liver non-hepato/SCs_st,18m,18_46_F,mature NK T cell,14
+Liver non-hepato/SCs_st,18m,18_46_F,myeloid leukocyte,37
+Liver non-hepato/SCs_st,18m,18_46_F,neutrophil,2

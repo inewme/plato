@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m1-tms-metadata-counts",
+  "title": "plato-m1-tms-metadata-counts",
+  "code_file": "tms_metadata_counts.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
