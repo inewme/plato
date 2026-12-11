@@ -1,0 +1,13 @@
+method,tissue,age,sex,n_animals
+droplet,Liver,18m,female,1
+droplet,Liver,1m,male,2
+droplet,Liver,21m,female,1
+droplet,Liver,24m,male,2
+droplet,Liver,30m,male,3
+droplet,Liver,3m,female,2
+droplet,Liver,3m,male,1
+facs,Liver,18m,female,1
+facs,Liver,18m,male,2
+facs,Liver,24m,male,2
+facs,Liver,3m,female,2
+facs,Liver,3m,male,2

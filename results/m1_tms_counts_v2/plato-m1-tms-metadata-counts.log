@@ -1,0 +1,259 @@
+[{"stream_name":"stdout","time":36.658801188,"data":"shape: (356213, 17) | cols: ['index', 'age', 'batch', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_counts', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'louvain', 'leiden']\n"}
+,{"stream_name":"stdout","time":36.763981162,"data":"method levels: ['droplet' 'facs'] | age levels: ['18m', '1m', '21m', '24m', '30m', '3m'] | mice per method: {'droplet': 23, 'facs': 21}\n"}
+,{"stream_name":"stdout","time":36.874934645,"data":" method age    sex  n_animals\n"}
+,{"stream_name":"stdout","time":36.874977364,"data":"droplet 18m female          2\n"}
+,{"stream_name":"stdout","time":36.874983828,"data":"droplet 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.87498864,"data":"droplet  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.874993565,"data":"droplet 21m female          2\n"}
+,{"stream_name":"stdout","time":36.874998213,"data":"droplet 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.875002987,"data":"droplet 30m   male          4\n"}
+,{"stream_name":"stdout","time":36.875007983,"data":"droplet  3m female          2\n"}
+,{"stream_name":"stdout","time":36.875012786,"data":"droplet  3m   male          5\n"}
+,{"stream_name":"stdout","time":36.875017429,"data":"   facs 18m female          2\n"}
+,{"stream_name":"stdout","time":36.875022472,"data":"   facs 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.875027595,"data":"   facs 21m female          3\n"}
+,{"stream_name":"stdout","time":36.875032706,"data":"   facs 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.875038033,"data":"   facs  3m female          5\n"}
+,{"stream_name":"stdout","time":36.875043298,"data":"   facs  3m   male          5\n"}
+,{"stream_name":"stdout","time":36.982916937,"data":"\n"}
+,{"stream_name":"stdout","time":36.982956863,"data":"== all tissues (labeled) ==\n"}
+,{"stream_name":"stdout","time":36.988956481,"data":" method            tissue age    sex  n_animals\n"}
+,{"stream_name":"stdout","time":36.98899513,"data":"droplet           Bladder 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989000774,"data":"droplet           Bladder  1m   male          1\n"}
+,{"stream_name":"stdout","time":36.989004973,"data":"droplet           Bladder 24m   male          3\n"}
+,{"stream_name":"stdout","time":36.989009271,"data":"droplet           Bladder  3m female          1\n"}
+,{"stream_name":"stdout","time":36.989013257,"data":"droplet           Bladder  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.989024514,"data":"droplet               Fat 18m female          1\n"}
+,{"stream_name":"stdout","time":36.989027826,"data":"droplet               Fat 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989030359,"data":"droplet               Fat 21m female          2\n"}
+,{"stream_name":"stdout","time":36.98903294,"data":"droplet               Fat 30m   male          1\n"}
+,{"stream_name":"stdout","time":36.989035578,"data":"droplet   Heart_and_Aorta 18m female          1\n"}
+,{"stream_name":"stdout","time":36.989038179,"data":"droplet   Heart_and_Aorta 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.98904087,"data":"droplet   Heart_and_Aorta  1m   male          1\n"}
+,{"stream_name":"stdout","time":36.98904357,"data":"droplet   Heart_and_Aorta 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989046354,"data":"droplet   Heart_and_Aorta 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.989069337,"data":"droplet   Heart_and_Aorta 30m   male          2\n"}
+,{"stream_name":"stdout","time":36.989074327,"data":"droplet   Heart_and_Aorta  3m female          1\n"}
+,{"stream_name":"stdout","time":36.989103005,"data":"droplet            Kidney 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989108024,"data":"droplet            Kidney 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989111984,"data":"droplet            Kidney  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.989115873,"data":"droplet            Kidney 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989119726,"data":"droplet            Kidney 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.989123641,"data":"droplet            Kidney 30m   male          4\n"}
+,{"stream_name":"stdout","time":36.989127518,"data":"droplet            Kidney  3m female          1\n"}
+,{"stream_name":"stdout","time":36.989131354,"data":"droplet            Kidney  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.989135147,"data":"droplet   Large_Intestine 30m   male          3\n"}
+,{"stream_name":"stdout","time":36.989139278,"data":"droplet       Limb_Muscle 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989145318,"data":"droplet       Limb_Muscle 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989266634,"data":"droplet       Limb_Muscle  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.98928767,"data":"droplet       Limb_Muscle 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989292421,"data":"droplet       Limb_Muscle 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989298126,"data":"droplet       Limb_Muscle 30m   male          2\n"}
+,{"stream_name":"stdout","time":36.98930293,"data":"droplet       Limb_Muscle  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989307427,"data":"droplet             Liver 18m female          1\n"}
+,{"stream_name":"stdout","time":36.989322666,"data":"droplet             Liver  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.989326688,"data":"droplet             Liver 21m female          1\n"}
+,{"stream_name":"stdout","time":36.989335404,"data":"droplet             Liver 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.989339501,"data":"droplet             Liver 30m   male          3\n"}
+,{"stream_name":"stdout","time":36.989343375,"data":"droplet             Liver  3m female          2\n"}
+,{"stream_name":"stdout","time":36.98934739,"data":"droplet             Liver  3m   male          1\n"}
+,{"stream_name":"stdout","time":36.989351411,"data":"droplet              Lung 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989358948,"data":"droplet              Lung 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989383847,"data":"droplet              Lung  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.9893888,"data":"droplet              Lung 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989393378,"data":"droplet              Lung 30m   male          4\n"}
+,{"stream_name":"stdout","time":36.989397942,"data":"droplet              Lung  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989402595,"data":"droplet              Lung  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.989407084,"data":"droplet     Mammary_Gland 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989410935,"data":"droplet     Mammary_Gland 21m female          2\n"}
+,{"stream_name":"stdout","time":36.98941511,"data":"droplet     Mammary_Gland  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989419012,"data":"droplet            Marrow 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989431111,"data":"droplet            Marrow 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989435216,"data":"droplet            Marrow  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.989439048,"data":"droplet            Marrow 21m female          2\n"}
+,{"stream_name":"stdout","time":36.98944301,"data":"droplet            Marrow 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989459338,"data":"droplet            Marrow 30m   male          3\n"}
+,{"stream_name":"stdout","time":36.989465302,"data":"droplet            Marrow  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989473347,"data":"droplet          Pancreas 18m female          1\n"}
+,{"stream_name":"stdout","time":36.989491664,"data":"droplet          Pancreas 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989496175,"data":"droplet          Pancreas 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989500656,"data":"droplet          Pancreas 24m   male          1\n"}
+,{"stream_name":"stdout","time":36.989505358,"data":"droplet          Pancreas 30m   male          3\n"}
+,{"stream_name":"stdout","time":36.989509977,"data":"droplet              Skin 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989514306,"data":"droplet              Skin 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989518332,"data":"droplet            Spleen 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989522258,"data":"droplet            Spleen  1m   male          1\n"}
+,{"stream_name":"stdout","time":36.989526121,"data":"droplet            Spleen 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989529967,"data":"droplet            Spleen 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.989533788,"data":"droplet            Spleen 30m   male          4\n"}
+,{"stream_name":"stdout","time":36.989537775,"data":"droplet            Spleen  3m female          1\n"}
+,{"stream_name":"stdout","time":36.989541653,"data":"droplet            Spleen  3m   male          1\n"}
+,{"stream_name":"stdout","time":36.989545568,"data":"droplet            Thymus 18m female          1\n"}
+,{"stream_name":"stdout","time":36.989549542,"data":"droplet            Thymus 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989553385,"data":"droplet            Thymus 21m female          2\n"}
+,{"stream_name":"stdout","time":36.989557216,"data":"droplet            Thymus 24m   male          1\n"}
+,{"stream_name":"stdout","time":36.989561176,"data":"droplet            Thymus  3m female          1\n"}
+,{"stream_name":"stdout","time":36.989564976,"data":"droplet            Tongue 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989569046,"data":"droplet            Tongue  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.989579633,"data":"droplet            Tongue 24m   male          3\n"}
+,{"stream_name":"stdout","time":36.989583444,"data":"droplet            Tongue  3m female          1\n"}
+,{"stream_name":"stdout","time":36.98960149,"data":"droplet            Tongue  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.989606146,"data":"droplet           Trachea  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.989610472,"data":"   facs             Aorta 18m female          2\n"}
+,{"stream_name":"stdout","time":36.98961421,"data":"   facs             Aorta 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.98961869,"data":"   facs             Aorta 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.98962336,"data":"   facs             Aorta  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989634274,"data":"   facs             Aorta  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989638326,"data":"   facs               BAT 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989642232,"data":"   facs               BAT 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989646237,"data":"   facs               BAT 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989650046,"data":"   facs               BAT  3m female          3\n"}
+,{"stream_name":"stdout","time":36.989653953,"data":"   facs               BAT  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989657812,"data":"   facs           Bladder 18m female          1\n"}
+,{"stream_name":"stdout","time":36.989661864,"data":"   facs           Bladder 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989665881,"data":"   facs           Bladder 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989669748,"data":"   facs           Bladder  3m female          3\n"}
+,{"stream_name":"stdout","time":36.989673672,"data":"   facs           Bladder  3m   male          3\n"}
+,{"stream_name":"stdout","time":36.989677506,"data":"   facs     Brain_Myeloid 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989681375,"data":"   facs     Brain_Myeloid 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989685496,"data":"   facs     Brain_Myeloid 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989691272,"data":"   facs     Brain_Myeloid  3m female          3\n"}
+,{"stream_name":"stdout","time":36.989695256,"data":"   facs     Brain_Myeloid  3m   male          3\n"}
+,{"stream_name":"stdout","time":36.989701112,"data":"   facs Brain_Non-Myeloid 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989705873,"data":"   facs Brain_Non-Myeloid 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989710962,"data":"   facs Brain_Non-Myeloid 24m   male          3\n"}
+,{"stream_name":"stdout","time":36.989715887,"data":"   facs Brain_Non-Myeloid  3m female          3\n"}
+,{"stream_name":"stdout","time":36.98972015,"data":"   facs Brain_Non-Myeloid  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989724687,"data":"   facs         Diaphragm 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989728266,"data":"   facs         Diaphragm 24m   male          3\n"}
+,{"stream_name":"stdout","time":36.989732457,"data":"   facs         Diaphragm  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989736955,"data":"   facs         Diaphragm  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.989767682,"data":"   facs               GAT 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989771761,"data":"   facs               GAT 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989775656,"data":"   facs               GAT 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989779618,"data":"   facs               GAT  3m female          3\n"}
+,{"stream_name":"stdout","time":36.989783585,"data":"   facs               GAT  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989787478,"data":"   facs             Heart 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989791329,"data":"   facs             Heart 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.989795817,"data":"   facs             Heart 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989800407,"data":"   facs             Heart  3m female          4\n"}
+,{"stream_name":"stdout","time":36.989805196,"data":"   facs             Heart  3m   male          5\n"}
+,{"stream_name":"stdout","time":36.989815366,"data":"   facs            Kidney 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989819553,"data":"   facs            Kidney 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989823402,"data":"   facs            Kidney 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989827417,"data":"   facs            Kidney  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989831245,"data":"   facs            Kidney  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989835197,"data":"   facs   Large_Intestine 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989839206,"data":"   facs   Large_Intestine 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989844251,"data":"   facs   Large_Intestine 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989848222,"data":"   facs   Large_Intestine  3m female          3\n"}
+,{"stream_name":"stdout","time":36.989852086,"data":"   facs   Large_Intestine  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989855991,"data":"   facs       Limb_Muscle 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989859911,"data":"   facs       Limb_Muscle 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989863851,"data":"   facs       Limb_Muscle 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.989867928,"data":"   facs       Limb_Muscle  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989878717,"data":"   facs       Limb_Muscle  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989897896,"data":"   facs             Liver 18m female          1\n"}
+,{"stream_name":"stdout","time":36.989902397,"data":"   facs             Liver 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989906968,"data":"   facs             Liver 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.989911431,"data":"   facs             Liver  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989915953,"data":"   facs             Liver  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.989920236,"data":"   facs              Lung 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989924368,"data":"   facs              Lung 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989928291,"data":"   facs              Lung 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.98993217,"data":"   facs              Lung  3m female          2\n"}
+,{"stream_name":"stdout","time":36.989936039,"data":"   facs              Lung  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.989940111,"data":"   facs               MAT 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989943999,"data":"   facs               MAT 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.989947865,"data":"   facs               MAT 24m   male          3\n"}
+,{"stream_name":"stdout","time":36.989951801,"data":"   facs               MAT  3m female          3\n"}
+,{"stream_name":"stdout","time":36.989955803,"data":"   facs               MAT  3m   male          3\n"}
+,{"stream_name":"stdout","time":36.989959642,"data":"   facs     Mammary_Gland 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989963573,"data":"   facs     Mammary_Gland 21m female          3\n"}
+,{"stream_name":"stdout","time":36.989967511,"data":"   facs     Mammary_Gland  3m female          4\n"}
+,{"stream_name":"stdout","time":36.989971412,"data":"   facs            Marrow 18m female          2\n"}
+,{"stream_name":"stdout","time":36.989975251,"data":"   facs            Marrow 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.990005478,"data":"   facs            Marrow 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.990011251,"data":"   facs            Marrow  3m female          2\n"}
+,{"stream_name":"stdout","time":36.99001574,"data":"   facs            Marrow  3m   male          3\n"}
+,{"stream_name":"stdout","time":36.990034223,"data":"   facs          Pancreas 18m female          1\n"}
+,{"stream_name":"stdout","time":36.990038319,"data":"   facs          Pancreas 18m   male          1\n"}
+,{"stream_name":"stdout","time":36.990042488,"data":"   facs          Pancreas 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.990046456,"data":"   facs          Pancreas  3m female          2\n"}
+,{"stream_name":"stdout","time":36.990050323,"data":"   facs          Pancreas  3m   male          2\n"}
+,{"stream_name":"stdout","time":36.99005435,"data":"   facs              SCAT 18m female          2\n"}
+,{"stream_name":"stdout","time":36.990058294,"data":"   facs              SCAT 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.990062238,"data":"   facs              SCAT 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.99006608,"data":"   facs              SCAT  3m female          3\n"}
+,{"stream_name":"stdout","time":36.990069926,"data":"   facs              SCAT  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.990073832,"data":"   facs              Skin 18m female          2\n"}
+,{"stream_name":"stdout","time":36.990078638,"data":"   facs              Skin 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.990088255,"data":"   facs              Skin 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.990091971,"data":"   facs              Skin  3m female          2\n"}
+,{"stream_name":"stdout","time":36.990110023,"data":"   facs              Skin  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.990114511,"data":"   facs            Spleen 18m female          1\n"}
+,{"stream_name":"stdout","time":36.990118669,"data":"   facs            Spleen 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.990122826,"data":"   facs            Spleen 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.990127467,"data":"   facs            Spleen  3m female          2\n"}
+,{"stream_name":"stdout","time":36.990132042,"data":"   facs            Spleen  3m   male          4\n"}
+,{"stream_name":"stdout","time":36.990135928,"data":"   facs            Thymus 18m female          2\n"}
+,{"stream_name":"stdout","time":36.990140422,"data":"   facs            Thymus 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.990144846,"data":"   facs            Thymus 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.990156036,"data":"   facs            Thymus  3m female          2\n"}
+,{"stream_name":"stdout","time":36.990160328,"data":"   facs            Thymus  3m   male          3\n"}
+,{"stream_name":"stdout","time":36.990164391,"data":"   facs            Tongue 18m female          2\n"}
+,{"stream_name":"stdout","time":36.990168626,"data":"   facs            Tongue 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.990172775,"data":"   facs            Tongue 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.990177114,"data":"   facs            Tongue  3m female          2\n"}
+,{"stream_name":"stdout","time":36.990181436,"data":"   facs            Tongue  3m   male          3\n"}
+,{"stream_name":"stdout","time":36.990185612,"data":"   facs           Trachea 18m female          2\n"}
+,{"stream_name":"stdout","time":36.990195626,"data":"   facs           Trachea 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.990200216,"data":"   facs           Trachea 24m   male          4\n"}
+,{"stream_name":"stdout","time":36.9902043,"data":"   facs           Trachea  3m female          2\n"}
+,{"stream_name":"stdout","time":36.990208702,"data":"   facs           Trachea  3m   male          3\n"}
+,{"stream_name":"stdout","time":36.992927801,"data":"\n"}
+,{"stream_name":"stdout","time":36.992986368,"data":"== liver ==\n"}
+,{"stream_name":"stdout","time":36.994785775,"data":" method tissue age    sex  n_animals\n"}
+,{"stream_name":"stdout","time":36.994813524,"data":"droplet  Liver 18m female          1\n"}
+,{"stream_name":"stdout","time":36.994819488,"data":"droplet  Liver  1m   male          2\n"}
+,{"stream_name":"stdout","time":36.994825376,"data":"droplet  Liver 21m female          1\n"}
+,{"stream_name":"stdout","time":36.994830232,"data":"droplet  Liver 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.994836118,"data":"droplet  Liver 30m   male          3\n"}
+,{"stream_name":"stdout","time":36.994840692,"data":"droplet  Liver  3m female          2\n"}
+,{"stream_name":"stdout","time":36.994845796,"data":"droplet  Liver  3m   male          1\n"}
+,{"stream_name":"stdout","time":36.994851033,"data":"   facs  Liver 18m female          1\n"}
+,{"stream_name":"stdout","time":36.994855239,"data":"   facs  Liver 18m   male          2\n"}
+,{"stream_name":"stdout","time":36.994859655,"data":"   facs  Liver 24m   male          2\n"}
+,{"stream_name":"stdout","time":36.994863885,"data":"   facs  Liver  3m female          2\n"}
+,{"stream_name":"stdout","time":36.994868205,"data":"   facs  Liver  3m   male          2\n"}
+,{"stream_name":"stdout","time":37.19951736,"data":"\n"}
+,{"stream_name":"stdout","time":37.199634293,"data":"== liver FACS QC-2 == count     72.0\n"}
+,{"stream_name":"stdout","time":37.199646114,"data":"mean      39.7\n"}
+,{"stream_name":"stdout","time":37.199650964,"data":"std       52.5\n"}
+,{"stream_name":"stdout","time":37.199655166,"data":"min        1.0\n"}
+,{"stream_name":"stdout","time":37.199659107,"data":"25%        6.8\n"}
+,{"stream_name":"stdout","time":37.199663113,"data":"50%       13.5\n"}
+,{"stream_name":"stdout","time":37.19966943,"data":"75%       63.5\n"}
+,{"stream_name":"stdout","time":37.199678432,"data":"max      258.0 | share\u003c100: 0.9028\n"}
+,{"stream_name":"stdout","time":37.317779639,"data":"\n"}
+,{"stream_name":"stdout","time":37.317820842,"data":"== droplet cells/animal x tissue == count     152.0\n"}
+,{"stream_name":"stdout","time":37.317825931,"data":"mean     1614.4\n"}
+,{"stream_name":"stdout","time":37.317829926,"data":"std      1202.7\n"}
+,{"stream_name":"stdout","time":37.317858454,"data":"min        43.0\n"}
+,{"stream_name":"stdout","time":37.317864,"data":"25%       777.5\n"}
+,{"stream_name":"stdout","time":37.317869047,"data":"50%      1460.5\n"}
+,{"stream_name":"stdout","time":37.317873933,"data":"75%      2082.8\n"}
+,{"stream_name":"stdout","time":37.317879085,"data":"max      8014.0\n"}
+,{"stream_name":"stdout","time":37.560364771,"data":"\n"}
+,{"stream_name":"stdout","time":37.560409619,"data":"== liver cells per method ==          n_cells  n_mice                        n_ages\n"}
+,{"stream_name":"stdout","time":37.560414783,"data":"method                                                \n"}
+,{"stream_name":"stdout","time":37.560417965,"data":"droplet     7294      12  [18m, 1m, 21m, 24m, 30m, 3m]\n"}
+,{"stream_name":"stdout","time":37.560420933,"data":"facs           0       9                [18m, 24m, 3m]\n"}
+,{"stream_name":"stdout","time":37.560459661,"data":"DONE\n"}
+,{"stream_name":"stderr","time":41.138162711,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":41.138210058,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":41.890161704,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":41.890215852,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":44.32953553,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":45.793869273,"data":"[NbConvertApp] Writing 287403 bytes to __results__.html\n"}
+]

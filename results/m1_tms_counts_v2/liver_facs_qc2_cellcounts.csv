@@ -1,0 +1,73 @@
+age,mouse.id,cell_ontology_class,n_cells
+18m,18_45_M,B cell,15
+18m,18_45_M,Kupffer cell,19
+18m,18_45_M,NK cell,2
+18m,18_45_M,T cell,3
+18m,18_45_M,endothelial cell of hepatic sinusoid,118
+18m,18_45_M,hepatocyte,94
+18m,18_45_M,mature NK T cell,8
+18m,18_45_M,myeloid leukocyte,13
+18m,18_45_M,neutrophil,3
+18m,18_46_F,B cell,91
+18m,18_46_F,"CD4-positive, alpha-beta T cell",12
+18m,18_46_F,"CD8-positive, alpha-beta T cell",11
+18m,18_46_F,Kupffer cell,76
+18m,18_46_F,NK cell,17
+18m,18_46_F,T cell,13
+18m,18_46_F,endothelial cell of hepatic sinusoid,125
+18m,18_46_F,hepatocyte,63
+18m,18_46_F,mature NK T cell,65
+18m,18_46_F,myeloid leukocyte,53
+18m,18_46_F,neutrophil,7
+18m,18_53_M,B cell,13
+18m,18_53_M,"CD4-positive, alpha-beta T cell",1
+18m,18_53_M,"CD8-positive, alpha-beta T cell",2
+18m,18_53_M,Kupffer cell,12
+18m,18_53_M,NK cell,1
+18m,18_53_M,T cell,5
+18m,18_53_M,endothelial cell of hepatic sinusoid,87
+18m,18_53_M,hepatocyte,226
+18m,18_53_M,mature NK T cell,9
+18m,18_53_M,myeloid leukocyte,10
+18m,18_53_M,neutrophil,6
+24m,24_58_M,B cell,22
+24m,24_58_M,"CD4-positive, alpha-beta T cell",11
+24m,24_58_M,"CD8-positive, alpha-beta T cell",2
+24m,24_58_M,Kupffer cell,36
+24m,24_58_M,NK cell,9
+24m,24_58_M,T cell,10
+24m,24_58_M,endothelial cell of hepatic sinusoid,87
+24m,24_58_M,hepatocyte,258
+24m,24_58_M,mature NK T cell,43
+24m,24_58_M,myeloid leukocyte,22
+24m,24_58_M,neutrophil,8
+24m,24_59_M,B cell,35
+24m,24_59_M,"CD4-positive, alpha-beta T cell",17
+24m,24_59_M,"CD8-positive, alpha-beta T cell",49
+24m,24_59_M,Kupffer cell,72
+24m,24_59_M,NK cell,8
+24m,24_59_M,T cell,12
+24m,24_59_M,endothelial cell of hepatic sinusoid,11
+24m,24_59_M,hepatocyte,120
+24m,24_59_M,mature NK T cell,20
+24m,24_59_M,myeloid leukocyte,94
+24m,24_59_M,neutrophil,2
+3m,3_11_M,B cell,28
+3m,3_11_M,Kupffer cell,33
+3m,3_11_M,NK cell,3
+3m,3_11_M,T cell,2
+3m,3_11_M,endothelial cell of hepatic sinusoid,163
+3m,3_11_M,hepatocyte,148
+3m,3_11_M,mature NK T cell,27
+3m,3_11_M,myeloid leukocyte,12
+3m,3_11_M,neutrophil,4
+3m,3_56_F,hepatocyte,82
+3m,3_57_F,hepatocyte,79
+3m,3_9_M,B cell,6
+3m,3_9_M,"CD4-positive, alpha-beta T cell",1
+3m,3_9_M,Kupffer cell,14
+3m,3_9_M,NK cell,2
+3m,3_9_M,endothelial cell of hepatic sinusoid,26
+3m,3_9_M,hepatocyte,92
+3m,3_9_M,mature NK T cell,4
+3m,3_9_M,myeloid leukocyte,5

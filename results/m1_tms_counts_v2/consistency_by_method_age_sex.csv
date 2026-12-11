@@ -1,0 +1,15 @@
+method,age,sex,n_animals
+droplet,18m,female,2
+droplet,18m,male,2
+droplet,1m,male,2
+droplet,21m,female,2
+droplet,24m,male,4
+droplet,30m,male,4
+droplet,3m,female,2
+droplet,3m,male,5
+facs,18m,female,2
+facs,18m,male,2
+facs,21m,female,3
+facs,24m,male,4
+facs,3m,female,5
+facs,3m,male,5
