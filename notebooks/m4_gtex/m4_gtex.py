@@ -108,22 +108,28 @@ for ti, (organ, gslug, smtsd) in enumerate(PANEL):
     print(f"\n===== {organ} ({gslug}): {len(meta_sub)} annotated samples =====", flush=True)
 
     # 分块读 gct，只保留目标基因
+    # 工程修复 v3：gct 列结构为 id, Name, Description, <samples>；样本列名形如
+    # 'GTEX-11DXY-0526-SM-5EGGQ'（SAMPID 为 'GTEX-11DXY-0526-SM5EGGQ'，SM 前多一个连字符），
+    # 匹配时统一去 '-SM-'。
     chunks = []
     with gzip.open(dst, "rt") as f:
-        header = f.readline().rstrip("\n")     # '1'
-        cols = f.readline().rstrip("\n").split("\t")  # NAME, Description, samples...
-        samp_cols = cols[2:]
-        desc_i = cols.index("Description") if "Description" in cols else 1
+        f.readline()                                       # '#1.3'
+        dims = f.readline().rstrip("\n")                   # '56200\t228...'
+        cols = f.readline().rstrip("\n").split("\t")
+        desc_i = cols.index("Description")
+        samp_norm = [c.replace("-SM-", "SM") for c in cols[desc_i + 1:]]
         want_samples = set(meta_sub["SAMPID"].astype(str))
-        keep = [i for i, c in enumerate(samp_cols) if c in want_samples]
+        keep = [i for i, c in enumerate(samp_norm) if c in want_samples]
+        print(f"  gct dims={dims!r}, sample cols={len(samp_norm)}, matched={len(keep)}",
+              flush=True)
         if len(keep) == 0:
             print("FATAL: no sample columns matched", flush=True)
             sys.exit(1)
-        keep_cols = [0, desc_i] + [i + 2 for i in keep]
+        keep_cols = [0, desc_i] + [i + desc_i + 1 for i in keep]
         for ch in pd.read_csv(f, sep="\t", usecols=keep_cols, chunksize=20000,
                               header=None, index_col=0):
-            ch.columns = [cols[desc_i]] + [samp_cols[i] for i in keep]
-            sub = ch[ch[cols[desc_i]].astype(str).str.upper().isin(set(ag_hi) | set(ag_lo))]
+            ch.columns = ["Description"] + [samp_norm[i] for i in keep]
+            sub = ch[ch["Description"].astype(str).str.upper().isin(set(ag_hi) | set(ag_lo))]
             if len(sub):
                 chunks.append(sub)
     if not chunks:
@@ -131,8 +137,8 @@ for ti, (organ, gslug, smtsd) in enumerate(PANEL):
         sys.exit(1)
     gm = pd.concat(chunks)
     gm = gm[~gm.index.duplicated()]
-    symbols = gm[cols[desc_i]].astype(str)
-    gm = gm.drop(columns=[cols[desc_i]]).astype(np.float32)
+    symbols = gm["Description"].astype(str)
+    gm = gm.drop(columns=["Description"]).astype(np.float32)
     gm.index = symbols.str.upper().values
     print("gene matrix:", gm.shape, "kept samples:", gm.shape[1], flush=True)
     cov_h = gm.index.map(lambda g: g.upper()).isin(set(ag_hi)).sum()
