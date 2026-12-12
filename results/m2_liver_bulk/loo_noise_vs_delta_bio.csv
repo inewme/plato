@@ -1,0 +1,5 @@
+sex,score,n_ages,min_reps,delta_noise_mean,delta_noise_max,score_span_first_to_last,delta_bio_10pct,noise_lt_bio
+F,func,8,2,,,4642.7021,464.2702,False
+F,aging,8,2,,,2325.7393,232.5739,False
+M,func,10,3,716.1272,2291.7518,1235.3247,123.5325,False
+M,aging,10,3,107.0421,274.2974,3879.623,387.9623,True

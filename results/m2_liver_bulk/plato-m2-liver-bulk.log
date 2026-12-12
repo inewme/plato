@@ -1,0 +1,93 @@
+[{"stream_name":"stdout","time":3.376079448,"data":"plato_assets loaded: 44 functional, 300 aging_high, 300 aging_low genes\n"}
+,{"stream_name":"stdout","time":6.570877237,"data":"/tmp/geo/counts.csv.gz 40106215 bytes\n"}
+,{"stream_name":"stdout","time":7.486379546,"data":"/tmp/geo/meta.csv.gz 17294 bytes\n"}
+,{"stream_name":"stdout","time":7.526663623,"data":"metadata shape: (947, 13) | columns: ['Sample name', 'title', 'source name', 'organism', 'characteristics: age', 'characteristics: developmental stage', 'characteristics: sex', 'molecule', 'description', 'processed data file ', 'raw file', 'BioSample', 'Instrument Model']\n"}
+,{"stream_name":"stdout","time":7.5501026719999995,"data":"              Sample name                              title source name              organism characteristics: age characteristics: developmental stage characteristics: sex   molecule  description                                          processed data file     raw file     BioSample       Instrument Model\n"}
+,{"stream_name":"stdout","time":7.550136102,"data":"0    A1_384Bulk_Plate1_S1  Tabula Muris Senis (bulk RNA seq)      BAT_24  Mus musculus C57/BL6                    6                     months postnatal                    m  total RNA          NaN  190214_A00111_0269_AHH3J3DSXX__190214_A00111_0270_BHHMFWDSXX  SRR9127205  SAMN11854566  Illumina NovaSeq 6000\n"}
+,{"stream_name":"stdout","time":7.550141822,"data":"1    A1_384Bulk_Plate3_S1  Tabula Muris Senis (bulk RNA seq)     SCAT_43  Mus musculus C57/BL6                    3                     months postnatal                    m  total RNA          NaN  190214_A00111_0269_AHH3J3DSXX__190214_A00111_0270_BHHMFWDSXX  SRR9127206  SAMN11854567  Illumina NovaSeq 6000\n"}
+,{"stream_name":"stdout","time":7.550145873,"data":"2  A10_384Bulk_Plate1_S10  Tabula Muris Senis (bulk RNA seq)    Brain_47  Mus musculus C57/BL6                   18                     months postnatal                    m  total RNA          NaN  190214_A00111_0269_AHH3J3DSXX__190214_A00111_0270_BHHMFWDSXX  SRR9127203  SAMN11854568  Illumina NovaSeq 6000\n"}
+,{"stream_name":"stdout","time":7.559171792,"data":"liver rows: 55\n"}
+,{"stream_name":"stdout","time":7.579721221,"data":"characteristics: age  characteristics: sex\n"}
+,{"stream_name":"stdout","time":7.579753701,"data":"1                     f                       2\n"}
+,{"stream_name":"stdout","time":7.579757001,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.579759171,"data":"12                    f                       2\n"}
+,{"stream_name":"stdout","time":7.579761081,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.5797630510000005,"data":"15                    f                       2\n"}
+,{"stream_name":"stdout","time":7.579765081,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.579767401,"data":"18                    f                       2\n"}
+,{"stream_name":"stdout","time":7.579769791,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.579771831,"data":"21                    f                       2\n"}
+,{"stream_name":"stdout","time":7.579773741,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.579775601,"data":"24                    m                       3\n"}
+,{"stream_name":"stdout","time":7.579777471,"data":"27                    m                       4\n"}
+,{"stream_name":"stdout","time":7.579779341,"data":"3                     f                       2\n"}
+,{"stream_name":"stdout","time":7.579781191,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.579783061,"data":"6                     f                       2\n"}
+,{"stream_name":"stdout","time":7.579798951,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.579801021,"data":"9                     f                       2\n"}
+,{"stream_name":"stdout","time":7.579802971,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.581157691,"data":"counts header n_cols: 948 | first 5: ['gene', 'A10_384Bulk_Plate1_S10.gencode.vM19', 'A10_384Bulk_Plate2_S10.gencode.vM19', 'A10_384Bulk_Plate3_S10.gencode.vM19', 'A11_384Bulk_Plate1_S11.gencode.vM19']\n"}
+,{"stream_name":"stdout","time":7.58645928,"data":"matched liver sample columns: 55 / 55\n"}
+,{"stream_name":"stdout","time":8.919823097,"data":"counts (liver only): (54357, 55)\n"}
+,{"stream_name":"stdout","time":8.924315167,"data":"geneset coverage: {'functional_markers': 42, 'aging_high': 300, 'aging_low': 300} / 44 300 300\n"}
+,{"stream_name":"stdout","time":9.268714892,"data":"\n"}
+,{"stream_name":"stdout","time":9.268748632,"data":"== per-age mean scores (male) ==             func_score  aging_score\n"}
+,{"stream_name":"stdout","time":9.268753232,"data":"age_months                         \n"}
+,{"stream_name":"stdout","time":9.268756702,"data":"1.0          12805.817    -3996.276\n"}
+,{"stream_name":"stdout","time":9.268760012,"data":"3.0          11711.146    -3720.116\n"}
+,{"stream_name":"stdout","time":9.268763232,"data":"6.0          10986.476    -2389.592\n"}
+,{"stream_name":"stdout","time":9.268766162,"data":"9.0          12047.335    -2489.658\n"}
+,{"stream_name":"stdout","time":9.268769062,"data":"12.0         14300.208    -1795.767\n"}
+,{"stream_name":"stdout","time":9.268772422,"data":"15.0         12022.186    -1669.524\n"}
+,{"stream_name":"stdout","time":9.268775712,"data":"18.0         10176.982    -1120.345\n"}
+,{"stream_name":"stdout","time":9.268778672,"data":"21.0         11701.888     -979.436\n"}
+,{"stream_name":"stdout","time":9.268781622,"data":"24.0         12357.754     -410.659\n"}
+,{"stream_name":"stdout","time":9.268785382,"data":"27.0         14041.142     -116.653\n"}
+,{"stream_name":"stdout","time":10.967766796,"data":"\n"}
+,{"stream_name":"stdout","time":10.967800836,"data":"== direction sanity == sex       score  spearman_rho  p_value expected  pass\n"}
+,{"stream_name":"stdout","time":10.967806036,"data":"  F  func_score         0.509 4.41e-02     down False\n"}
+,{"stream_name":"stdout","time":10.967810006,"data":"  F aging_score         0.846 3.60e-05       up  True\n"}
+,{"stream_name":"stdout","time":10.967813666,"data":"  M  func_score         0.212 1.95e-01     down False\n"}
+,{"stream_name":"stdout","time":10.967816026,"data":"  M aging_score         0.943 3.21e-19       up  True\n"}
+,{"stream_name":"stderr","time":10.973412176,"data":"/kaggle/src/script.py:169: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":10.973431876,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":10.973436316,"data":"/kaggle/src/script.py:170: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":10.973440156,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":10.974343406,"data":"/kaggle/src/script.py:173: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":10.974376096,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stderr","time":10.976107195,"data":"/kaggle/src/script.py:169: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":10.976134846,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":10.976139266,"data":"/kaggle/src/script.py:170: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":10.976142355,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":10.976153015,"data":"/kaggle/src/script.py:173: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":10.976156255,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":10.987092785,"data":"\n"}
+,{"stream_name":"stdout","time":10.987128095,"data":"== LOO noise vs delta_bio == sex score  n_ages  min_reps  delta_noise_mean  delta_noise_max  score_span_first_to_last  delta_bio_10pct  noise_lt_bio\n"}
+,{"stream_name":"stdout","time":10.987133095,"data":"  F  func       8         2               NaN              NaN                 4642.7021         464.2702         False\n"}
+,{"stream_name":"stdout","time":10.987137165,"data":"  F aging       8         2               NaN              NaN                 2325.7393         232.5739         False\n"}
+,{"stream_name":"stdout","time":10.987140925,"data":"  M  func      10         3          716.1272        2291.7518                 1235.3247         123.5325         False\n"}
+,{"stream_name":"stdout","time":10.987144365,"data":"  M aging      10         3          107.0421         274.2974                 3879.6230         387.9623          True\n"}
+,{"stream_name":"stdout","time":10.989264975,"data":"\n"}
+,{"stream_name":"stdout","time":10.989298985,"data":"GO GATE: direction_ok=False noise_ok=False\n"}
+,{"stream_name":"stdout","time":11.084732921,"data":"\n"}
+,{"stream_name":"stdout","time":11.084768451,"data":"== breakpoint verdicts (CI only; months; 人等效 1m=13y..27m=75y) == sex score   verdict  t1_ci_low  t1_ci_high  t2_ci_low  t2_ci_high bayes_t1_hpd bayes_t2_hpd  boot_success  delta_bic_vs_linear seg1_slope_ci seg2_slope_ci seg3_slope_ci            reasons  n_boot\n"}
+,{"stream_name":"stdout","time":11.084774381,"data":"  F  func monotonic        NaN         NaN        NaN         NaN   [4.5,10.5]  [10.5,16.5]           NaN                 -3.2     (nan,nan)     (nan,nan)     (nan,nan) delta_bic=-3.2\u003c6.0    4000\n"}
+,{"stream_name":"stdout","time":11.084778501,"data":"  F aging monotonic        NaN         NaN        NaN         NaN   [4.5,10.5]  [10.5,16.5]           NaN                  1.9     (nan,nan)     (nan,nan)     (nan,nan)  delta_bic=1.9\u003c6.0    4000\n"}
+,{"stream_name":"stdout","time":11.084782271,"data":"  M  func monotonic        NaN         NaN        NaN         NaN   [4.5,16.5]  [13.5,22.5]           NaN                 -2.2     (nan,nan)     (nan,nan)     (nan,nan) delta_bic=-2.2\u003c6.0    4000\n"}
+,{"stream_name":"stdout","time":11.084786391,"data":"  M aging monotonic        NaN         NaN        NaN         NaN   [4.5,10.5]  [10.5,22.5]           NaN                  5.2     (nan,nan)     (nan,nan)     (nan,nan)  delta_bic=5.2\u003c6.0    4000\n"}
+,{"stream_name":"stdout","time":11.084789501,"data":"\n"}
+,{"stream_name":"stdout","time":11.084792601,"data":"== M2 SUMMARY ==\n"}
+,{"stream_name":"stdout","time":11.084795251,"data":"direction sanity: FAIL\n"}
+,{"stream_name":"stdout","time":11.084797971,"data":"GO gate (delta_noise \u003c delta_bio, male func): FAIL\n"}
+,{"stream_name":"stdout","time":11.084861691,"data":"F/func: monotonic t1_ci=[nan,nan] t2_ci=[nan,nan] boot=nan dBIC=-3.2\n"}
+,{"stream_name":"stdout","time":11.084942141,"data":"F/aging: monotonic t1_ci=[nan,nan] t2_ci=[nan,nan] boot=nan dBIC=1.9\n"}
+,{"stream_name":"stdout","time":11.08510571,"data":"M/func: monotonic t1_ci=[nan,nan] t2_ci=[nan,nan] boot=nan dBIC=-2.2\n"}
+,{"stream_name":"stdout","time":11.085162721,"data":"M/aging: monotonic t1_ci=[nan,nan] t2_ci=[nan,nan] boot=nan dBIC=5.2\n"}
+,{"stream_name":"stdout","time":11.085169061,"data":"DONE\n"}
+,{"stream_name":"stderr","time":13.719598293,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13.719633873,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14.079363677,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14.079385977,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.119799586,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":17.336267751,"data":"[NbConvertApp] Writing 347044 bytes to __results__.html\n"}
+]

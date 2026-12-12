@@ -1,0 +1,5 @@
+sex,score,verdict,t1_ci_low,t1_ci_high,t2_ci_low,t2_ci_high,bayes_t1_hpd,bayes_t2_hpd,boot_success,delta_bic_vs_linear,seg1_slope_ci,seg2_slope_ci,seg3_slope_ci,reasons,n_boot
+F,func,monotonic,,,,,"[4.5,10.5]","[10.5,16.5]",,-3.2,"(nan,nan)","(nan,nan)","(nan,nan)",delta_bic=-3.2<6.0,4000
+F,aging,monotonic,,,,,"[4.5,10.5]","[10.5,16.5]",,1.9,"(nan,nan)","(nan,nan)","(nan,nan)",delta_bic=1.9<6.0,4000
+M,func,monotonic,,,,,"[4.5,16.5]","[13.5,22.5]",,-2.2,"(nan,nan)","(nan,nan)","(nan,nan)",delta_bic=-2.2<6.0,4000
+M,aging,monotonic,,,,,"[4.5,10.5]","[10.5,22.5]",,5.2,"(nan,nan)","(nan,nan)","(nan,nan)",delta_bic=5.2<6.0,4000

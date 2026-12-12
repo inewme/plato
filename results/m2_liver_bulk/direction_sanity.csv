@@ -1,0 +1,5 @@
+sex,score,spearman_rho,p_value,expected,pass
+F,func_score,0.509,4.41e-02,down,False
+F,aging_score,0.846,3.60e-05,up,True
+M,func_score,0.212,1.95e-01,down,False
+M,aging_score,0.943,3.21e-19,up,True

@@ -14,6 +14,8 @@
 # —— 单文件 plato_assets.py = plateau 模块平铺拼接 + axis2 锁定肝基因集内嵌。
 # 生成链见 plato 仓库 notebooks/m2_assets_kernel/gen_assets.py（偏正经办 #9：
 # 本机 GCS 上传通道不通，dataset 上传不可用，kernels push 通道已验证可用）
+# 挂载实测（probe kernel v1）：/kaggle/input/notebooks/<user>/<slug>/__script__.py
+import importlib.util
 import gzip
 import os
 import subprocess
@@ -22,7 +24,11 @@ import sys
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, "/kaggle/input/plato-plateau-assets")
+_ASSET_PATH = "/kaggle/input/notebooks/williamhlq/plato-plateau-assets/__script__.py"
+_spec = importlib.util.spec_from_file_location("plato_assets", _ASSET_PATH)
+plato_assets = importlib.util.module_from_spec(_spec)
+sys.modules["plato_assets"] = plato_assets
+_spec.loader.exec_module(plato_assets)
 
 from plato_assets import (norm_log, rank_score, plateau_verdict,      # noqa: E402
                           bayes_cp_posterior, hpd_interval,
@@ -50,18 +56,15 @@ print("metadata shape:", meta.shape, "| columns:", list(meta.columns), flush=Tru
 print(meta.head(3).to_string(), flush=True)
 
 # ---------------------------------------------------------------- 2. 肝样本
-# 列名以实际 metadata 为准（先打印再定位，避免 M1 kernel v1 的列名子串教训）
-meta_cols = {c.lower(): c for c in meta.columns}
-col_tissue = next(meta_cols[c] for c in ("tissue", "organ") if c in meta_cols)
-col_age = next(meta_cols[c] for c in ("age", "age_months", "months") if c in meta_cols)
-col_sex = next(meta_cols[c] for c in ("sex", "gender") if c in meta_cols)
-col_sample = next(meta_cols[c] for c in ("sample", "sample_id", "sample_name",
-                                         "title", "run") if c in meta_cols)
-print(f"mapped columns: tissue={col_tissue} age={col_age} sex={col_sex} "
-      f"sample={col_sample}", flush=True)
-
-liv = meta[meta[col_tissue].astype(str).str.contains("Liver", case=False,
-                                                     na=False)].copy()
+# metadata 实际列名（v3 运行日志核实）：
+#   'Sample name' = 计数列名（A1_384Bulk_Plate1_S1）；'source name' = 组织_动物号（Brain_47）；
+#   'characteristics: age' = 月龄数字；'characteristics: sex' = m/f；'raw file' = SRR
+col_sample = "Sample name"
+col_src = "source name"
+col_age = "characteristics: age"
+col_sex = "characteristics: sex"
+meta["tissue"] = meta[col_src].astype(str).str.rsplit("_", n=1).str[0]
+liv = meta[meta["tissue"].str.contains("Liver", case=False, na=False)].copy()
 print("liver rows:", len(liv), flush=True)
 print(liv.groupby([col_age, col_sex]).size().to_string(), flush=True)
 liv[col_age] = liv[col_age].astype(float)
@@ -73,14 +76,20 @@ with gzip.open("/tmp/geo/counts.csv.gz", "rt") as f:
 cols = header.split(",")
 print("counts header n_cols:", len(cols), "| first 5:", cols[:5], flush=True)
 gene_col = cols[0]
-# 样本列与 metadata 对齐：GEO 样本名（如 A1_384Bulk_Plate1_S1）应出现在计数列头
+# 计数列头 = '<Sample name>.gencode.vM19'（v4 日志核实），按前缀对齐并回改列名
 liv_names = liv[col_sample].astype(str).tolist()
-missing = [s for s in liv_names if s not in cols]
-if missing:
-    print("WARNING:", len(missing), "liver samples not in counts header;"
-          " first 5:", missing[:5], flush=True)
-usecols = [gene_col] + [s for s in liv_names if s in cols]
+sample2hdr = {}
+for s in liv_names:
+    cands = [c for c in cols if c == s or c.startswith(s + ".")]
+    if cands:
+        sample2hdr[s] = cands[0]
+print("matched liver sample columns:", len(sample2hdr), "/", len(liv_names), flush=True)
+if len(sample2hdr) < len(liv_names):
+    miss = [s for s in liv_names if s not in sample2hdr]
+    print("WARNING unmatched samples:", miss[:10], flush=True)
+usecols = [gene_col] + list(sample2hdr.values())
 cnt = pd.read_csv("/tmp/geo/counts.csv.gz", usecols=usecols, index_col=gene_col)
+cnt = cnt.rename(columns={v: k for k, v in sample2hdr.items()})
 print("counts (liver only):", cnt.shape, flush=True)
 
 # 基因标识符核查（基因集来自 plato_assets 内嵌，axis2 stage 2 锁定口径）
