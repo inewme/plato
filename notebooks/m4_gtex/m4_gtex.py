@@ -108,16 +108,15 @@ for ti, (organ, gslug, smtsd) in enumerate(PANEL):
     print(f"\n===== {organ} ({gslug}): {len(meta_sub)} annotated samples =====", flush=True)
 
     # 分块读 gct，只保留目标基因
-    # 工程修复 v3：gct 列结构为 id, Name, Description, <samples>；样本列名形如
-    # 'GTEX-11DXY-0526-SM-5EGGQ'（SAMPID 为 'GTEX-11DXY-0526-SM5EGGQ'，SM 前多一个连字符），
-    # 匹配时统一去 '-SM-'。
+    # 工程修复 v4（更正 v3）：v8 SAMPID 与 gct 列名格式一致（'GTEX-...-SM-5EGGQ'），
+    # 直接精确匹配；gct 列结构为 id, Name, Description, <samples>。
     chunks = []
     with gzip.open(dst, "rt") as f:
         f.readline()                                       # '#1.3'
         dims = f.readline().rstrip("\n")                   # '56200\t228...'
         cols = f.readline().rstrip("\n").split("\t")
         desc_i = cols.index("Description")
-        samp_norm = [c.replace("-SM-", "SM") for c in cols[desc_i + 1:]]
+        samp_norm = list(cols[desc_i + 1:])
         want_samples = set(meta_sub["SAMPID"].astype(str))
         keep = [i for i, c in enumerate(samp_norm) if c in want_samples]
         print(f"  gct dims={dims!r}, sample cols={len(samp_norm)}, matched={len(keep)}",
