@@ -1,0 +1,16 @@
+[{"stream_name":"stdout","time":1.293563245,"data":"/kaggle/input/notebooks/williamhlq/plato-plateau-assets/__output__.json\n"}
+,{"stream_name":"stdout","time":1.293626999,"data":"/kaggle/input/notebooks/williamhlq/plato-plateau-assets/__results__.html\n"}
+,{"stream_name":"stdout","time":1.2936343940000001,"data":"/kaggle/input/notebooks/williamhlq/plato-plateau-assets/__script__.ipynb\n"}
+,{"stream_name":"stdout","time":1.293639314,"data":"/kaggle/input/notebooks/williamhlq/plato-plateau-assets/__script__.py\n"}
+,{"stream_name":"stdout","time":1.293644026,"data":"/kaggle/input/notebooks/williamhlq/plato-plateau-assets/custom.css\n"}
+,{"stream_name":"stdout","time":1.2936481180000001,"data":"--- dirs ---\n"}
+,{"stream_name":"stdout","time":1.293652871,"data":"DIR: /kaggle/input/notebooks\n"}
+,{"stream_name":"stdout","time":1.293659951,"data":"DIR: /kaggle/input/notebooks/williamhlq\n"}
+,{"stream_name":"stdout","time":1.293664551,"data":"DIR: /kaggle/input/notebooks/williamhlq/plato-plateau-assets\n"}
+,{"stream_name":"stderr","time":4.471470068,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4.471511182,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4.922798201,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4.922832805,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7.210098002,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8.603245666,"data":"[NbConvertApp] Writing 274331 bytes to __results__.html\n"}
+]

@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":3.592614605,"data":"plato_assets loaded: 44 functional, 300 aging_high, 300 aging_low genes\n"}
+,{"stream_name":"stdout","time":4.217865451,"data":"/tmp/geo/counts.csv.gz 40106215 bytes\n"}
+,{"stream_name":"stdout","time":4.335981343,"data":"/tmp/geo/meta.csv.gz 17294 bytes\n"}
+,{"stream_name":"stdout","time":4.381427543,"data":"metadata shape: (947, 13) | columns: ['Sample name', 'title', 'source name', 'organism', 'characteristics: age', 'characteristics: developmental stage', 'characteristics: sex', 'molecule', 'description', 'processed data file ', 'raw file', 'BioSample', 'Instrument Model']\n"}
+,{"stream_name":"stdout","time":4.404485054,"data":"              Sample name                              title source name              organism characteristics: age characteristics: developmental stage characteristics: sex   molecule  description                                          processed data file     raw file     BioSample       Instrument Model\n"}
+,{"stream_name":"stdout","time":4.40451752,"data":"0    A1_384Bulk_Plate1_S1  Tabula Muris Senis (bulk RNA seq)      BAT_24  Mus musculus C57/BL6                    6                     months postnatal                    m  total RNA          NaN  190214_A00111_0269_AHH3J3DSXX__190214_A00111_0270_BHHMFWDSXX  SRR9127205  SAMN11854566  Illumina NovaSeq 6000\n"}
+,{"stream_name":"stdout","time":4.404522422,"data":"1    A1_384Bulk_Plate3_S1  Tabula Muris Senis (bulk RNA seq)     SCAT_43  Mus musculus C57/BL6                    3                     months postnatal                    m  total RNA          NaN  190214_A00111_0269_AHH3J3DSXX__190214_A00111_0270_BHHMFWDSXX  SRR9127206  SAMN11854567  Illumina NovaSeq 6000\n"}
+,{"stream_name":"stdout","time":4.404525956,"data":"2  A10_384Bulk_Plate1_S10  Tabula Muris Senis (bulk RNA seq)    Brain_47  Mus musculus C57/BL6                   18                     months postnatal                    m  total RNA          NaN  190214_A00111_0269_AHH3J3DSXX__190214_A00111_0270_BHHMFWDSXX  SRR9127203  SAMN11854568  Illumina NovaSeq 6000\n"}
+,{"stream_name":"stderr","time":4.405144583,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":4.405392245,"data":"  File \"/kaggle/src/script.py\", line 61, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":4.40541181,"data":"    col_tissue = next(meta_cols[c] for c in (\"tissue\", \"organ\") if c in meta_cols)\n"}
+,{"stream_name":"stderr","time":4.405416968,"data":"StopIteration\n"}
+,{"stream_name":"stderr","time":7.481964905,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7.482011435,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7.86633797,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7.866389192,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10.035838392,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":11.489165802,"data":"[NbConvertApp] Writing 347558 bytes to __results__.html\n"}
+]
