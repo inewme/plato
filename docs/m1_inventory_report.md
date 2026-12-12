@@ -104,6 +104,8 @@ axis2 工程质疑 plato 的 FACS 更正，主张"GSE132042 有 932 个 facs 样
 
 **结论**：plato MANIFEST 行 2/3 维持更正不变；"TMS 单细胞 6–15 月无覆盖、bulk 为唯一密集序列、M2 以 bulk 为主力"的设计修正维持。axis2 侧 MANIFEST 的 GSE132042 FACS 行确需修正（其 kernel 解析方法本身可复核：本仓库 `notebooks/geo_series_matrix_audit/` 可一键重跑）。
 
+**FACS 年龄分布对齐行（2026-12-12 增补，供 axis2 审计 kernel 一行对齐）**：官方 FACS 21 只的年龄×性别分布 = **3m 5M+5F / 18m 2M+2F / 21m 3F / 24m 4M**（无 6/9/12/15/27m；权威源 = AWS S3 `tabula-muris-senis-full-metadata.csv`，逐组织×年龄×性别明细见 `results/m1_tms_counts_v2/animals_by_method_tissue_age_sex.csv`，kernel v8/v9 产出）。注意 series matrix 层无 method 标签，此分布只能从 S3/figshare 官方细胞元数据得出——axis2 侧若在审计 kernel 中加一行 S3 元数据的 `method×age` 列联表，即可与 plato MANIFEST 行 2 完全对齐。
+
 ## 9. 偏差记录
 
 | # | 事项 | 处理 |
