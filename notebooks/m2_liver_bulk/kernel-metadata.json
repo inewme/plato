@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m2-liver-bulk",
+  "title": "plato-m2-liver-bulk",
+  "code_file": "m2_liver_bulk.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["williamhlq/plato-plateau-assets"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

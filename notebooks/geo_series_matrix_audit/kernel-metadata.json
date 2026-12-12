@@ -1,0 +1,13 @@
+{
+  "id": "williamhlq/plato-m1-geo-sm-audit",
+  "title": "plato-m1-geo-sm-audit",
+  "code_file": "geo_series_matrix_audit.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

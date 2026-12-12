@@ -90,6 +90,18 @@ M1 门槛 = "两侧年龄序列数据集清单核对完成（重复数、年龄�
 - 肝 bulk 覆盖达标（雄每组 4、10 年龄点）→ M2 试点可以启动，但**推断主力改为 bulk 序列**（双转折点 + CI 在 bulk 层估计）；scRNA（droplet 6 组每组 1–3 只 / FACS 3 组）多数年龄×性别组 <3 只，按"每组 <3 只不进推断"纪律降为细胞类型分解的描述性/池化聚合层。
 - M3 图谱形态在 M2 跑出 CI 宽度后定夺：bulk 17 器官双转折为主图谱，单细胞分辨率依赖增援数据（如 cellxgene census 的小鼠多组织年龄序列）——该增援检索属 M6 性质，先登记不执行。
 
+### 8.3 仲裁记录（2026-12-11，axis2 质疑 → series matrix 原文定论）
+
+axis2 工程质疑 plato 的 FACS 更正，主张"GSE132042 有 932 个 facs 样本跨 10 年龄组、MANIFEST 不用改"。plato 推送仲裁 kernel（`plato-m1-geo-sm-audit` v1–v3，直接下载 series matrix 原文解析），**裁决：plato 对，axis2 错**。证据链（全部本地产物，`results/m1_geo_audit/`）：
+
+1. **GSE132042 是 SuperSeries**（标题"Tabula Muris"，n=996），其 SubSeries：GSE132040 = **"Tabula Muris Senis: Bulk sequencing"（947 样本）**、GSE109774 = 原 Tabula Muris（2018，20 组织 3 月龄 16 只，230 样本）、GSE149590 = TMS 指针系列（仅 10 个占位样本 `tabula-muris-senis-droplet`/`-facs`，**单细胞 raw 数据在 AWS S3，不在 GEO**）、GSE193093 = 异种联体共生 FACS（5 占位样本）。
+2. axis2 报告的"10 年龄组 × 17 组织 × 雄4+雌2（24/27 月仅雄4）"的 ~932 样本 = **GSE132040 bulk 设计**（Schaum 2020，947 样本），被 SuperSeries 继承进 GSE132042——axis2 把 bulk 误标为 facs。
+3. GSE132042 series matrix 的 characteristics **根本没有 method 标签**（v3 实测 uniq 值仅 Sex/age/tissue，method 列探测 = None）——axis2"characteristics 明确含 facs/droplet 方法标签"的说法与原文不符。facs/droplet 字样只出现在 GSE149590 的占位样本标题里。
+4. 算术互斥：932 个 SS2 文库需 ≥41 只小鼠（932÷23 组织），而官方 FACS 细胞元数据（AWS S3，即 GSE149590 指向的官方桶）只有 21 只、3/18/21/24m。
+5. GSE109774 恰是 16 只小鼠（3 月龄）——axis2 产物中若出现 16 只口径，属混入 2018 年原 TM 系列。
+
+**结论**：plato MANIFEST 行 2/3 维持更正不变；"TMS 单细胞 6–15 月无覆盖、bulk 为唯一密集序列、M2 以 bulk 为主力"的设计修正维持。axis2 侧 MANIFEST 的 GSE132042 FACS 行确需修正（其 kernel 解析方法本身可复核：本仓库 `notebooks/geo_series_matrix_audit/` 可一键重跑）。
+
 ## 9. 偏差记录
 
 | # | 事项 | 处理 |

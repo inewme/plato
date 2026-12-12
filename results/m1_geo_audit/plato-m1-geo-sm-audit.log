@@ -1,0 +1,82 @@
+[{"stream_name":"stdout","time":4.367459964,"data":"== GSE132042: 1655597 chars ==\n"}
+,{"stream_name":"stdout","time":4.37027027,"data":"!Series_title\t\"Tabula Muris\"\n"}
+,{"stream_name":"stdout","time":4.370306907,"data":"!Series_summary\t\"This SuperSeries is composed of the SubSeries listed below.\"\n"}
+,{"stream_name":"stdout","time":4.370311938,"data":"!Series_overall_design\t\"Refer to individual Series\"\n"}
+,{"stream_name":"stdout","time":4.3703151909999995,"data":"!Series_relation\t\"SuperSeries of: GSE132040\"\n"}
+,{"stream_name":"stdout","time":4.370318138,"data":"!Series_relation\t\"SuperSeries of: GSE109774\"\n"}
+,{"stream_name":"stdout","time":4.370320918,"data":"!Series_relation\t\"SuperSeries of: GSE149590\"\n"}
+,{"stream_name":"stdout","time":4.3703235639999995,"data":"!Series_relation\t\"SuperSeries of: GSE193093\"\n"}
+,{"stream_name":"stdout","time":4.370326249,"data":"!Series_relation\t\"BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA546257\"\n"}
+,{"stream_name":"stdout","time":4.384025604,"data":"n_samples = 5976\n"}
+,{"stream_name":"stdout","time":4.415170636,"data":"columns: ['title', 'geo_accession', 'status', 'submission_date', 'last_update_date', 'type', 'channel_count', 'source_name_ch1', 'organism_ch1', 'characteristics_ch1', 'molecule_ch1', 'extract_protocol_ch1', 'taxid_ch1', 'description', 'data_processing', 'platform_id', 'contact_name', 'contact_email', 'contact_department', 'contact_institute', 'contact_address', 'contact_city', 'contact_state', 'contact_zip/postal_code', 'contact_country', 'data_row_count', 'instrument_model', 'library_selection', 'library_source', 'library_strategy', 'relation', 'supplementary_file_1', 'supplementary_file_2', 'supplementary_file_3']\n"}
+,{"stream_name":"stdout","time":4.425302075,"data":"titles head: ['Bladder', 'Brain_Microglia', 'Brain_Neurons', 'Colon', 'Fat', 'Heart']\n"}
+,{"stream_name":"stdout","time":4.440081276,"data":"characteristics_ch1: uniq=48 sample: ['', 'Sex: Female', 'Sex: Male', 'Sex: male', 'Sex: missing', 'age: 1 months postnatal', 'age: 12 months postnatal', 'age: 15 months postnatal']\n"}
+,{"stream_name":"stdout","time":4.801024528,"data":"method col: None | values: None\n"}
+,{"stream_name":"stdout","time":4.855923372,"data":"      gse _method  _age  _sex  n_samples  n_mouse_ids\n"}
+,{"stream_name":"stdout","time":4.855956412,"data":"GSE132042 unknown   NaN   NaN       5976           16\n"}
+,{"stream_name":"stdout","time":5.880002644,"data":"== GSE132040: 1580584 chars ==\n"}
+,{"stream_name":"stdout","time":5.882061465,"data":"!Series_title\t\"Tabula Muris Senis: Bulk sequencing\"\n"}
+,{"stream_name":"stdout","time":5.882089565,"data":"!Series_summary\t\"Bulk RNA sequencing of 17 organs from Mus musculus across the organism's life span.\"\n"}
+,{"stream_name":"stdout","time":5.882093954,"data":"!Series_overall_design\t\"This dataset contains the transcriptomic information of 17 organs from Mus musculus across the organism's life span.\"\n"}
+,{"stream_name":"stdout","time":5.8820983909999995,"data":"!Series_relation\t\"SubSeries of: GSE132042\"\n"}
+,{"stream_name":"stdout","time":5.882102777,"data":"!Series_relation\t\"SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP199494\"\n"}
+,{"stream_name":"stdout","time":5.891791187,"data":"n_samples = 5682\n"}
+,{"stream_name":"stdout","time":5.9170088960000005,"data":"columns: ['title', 'geo_accession', 'status', 'submission_date', 'last_update_date', 'type', 'channel_count', 'source_name_ch1', 'organism_ch1', 'characteristics_ch1', 'molecule_ch1', 'extract_protocol_ch1', 'taxid_ch1', 'description', 'data_processing', 'platform_id', 'contact_name', 'contact_email', 'contact_department', 'contact_institute', 'contact_address', 'contact_city', 'contact_state', 'contact_zip/postal_code', 'contact_country', 'data_row_count', 'instrument_model', 'library_selection', 'library_source', 'library_strategy', 'relation', 'supplementary_file_1']\n"}
+,{"stream_name":"stdout","time":5.9172508310000005,"data":"titles head: ['Tabula Muris Senis (bulk RNA-seq) [A1_384Bulk_Plate1_S1]', 'Tabula Muris Senis (bulk RNA-seq) [A1_384Bulk_Plate3_S1]', 'Tabula Muris Senis (bulk RNA-seq) [A10_384Bulk_Plate1_S10]', 'Tabula Muris Senis (bulk RNA-seq) [A10_384Bulk_Plate2_S10]', 'Tabula Muris Senis (bulk RNA-seq) [A10_384Bulk_Plate3_S10]', 'Tabula Muris Senis (bulk RNA-seq) [A11_384Bulk_Plate1_S11]']\n"}
+,{"stream_name":"stdout","time":5.918698438,"data":"characteristics_ch1: uniq=34 sample: ['', 'Sex: Female', 'Sex: Male', 'Sex: missing', 'age: 1 months postnatal', 'age: 12 months postnatal', 'age: 15 months postnatal', 'age: 18 months postnatal']\n"}
+,{"stream_name":"stdout","time":6.223425319,"data":"method col: None | values: None\n"}
+,{"stream_name":"stdout","time":6.249322238,"data":"      gse _method  _age  _sex  n_samples  n_mouse_ids\n"}
+,{"stream_name":"stdout","time":6.249355765,"data":"GSE132040 unknown   NaN   NaN       5682            0\n"}
+,{"stream_name":"stdout","time":7.06471533,"data":"== GSE109774: 66148 chars ==\n"}
+,{"stream_name":"stdout","time":7.064750407,"data":"!Series_title\t\"Tabula Muris: Transcriptomic characterization of 20 organs and tissues from Mus musculus at single cell resolution\"\n"}
+,{"stream_name":"stdout","time":7.064755337,"data":"!Series_summary\t\"We have created a resource of single cell transcriptome data from the model organism Mus musculus.\"\n"}
+,{"stream_name":"stdout","time":7.064758643,"data":"!Series_summary\t\"\"\n"}
+,{"stream_name":"stdout","time":7.06476137,"data":"!Series_summary\t\"Contributor: The Tabula Muris Consortium\"\n"}
+,{"stream_name":"stdout","time":7.064764658,"data":"!Series_summary\t\"\"\n"}
+,{"stream_name":"stdout","time":7.064767306,"data":"!Series_summary\t\"The full list of contributors to this dataset can be found in the corresponding publication.\"\n"}
+,{"stream_name":"stdout","time":7.064771618,"data":"!Series_overall_design\t\"Single cell RNA sequencing of single cells across 20 tissues of 3 month aged mice\"\n"}
+,{"stream_name":"stdout","time":7.064789304,"data":"!Series_relation\t\"SubSeries of: GSE132042\"\n"}
+,{"stream_name":"stdout","time":7.064794593,"data":"!Series_relation\t\"BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA432002\"\n"}
+,{"stream_name":"stdout","time":7.064799261,"data":"!Series_relation\t\"SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP131661\"\n"}
+,{"stream_name":"stdout","time":7.06552472,"data":"n_samples = 230\n"}
+,{"stream_name":"stdout","time":7.0675573,"data":"columns: ['title', 'geo_accession', 'status', 'submission_date', 'last_update_date', 'type', 'channel_count', 'source_name_ch1', 'organism_ch1', 'characteristics_ch1', 'molecule_ch1', 'extract_protocol_ch1', 'taxid_ch1', 'description', 'data_processing', 'platform_id', 'contact_name', 'contact_email', 'contact_department', 'contact_institute', 'contact_address', 'contact_city', 'contact_state', 'contact_zip/postal_code', 'contact_country', 'data_row_count', 'instrument_model', 'library_selection', 'library_source', 'library_strategy', 'relation', 'supplementary_file_1']\n"}
+,{"stream_name":"stdout","time":7.067843127,"data":"titles head: ['Bladder', 'Brain_Microglia', 'Brain_Neurons', 'Colon', 'Fat', 'Heart']\n"}
+,{"stream_name":"stdout","time":7.068321791,"data":"characteristics_ch1: uniq=21 sample: ['', 'age: 3 months', 'strain: C57BL/6 NIA', 'tissue: Bladder', 'tissue: Brain_Microglia', 'tissue: Brain_Neurons', 'tissue: Colon', 'tissue: Fat']\n"}
+,{"stream_name":"stdout","time":7.083731316,"data":"method col: None | values: None\n"}
+,{"stream_name":"stdout","time":7.093516634,"data":"      gse _method  _age  _sex  n_samples  n_mouse_ids\n"}
+,{"stream_name":"stdout","time":7.093556777,"data":"GSE109774 unknown   NaN   NaN        230           16\n"}
+,{"stream_name":"stdout","time":7.715878097,"data":"== GSE149590: 6083 chars ==\n"}
+,{"stream_name":"stdout","time":7.715918171,"data":"!Series_title\t\"Tabula Muris Senis\"\n"}
+,{"stream_name":"stdout","time":7.71592396,"data":"!Series_summary\t\"Tabula Muris Senis is a single cell transcriptomic atlas of 18 tissues and organs from Mus musculus across the organism’s life span.\"\n"}
+,{"stream_name":"stdout","time":7.71592953,"data":"!Series_overall_design\t\"Various tissues. The raw data is accessible from a public AWS bucket (s3://czb-tabula-muris-senis/).\"\n"}
+,{"stream_name":"stdout","time":7.715934217,"data":"!Series_relation\t\"SubSeries of: GSE132042\"\n"}
+,{"stream_name":"stdout","time":7.715938192,"data":"!Series_relation\t\"BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA629323\"\n"}
+,{"stream_name":"stdout","time":7.715942221,"data":"n_samples = 10\n"}
+,{"stream_name":"stdout","time":7.717367065,"data":"columns: ['title', 'geo_accession', 'status', 'submission_date', 'last_update_date', 'type', 'channel_count', 'source_name_ch1', 'organism_ch1', 'characteristics_ch1', 'molecule_ch1', 'extract_protocol_ch1', 'taxid_ch1', 'description', 'data_processing', 'platform_id', 'contact_name', 'contact_email', 'contact_department', 'contact_institute', 'contact_address', 'contact_city', 'contact_state', 'contact_zip/postal_code', 'contact_country', 'data_row_count', 'instrument_model', 'library_selection', 'library_source', 'library_strategy', 'relation', 'supplementary_file_1', 'supplementary_file_2', 'supplementary_file_3']\n"}
+,{"stream_name":"stdout","time":7.7175752410000005,"data":"titles head: ['tabula-muris-senis-droplet', 'tabula-muris-senis-facs', '', '', '', '']\n"}
+,{"stream_name":"stdout","time":7.717971803,"data":"characteristics_ch1: uniq=2 sample: ['', 'strain: C57/BL6']\n"}
+,{"stream_name":"stdout","time":7.720933312,"data":"method col: None | values: None\n"}
+,{"stream_name":"stdout","time":7.730018016,"data":"      gse _method  _age  _sex  n_samples  n_mouse_ids\n"}
+,{"stream_name":"stdout","time":7.730072091,"data":"GSE149590 unknown   NaN   NaN         10            0\n"}
+,{"stream_name":"stdout","time":8.380421072,"data":"== GSE193093: 4098 chars ==\n"}
+,{"stream_name":"stdout","time":8.380456682,"data":"!Series_title\t\"Molecular hallmarks of heterochronic parabiosis at single cell resolution\"\n"}
+,{"stream_name":"stdout","time":8.380462626,"data":"!Series_summary\t\"Single-cell RNA sequencing data of Mus Musculus heterochronic parabionts\"\n"}
+,{"stream_name":"stdout","time":8.380467461,"data":"!Series_overall_design\t\"This dataset contains single-cell transcriptomic information from Mus musculus heterochronic parabionts across 20 organs: bladder, brain, brown adipose tissue (BAT, interscapul\n"}
+,{"stream_name":"stdout","time":8.380501026,"data":"!Series_overall_design\t\"Raw sequencing data is available via the following public AWS S3 bucket: https://registry.opendata.aws/tabula-muris-senis/\"\n"}
+,{"stream_name":"stdout","time":8.380505297,"data":"!Series_relation\t\"SubSeries of: GSE132042\"\n"}
+,{"stream_name":"stdout","time":8.380509164,"data":"!Series_relation\t\"BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA794750\"\n"}
+,{"stream_name":"stdout","time":8.38052676,"data":"n_samples = 5\n"}
+,{"stream_name":"stdout","time":8.381653932,"data":"columns: ['title', 'geo_accession', 'status', 'submission_date', 'last_update_date', 'type', 'channel_count', 'source_name_ch1', 'organism_ch1', 'characteristics_ch1', 'molecule_ch1', 'extract_protocol_ch1', 'taxid_ch1', 'description', 'data_processing', 'platform_id', 'contact_name', 'contact_department', 'contact_institute', 'contact_address', 'contact_city', 'contact_state', 'contact_zip/postal_code', 'contact_country', 'data_row_count', 'instrument_model', 'library_selection', 'library_source', 'library_strategy', 'relation', 'supplementary_file_1']\n"}
+,{"stream_name":"stdout","time":8.381874525,"data":"titles head: ['parabiosis-facs', '', '', '', '']\n"}
+,{"stream_name":"stdout","time":8.382299988,"data":"characteristics_ch1: uniq=3 sample: ['', 'Sex: male', 'strain: C57/BL6']\n"}
+,{"stream_name":"stdout","time":8.385352609,"data":"method col: None | values: None\n"}
+,{"stream_name":"stdout","time":8.395326148,"data":"      gse _method  _age  _sex  n_samples  n_mouse_ids\n"}
+,{"stream_name":"stdout","time":8.395363684,"data":"GSE193093 unknown   NaN   NaN          5            0\n"}
+,{"stream_name":"stdout","time":8.397755327,"data":"DONE\n"}
+,{"stream_name":"stderr","time":11.499053968,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11.499094647,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11.897842467,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11.897875066,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":14.056556313,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15.427883469,"data":"[NbConvertApp] Writing 298418 bytes to __results__.html\n"}
+]
