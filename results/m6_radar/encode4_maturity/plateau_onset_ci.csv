@@ -1,0 +1,5 @@
+tissue,dbic_boot_median,dbic_le_minus6_frac,break_ci_lo,break_ci_hi,slope_ci_lo,slope_ci_hi
+Heart,0.72,0.0,2.0,2.0,-1.7,64.1
+Gastrocnemius,-9.43,1.0,0.833,2.0,-102.1,-92.4
+Cortex,1.19,0.0,0.333,1.2,80.2,120.8
+Hippocampus,3.71,0.0,0.467,2.0,-10.7,14.9

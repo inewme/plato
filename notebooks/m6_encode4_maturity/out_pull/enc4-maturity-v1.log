@@ -1,0 +1,38 @@
+[{"stream_name":"stdout","time":5.257733476,"data":"[16:02:28] parse libs for 4 tissues: 742 rows, 742 unique bundles\n"}
+,{"stream_name":"stdout","time":5.279191408,"data":"[16:02:28] download 742 bundles (6 workers), process serially...\n"}
+,{"stream_name":"stdout","time":106.966512648,"data":"[16:04:10] downloads done; processing serially (sparse, low memory)...\n"}
+,{"stream_name":"stderr","time":106.968727564,"data":"/kaggle/src/script.py:53: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":106.968803978,"data":"  with tarfile.open(path, \"r:gz\") as tf: tf.extractall(ex)\n"}
+,{"stream_name":"stdout","time":191.818809078,"data":"[16:05:35]   50/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":296.778532066,"data":"[16:07:20]   100/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":405.159694472,"data":"[16:09:08]   150/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":537.787688626,"data":"[16:11:21]   200/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":634.79320601,"data":"[16:12:58]   250/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":728.642630867,"data":"[16:14:32]   300/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":820.535434943,"data":"[16:16:04]   350/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":927.402232438,"data":"[16:17:50]   400/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":1034.421363407,"data":"[16:19:37]   450/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":1120.561292269,"data":"[16:21:04]   500/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":1230.149249737,"data":"[16:22:53]   550/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":1321.427622593,"data":"[16:24:24]   600/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":1414.558940448,"data":"[16:25:58]   650/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":1551.229247577,"data":"[16:28:14]   700/742 processed, failed=0, mem_ok\n"}
+,{"stream_name":"stdout","time":1648.22627474,"data":"[16:29:51] done: 742 bundles ok, 0 failed ([]...)\n"}
+,{"stream_name":"stdout","time":1648.417351675,"data":"[16:29:51]   bootstrap 0/500 elapsed=0s\n"}
+,{"stream_name":"stdout","time":1651.137476606,"data":"[16:29:54]   bootstrap 100/500 elapsed=3s\n"}
+,{"stream_name":"stdout","time":1653.876000179,"data":"[16:29:57]   bootstrap 200/500 elapsed=5s\n"}
+,{"stream_name":"stdout","time":1656.549188486,"data":"[16:30:00]   bootstrap 300/500 elapsed=8s\n"}
+,{"stream_name":"stdout","time":1659.277625078,"data":"[16:30:02]   bootstrap 400/500 elapsed=11s\n"}
+,{"stream_name":"stdout","time":1662.036227665,"data":"[16:30:05] E4 composite check: maturity measured points within [4,18] months:\n"}
+,{"stream_name":"stdout","time":1662.037468453,"data":"[16:30:05]   Heart: 1 points (['PNM_18']) -\u003e NOT ASSEMBLABLE (\u003c3 joint points with phys anchor); recorded per CI discipline\n"}
+,{"stream_name":"stdout","time":1662.038411589,"data":"[16:30:05]   Gastrocnemius: 1 points (['PNM_18']) -\u003e NOT ASSEMBLABLE (\u003c3 joint points with phys anchor); recorded per CI discipline\n"}
+,{"stream_name":"stdout","time":1662.0396398,"data":"[16:30:05]   Cortex: 1 points (['PNM_18']) -\u003e NOT ASSEMBLABLE (\u003c3 joint points with phys anchor); recorded per CI discipline\n"}
+,{"stream_name":"stdout","time":1662.040853807,"data":"[16:30:05]   Hippocampus: 1 points (['PNM_18']) -\u003e NOT ASSEMBLABLE (\u003c3 joint points with phys anchor); recorded per CI discipline\n"}
+,{"stream_name":"stdout","time":1663.876215334,"data":"[16:30:07] ALL DONE\n"}
+,{"stream_name":"stderr","time":1668.046243597,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1668.046294347,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1668.565898824,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1668.565941599,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1671.417881688,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1673.127960764,"data":"[NbConvertApp] Writing 347993 bytes to __results__.html\n"}
+]

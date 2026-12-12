@@ -1,0 +1,5 @@
+tissue,E2_heart_muscle,E3_brain,E1_slope_ci_excl0
+Heart,HIT,NA,False
+Gastrocnemius,HIT,NA,False
+Cortex,NA,MISS/NOT_ESTIMABLE,True
+Hippocampus,NA,HIT,False

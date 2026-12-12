@@ -1,0 +1,29 @@
+[16:02:28] parse libs for 4 tissues: 742 rows, 742 unique bundles
+[16:02:28] download 742 bundles (6 workers), process serially...
+[16:04:10] downloads done; processing serially (sparse, low memory)...
+[16:05:35]   50/742 processed, failed=0, mem_ok
+[16:07:20]   100/742 processed, failed=0, mem_ok
+[16:09:08]   150/742 processed, failed=0, mem_ok
+[16:11:21]   200/742 processed, failed=0, mem_ok
+[16:12:58]   250/742 processed, failed=0, mem_ok
+[16:14:32]   300/742 processed, failed=0, mem_ok
+[16:16:04]   350/742 processed, failed=0, mem_ok
+[16:17:50]   400/742 processed, failed=0, mem_ok
+[16:19:37]   450/742 processed, failed=0, mem_ok
+[16:21:04]   500/742 processed, failed=0, mem_ok
+[16:22:53]   550/742 processed, failed=0, mem_ok
+[16:24:24]   600/742 processed, failed=0, mem_ok
+[16:25:58]   650/742 processed, failed=0, mem_ok
+[16:28:14]   700/742 processed, failed=0, mem_ok
+[16:29:51] done: 742 bundles ok, 0 failed ([]...)
+[16:29:51]   bootstrap 0/500 elapsed=0s
+[16:29:54]   bootstrap 100/500 elapsed=3s
+[16:29:57]   bootstrap 200/500 elapsed=5s
+[16:30:00]   bootstrap 300/500 elapsed=8s
+[16:30:02]   bootstrap 400/500 elapsed=11s
+[16:30:05] E4 composite check: maturity measured points within [4,18] months:
+[16:30:05]   Heart: 1 points (['PNM_18']) -> NOT ASSEMBLABLE (<3 joint points with phys anchor); recorded per CI discipline
+[16:30:05]   Gastrocnemius: 1 points (['PNM_18']) -> NOT ASSEMBLABLE (<3 joint points with phys anchor); recorded per CI discipline
+[16:30:05]   Cortex: 1 points (['PNM_18']) -> NOT ASSEMBLABLE (<3 joint points with phys anchor); recorded per CI discipline
+[16:30:05]   Hippocampus: 1 points (['PNM_18']) -> NOT ASSEMBLABLE (<3 joint points with phys anchor); recorded per CI discipline
+[16:30:07] ALL DONE

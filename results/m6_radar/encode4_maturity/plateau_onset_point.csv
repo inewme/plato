@@ -1,0 +1,5 @@
+tissue,dbic_2brk_vs_linear,break_months,plateau_supported,slope_PND4_PND25
+Heart,-2.45,2.0,False,-68.7
+Gastrocnemius,-12.9,0.833,True,-117.7
+Cortex,-0.34,1.2,False,157.4
+Hippocampus,1.36,0.467,False,2.8
