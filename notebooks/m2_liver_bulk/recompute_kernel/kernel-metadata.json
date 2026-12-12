@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m2-func-recompute",
+  "title": "plato-m2-func-recompute",
+  "code_file": "recompute_bulk_func.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets"],
+  "model_sources": []
+}

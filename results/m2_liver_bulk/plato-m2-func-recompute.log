@@ -1,0 +1,36 @@
+[{"stream_name":"stdout","time":6.313955671,"data":"/tmp/geo/counts.csv.gz 40106215 bytes\n"}
+,{"stream_name":"stdout","time":6.93097118,"data":"/tmp/geo/meta.csv.gz 17294 bytes\n"}
+,{"stream_name":"stdout","time":7.005926761,"data":"liver samples in metadata: 55 {'F': 16, 'M': 39}\n"}
+,{"stream_name":"stdout","time":7.010455429,"data":"loading full counts matrix...\n"}
+,{"stream_name":"stdout","time":12.125816916,"data":"counts: (54357, 55)\n"}
+,{"stream_name":"stdout","time":12.508661543,"data":"func geneset coverage: 42/44\n"}
+,{"stream_name":"stdout","time":12.78237732,"data":"\n"}
+,{"stream_name":"stdout","time":12.782416475,"data":"[1] per-age func means (male):\n"}
+,{"stream_name":"stdout","time":12.80141437,"data":"             mean  count\n"}
+,{"stream_name":"stdout","time":12.801450517,"data":"age                     \n"}
+,{"stream_name":"stdout","time":12.801456402,"data":"1    12805.817383      4\n"}
+,{"stream_name":"stdout","time":12.801460642,"data":"3    11711.145996      4\n"}
+,{"stream_name":"stdout","time":12.801464569,"data":"6    10986.475586      4\n"}
+,{"stream_name":"stdout","time":12.801468479,"data":"9    12047.335449      4\n"}
+,{"stream_name":"stdout","time":12.801472577,"data":"12   14300.208008      4\n"}
+,{"stream_name":"stdout","time":12.801476354,"data":"15   12022.186035      4\n"}
+,{"stream_name":"stdout","time":12.801480127,"data":"18   10176.982422      4\n"}
+,{"stream_name":"stdout","time":12.801484121,"data":"21   11701.888184      4\n"}
+,{"stream_name":"stdout","time":12.801487562,"data":"24   12357.753906      3\n"}
+,{"stream_name":"stdout","time":12.801491739,"data":"27   14041.142090      4\n"}
+,{"stream_name":"stdout","time":14.678868997,"data":"\n"}
+,{"stream_name":"stdout","time":14.678905779,"data":"[F] Spearman rho=0.509 (p=0.0441); linear slope=202.04/mo (p=0.0353); net span(first-\u003elast mean)=4642.7; full range of age means=5840.5\n"}
+,{"stream_name":"stdout","time":14.683132189,"data":"\n"}
+,{"stream_name":"stdout","time":14.683170996,"data":"[M] Spearman rho=0.212 (p=0.195); linear slope=24.99/mo (p=0.638); net span(first-\u003elast mean)=1235.3; full range of age means=4123.2\n"}
+,{"stream_name":"stdout","time":14.683177416,"data":"\n"}
+,{"stream_name":"stdout","time":14.683181136,"data":"[2] segmented regression (frozen criteria):\n"}
+,{"stream_name":"stdout","time":14.748073828,"data":"  M: dBIC_1brk=-1.4 dBIC_2brk=-2.2 (both \u003c6 =\u003e linear/monotonic, no breakpoint support)\n"}
+,{"stream_name":"stdout","time":14.784166899,"data":"  F: dBIC_1brk=-1.9 dBIC_2brk=-3.2 (both \u003c6 =\u003e linear/monotonic, no breakpoint support)\n"}
+,{"stream_name":"stdout","time":14.792347191,"data":"DONE\n"}
+,{"stream_name":"stderr","time":18.228634283,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18.228675538,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18.640406747,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18.64043807,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.811421061,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":22.19814788,"data":"[NbConvertApp] Writing 296770 bytes to __results__.html\n"}
+]
