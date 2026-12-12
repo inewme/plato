@@ -1,0 +1,39 @@
+== 1. figshare article 枚举 ==
+  id=23872526 size=134.1MB name=tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad
+  id=23872763 size=308.1MB name=tabula-muris-senis-droplet-processed-official-annotations-Liver.h5ad
+downloaded: /tmp/tms/droplet_liver.h5ad 308.1MB
+
+== 2. 解析 droplet 肝 h5ad ==
+  root keys: ['X', 'obs', 'obsm', 'raw.X', 'raw.var', 'uns', 'var', 'varm']
+  use_raw=True
+  obs Dataset fields: ('index', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'n_counts', 'louvain', 'leiden') rows=7294
+  X: sparse csr shape=(7294, 20138)
+S3 join (cell 列精确): match_rate=1.0000
+cell types: {'hepatocyte': 2929, 'Kupffer cell': 2546, 'endothelial cell of hepatic sinusoid': 675, 'NK cell': 552, 'myeloid leukocyte': 307, 'B cell': 203, 'plasmacytoid dendritic cell': 41, 'hepatic stellate cell': 39, 'duct epithelial cell': 2}
+func coverage 43/44; aging hi 276/300 lo 276/300
+
+== 3. 逐细胞类型伪批量（≥100 细胞/动物计入主表；<100 仅记录）==
+pools: 73 (included 14)
+
+== per-celltype per-age func (droplet liver, included pools) ==
+                           cell_type  age_m  n_animals  func_mean  func_sd  ag_mean  n_cells_mean
+                        Kupffer cell      1          1      23.12      NaN  -201.04        609.00
+                        Kupffer cell     18          1    -429.50      NaN   621.27        221.00
+                        Kupffer cell     30          1   -2069.23      NaN   241.82       1608.00
+                             NK cell      1          1    -506.08      NaN  -189.87        245.00
+                             NK cell     18          1   -1454.57      NaN   282.99        109.00
+endothelial cell of hepatic sinusoid      1          1    -118.74      NaN -1073.34        495.00
+                          hepatocyte      1          2    4873.23   117.19 -3053.36        657.50
+                          hepatocyte      3          3    4596.67   229.48 -2885.09        329.67
+                          hepatocyte     18          1    4782.81      NaN -2065.27        267.00
+                          hepatocyte     21          1    4922.73      NaN -1980.62        250.00
+                   myeloid leukocyte     30          1   -1367.07      NaN   282.37        177.00
+
+hepatocyte func by age (M2 试点口径 4383–4956 平坦，本模块复核):
+ cell_type  age_m  n_animals  func_mean  func_sd  ag_mean  n_cells_mean
+hepatocyte      1          2    4873.23   117.19 -3053.36        657.50
+hepatocyte      3          3    4596.67   229.48 -2885.09        329.67
+hepatocyte     18          1    4782.81      NaN -2065.27        267.00
+hepatocyte     21          1    4922.73      NaN -1980.62        250.00
+
+saved liver_celltype_func_trajectories.png

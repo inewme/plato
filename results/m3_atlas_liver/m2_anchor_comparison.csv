@@ -1,0 +1,6 @@
+quantity,m2,m3
+delta_bic_2brk(M aging),5.2,5.2
+delta_bic_1brk(M aging),8.6,8.6
+seg1_slope(M aging),298.5,298.5
+seg2_slope(M aging),118.1,118.1
+hpd_t(M aging),"[4.5,13.5]","[4.5,13.5]"

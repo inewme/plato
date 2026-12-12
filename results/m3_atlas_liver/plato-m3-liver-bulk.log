@@ -1,0 +1,119 @@
+[{"stream_name":"stdout","time":3.876125134,"data":"plato_assets loaded: 300 aging_high, 300 aging_low genes\n"}
+,{"stream_name":"stdout","time":6.9022705989999995,"data":"/tmp/geo/counts.csv.gz 40106215 bytes\n"}
+,{"stream_name":"stdout","time":7.640571928,"data":"/tmp/geo/meta.csv.gz 17294 bytes\n"}
+,{"stream_name":"stdout","time":7.710780621,"data":"metadata tissues: ['BAT', 'Bone', 'Brain', 'GAT', 'Heart', 'Kidney', 'Limb_Muscle', 'Liver', 'Lung', 'MAT', 'Marrow', 'NA1', 'NA10', 'NA11', 'NA12', 'NA13', 'NA14', 'NA2', 'NA3', 'NA4', 'NA5', 'NA6', 'NA7', 'NA8', 'NA9', 'Pancreas', 'SCAT', 'Skin', 'Small_Intestine', 'Spleen', 'WBC']\n"}
+,{"stream_name":"stdout","time":7.715412739,"data":"Liver rows: 55\n"}
+,{"stream_name":"stdout","time":7.723404414,"data":"characteristics: age  characteristics: sex\n"}
+,{"stream_name":"stdout","time":7.723420354,"data":"1                     f                       2\n"}
+,{"stream_name":"stdout","time":7.723424874,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.723428114,"data":"12                    f                       2\n"}
+,{"stream_name":"stdout","time":7.723430994,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.723434004,"data":"15                    f                       2\n"}
+,{"stream_name":"stdout","time":7.723437104,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.723440074,"data":"18                    f                       2\n"}
+,{"stream_name":"stdout","time":7.723443164,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.723446214,"data":"21                    f                       2\n"}
+,{"stream_name":"stdout","time":7.723449374,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.723452754,"data":"24                    m                       3\n"}
+,{"stream_name":"stdout","time":7.723455874,"data":"27                    m                       4\n"}
+,{"stream_name":"stdout","time":7.723458694,"data":"3                     f                       2\n"}
+,{"stream_name":"stdout","time":7.723461604,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.723464454,"data":"6                     f                       2\n"}
+,{"stream_name":"stdout","time":7.723467324,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.723470184,"data":"9                     f                       2\n"}
+,{"stream_name":"stdout","time":7.723473014,"data":"                      m                       4\n"}
+,{"stream_name":"stdout","time":7.7295894910000005,"data":"matched sample columns: 55 / 55\n"}
+,{"stream_name":"stdout","time":9.051144036,"data":"counts: (54357, 55)\n"}
+,{"stream_name":"stdout","time":9.055860566,"data":"geneset coverage: {'aging_high': 300, 'aging_low': 300} / 300 300\n"}
+,{"stream_name":"stdout","time":9.268476034,"data":"\n"}
+,{"stream_name":"stdout","time":9.268501834,"data":"== per-age mean aging (male) == age_months\n"}
+,{"stream_name":"stdout","time":9.268505904,"data":"1.0    -3996.3\n"}
+,{"stream_name":"stdout","time":9.268508984,"data":"3.0    -3720.1\n"}
+,{"stream_name":"stdout","time":9.268512064,"data":"6.0    -2389.6\n"}
+,{"stream_name":"stdout","time":9.268515314,"data":"9.0    -2489.7\n"}
+,{"stream_name":"stdout","time":9.268518174,"data":"12.0   -1795.8\n"}
+,{"stream_name":"stdout","time":9.268521544,"data":"15.0   -1669.5\n"}
+,{"stream_name":"stdout","time":9.268524584,"data":"18.0   -1120.3\n"}
+,{"stream_name":"stdout","time":9.268566614,"data":"21.0    -979.4\n"}
+,{"stream_name":"stdout","time":9.268573254,"data":"24.0    -410.7\n"}
+,{"stream_name":"stdout","time":9.268576234,"data":"27.0    -116.7\n"}
+,{"stream_name":"stderr","time":10.918269994,"data":"/kaggle/src/script.py:129: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":10.918329314,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":10.918334764,"data":"/kaggle/src/script.py:130: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":10.918338414,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":10.918341804,"data":"/kaggle/src/script.py:133: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":10.918344744,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":10.932470674,"data":"\n"}
+,{"stream_name":"stdout","time":10.932499264,"data":"== direction sanity == organ sex  spearman_rho  p_value expected  pass\n"}
+,{"stream_name":"stdout","time":10.932503914,"data":"Liver   F         0.846 3.60e-05       up  True\n"}
+,{"stream_name":"stdout","time":10.932507364,"data":"Liver   M         0.943 3.21e-19       up  True\n"}
+,{"stream_name":"stdout","time":10.934465624,"data":"== LOO noise == organ sex  n_ages  min_reps  delta_noise_mean  delta_noise_max  score_span_first_to_last  delta_bio_10pct  noise_lt_bio\n"}
+,{"stream_name":"stdout","time":10.934482654,"data":"Liver   F       8         2               NaN              NaN                 2325.7393         232.5739         False\n"}
+,{"stream_name":"stdout","time":10.934486874,"data":"Liver   M      10         3          107.0421         274.2974                 3879.6230         387.9623          True\n"}
+,{"stream_name":"stdout","time":10.985614823,"data":"\n"}
+,{"stream_name":"stdout","time":10.985648143,"data":"== F verdict ==                                           0\n"}
+,{"stream_name":"stdout","time":10.985653083,"data":"organ                                 Liver\n"}
+,{"stream_name":"stdout","time":10.985656443,"data":"sex                                       F\n"}
+,{"stream_name":"stdout","time":10.985659553,"data":"role                            descriptive\n"}
+,{"stream_name":"stdout","time":10.985662683,"data":"n_obs                                    16\n"}
+,{"stream_name":"stdout","time":10.985665763,"data":"delta_bic_2brk                          1.9\n"}
+,{"stream_name":"stdout","time":10.985669093,"data":"verdict_dual                      monotonic\n"}
+,{"stream_name":"stdout","time":10.985672113,"data":"dual_reasons              delta_bic=1.9\u003c6.0\n"}
+,{"stream_name":"stdout","time":10.985675413,"data":"delta_bic_1brk                         -0.1\n"}
+,{"stream_name":"stdout","time":10.985678683,"data":"single_turn                               0\n"}
+,{"stream_name":"stdout","time":10.985681783,"data":"t_ci_low                                NaN\n"}
+,{"stream_name":"stdout","time":10.985685173,"data":"t_ci_high                               NaN\n"}
+,{"stream_name":"stdout","time":10.985688283,"data":"t_reportable                              0\n"}
+,{"stream_name":"stdout","time":10.985691023,"data":"t_ci_flags            delta_bic_1brk=-0.1\u003c6\n"}
+,{"stream_name":"stdout","time":10.985693973,"data":"hpd                                      NA\n"}
+,{"stream_name":"stdout","time":10.985696743,"data":"boot_success                            NaN\n"}
+,{"stream_name":"stdout","time":10.985699833,"data":"s1                                      NaN\n"}
+,{"stream_name":"stdout","time":10.985719253,"data":"s2                                      NaN\n"}
+,{"stream_name":"stdout","time":10.985721433,"data":"s1_ci                                    NA\n"}
+,{"stream_name":"stdout","time":10.985723303,"data":"slope_ratio                             NaN\n"}
+,{"stream_name":"stdout","time":10.985725163,"data":"ratio_ci                                 NA\n"}
+,{"stream_name":"stdout","time":10.985727013,"data":"ratio_class                              NA\n"}
+,{"stream_name":"stdout","time":10.985728923,"data":"t2_midpoint_internal                    NaN\n"}
+,{"stream_name":"stdout","time":13.691016486,"data":"\n"}
+,{"stream_name":"stdout","time":13.691052377,"data":"== M verdict ==                                                      0\n"}
+,{"stream_name":"stdout","time":13.691056917000001,"data":"organ                                            Liver\n"}
+,{"stream_name":"stdout","time":13.691060297,"data":"sex                                                  M\n"}
+,{"stream_name":"stdout","time":13.691063577,"data":"role                                              main\n"}
+,{"stream_name":"stdout","time":13.691066706,"data":"n_obs                                               39\n"}
+,{"stream_name":"stdout","time":13.691069917,"data":"delta_bic_2brk                                     5.2\n"}
+,{"stream_name":"stdout","time":13.691072977,"data":"verdict_dual                                 monotonic\n"}
+,{"stream_name":"stdout","time":13.691075946,"data":"dual_reasons                         delta_bic=5.2\u003c6.0\n"}
+,{"stream_name":"stdout","time":13.691079546,"data":"delta_bic_1brk                                     8.6\n"}
+,{"stream_name":"stdout","time":13.691083066000001,"data":"single_turn                                          1\n"}
+,{"stream_name":"stdout","time":13.691086257,"data":"t_ci_low                                           4.5\n"}
+,{"stream_name":"stdout","time":13.691089506,"data":"t_ci_high                                         16.5\n"}
+,{"stream_name":"stdout","time":13.691092886,"data":"t_reportable                                         1\n"}
+,{"stream_name":"stdout","time":13.691096157,"data":"t_ci_flags            touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":13.691099157,"data":"hpd                                         [4.5,13.5]\n"}
+,{"stream_name":"stdout","time":13.691102317,"data":"boot_success                                       1.0\n"}
+,{"stream_name":"stdout","time":13.691105606,"data":"s1                                               298.5\n"}
+,{"stream_name":"stdout","time":13.691108846,"data":"s2                                               118.1\n"}
+,{"stream_name":"stdout","time":13.691111857,"data":"s1_ci                                    (181.2,482.5)\n"}
+,{"stream_name":"stdout","time":13.691114737,"data":"slope_ratio                                      0.396\n"}
+,{"stream_name":"stdout","time":13.691117617,"data":"ratio_ci                                 (0.217,0.615)\n"}
+,{"stream_name":"stdout","time":13.691128926,"data":"ratio_class                               deceleration\n"}
+,{"stream_name":"stdout","time":13.691132317,"data":"t2_midpoint_internal                              10.5\n"}
+,{"stream_name":"stdout","time":13.695998816,"data":"\n"}
+,{"stream_name":"stdout","time":13.696018266,"data":"== structure verdict == organ sex        role  n_obs  delta_bic_2brk verdict_dual      dual_reasons  delta_bic_1brk  single_turn  t_ci_low  t_ci_high  t_reportable                       t_ci_flags        hpd  boot_success    s1    s2         s1_ci  slope_ratio      ratio_ci  ratio_class  t2_midpoint_internal\n"}
+,{"stream_name":"stdout","time":13.696039986,"data":"Liver   F descriptive     16             1.9    monotonic delta_bic=1.9\u003c6.0            -0.1            0       NaN        NaN             0            delta_bic_1brk=-0.1\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":13.696044706,"data":"Liver   M        main     39             5.2    monotonic delta_bic=5.2\u003c6.0             8.6            1       4.5       16.5             1 touch_edge=False; too_wide=False [4.5,13.5]           1.0 298.5 118.1 (181.2,482.5)        0.396 (0.217,0.615) deceleration                  10.5\n"}
+,{"stream_name":"stdout","time":13.699920366,"data":"\n"}
+,{"stream_name":"stdout","time":13.699947236,"data":"== M2 anchor comparison ==                quantity         m2         m3\n"}
+,{"stream_name":"stdout","time":13.699950575999999,"data":"delta_bic_2brk(M aging)        5.2        5.2\n"}
+,{"stream_name":"stdout","time":13.699952576,"data":"delta_bic_1brk(M aging)        8.6        8.6\n"}
+,{"stream_name":"stdout","time":13.699954525999999,"data":"    seg1_slope(M aging)      298.5      298.5\n"}
+,{"stream_name":"stdout","time":13.699956506,"data":"    seg2_slope(M aging)      118.1      118.1\n"}
+,{"stream_name":"stdout","time":13.699958386,"data":"         hpd_t(M aging) [4.5,13.5] [4.5,13.5]\n"}
+,{"stream_name":"stdout","time":13.699960286,"data":"DONE\n"}
+,{"stream_name":"stderr","time":16.226736565,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16.226774454,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":16.566974118,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":16.567010977,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":18.728573966,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19.865774626,"data":"[NbConvertApp] Writing 349175 bytes to __results__.html\n"}
+]

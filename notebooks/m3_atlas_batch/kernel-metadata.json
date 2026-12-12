@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m3-atlas-batch",
+  "title": "plato-m3-atlas-batch",
+  "code_file": "m3_atlas.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets"],
+  "model_sources": []
+}

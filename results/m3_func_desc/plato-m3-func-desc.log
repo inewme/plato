@@ -1,0 +1,48 @@
+[{"stream_name":"stdout","time":3.8272241449999997,"data":"== 1. figshare article 枚举 ==\n"}
+,{"stream_name":"stdout","time":4.433949651,"data":"  id=23872526 size=134.1MB name=tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad\n"}
+,{"stream_name":"stdout","time":4.433986568,"data":"  id=23872763 size=308.1MB name=tabula-muris-senis-droplet-processed-official-annotations-Liver.h5ad\n"}
+,{"stream_name":"stdout","time":8.353286894,"data":"downloaded: /tmp/tms/droplet_liver.h5ad 308.1MB\n"}
+,{"stream_name":"stdout","time":12.739302814,"data":"\n"}
+,{"stream_name":"stdout","time":12.739354634,"data":"== 2. 解析 droplet 肝 h5ad ==\n"}
+,{"stream_name":"stdout","time":13.399362319,"data":"  root keys: ['X', 'obs', 'obsm', 'raw.X', 'raw.var', 'uns', 'var', 'varm']\n"}
+,{"stream_name":"stdout","time":13.39940974,"data":"  use_raw=True\n"}
+,{"stream_name":"stdout","time":13.399416118,"data":"  obs Dataset fields: ('index', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'n_counts', 'louvain', 'leiden') rows=7294\n"}
+,{"stream_name":"stdout","time":13.399423416,"data":"  X: sparse csr shape=(7294, 20138)\n"}
+,{"stream_name":"stdout","time":13.52610106,"data":"S3 join (cell 列精确): match_rate=1.0000\n"}
+,{"stream_name":"stdout","time":13.552292354,"data":"cell types: {'hepatocyte': 2929, 'Kupffer cell': 2546, 'endothelial cell of hepatic sinusoid': 675, 'NK cell': 552, 'myeloid leukocyte': 307, 'B cell': 203, 'plasmacytoid dendritic cell': 41, 'hepatic stellate cell': 39, 'duct epithelial cell': 2}\n"}
+,{"stream_name":"stdout","time":13.564380216,"data":"func coverage 43/44; aging hi 276/300 lo 276/300\n"}
+,{"stream_name":"stdout","time":13.564420004,"data":"\n"}
+,{"stream_name":"stdout","time":13.564424504,"data":"== 3. 逐细胞类型伪批量（≥100 细胞/动物计入主表；\u003c100 仅记录）==\n"}
+,{"stream_name":"stdout","time":13.689591945,"data":"pools: 73 (included 14)\n"}
+,{"stream_name":"stdout","time":13.779163961,"data":"\n"}
+,{"stream_name":"stdout","time":13.779190943,"data":"== per-celltype per-age func (droplet liver, included pools) ==\n"}
+,{"stream_name":"stdout","time":13.787270633,"data":"                           cell_type  age_m  n_animals  func_mean  func_sd  ag_mean  n_cells_mean\n"}
+,{"stream_name":"stdout","time":13.787307084,"data":"                        Kupffer cell      1          1      23.12      NaN  -201.04        609.00\n"}
+,{"stream_name":"stdout","time":13.787312413,"data":"                        Kupffer cell     18          1    -429.50      NaN   621.27        221.00\n"}
+,{"stream_name":"stdout","time":13.787316811,"data":"                        Kupffer cell     30          1   -2069.23      NaN   241.82       1608.00\n"}
+,{"stream_name":"stdout","time":13.787321146,"data":"                             NK cell      1          1    -506.08      NaN  -189.87        245.00\n"}
+,{"stream_name":"stdout","time":13.787325576,"data":"                             NK cell     18          1   -1454.57      NaN   282.99        109.00\n"}
+,{"stream_name":"stdout","time":13.787329796,"data":"endothelial cell of hepatic sinusoid      1          1    -118.74      NaN -1073.34        495.00\n"}
+,{"stream_name":"stdout","time":13.787333653,"data":"                          hepatocyte      1          2    4873.23   117.19 -3053.36        657.50\n"}
+,{"stream_name":"stdout","time":13.787337627,"data":"                          hepatocyte      3          3    4596.67   229.48 -2885.09        329.67\n"}
+,{"stream_name":"stdout","time":13.787341764,"data":"                          hepatocyte     18          1    4782.81      NaN -2065.27        267.00\n"}
+,{"stream_name":"stdout","time":13.787366817,"data":"                          hepatocyte     21          1    4922.73      NaN -1980.62        250.00\n"}
+,{"stream_name":"stdout","time":13.787371221,"data":"                   myeloid leukocyte     30          1   -1367.07      NaN   282.37        177.00\n"}
+,{"stream_name":"stdout","time":13.787973998,"data":"\n"}
+,{"stream_name":"stdout","time":13.787994145999999,"data":"hepatocyte func by age (M2 试点口径 4383–4956 平坦，本模块复核):\n"}
+,{"stream_name":"stdout","time":13.790290575,"data":" cell_type  age_m  n_animals  func_mean  func_sd  ag_mean  n_cells_mean\n"}
+,{"stream_name":"stdout","time":13.790312015,"data":"hepatocyte      1          2    4873.23   117.19 -3053.36        657.50\n"}
+,{"stream_name":"stdout","time":13.790317719,"data":"hepatocyte      3          3    4596.67   229.48 -2885.09        329.67\n"}
+,{"stream_name":"stdout","time":13.790322306,"data":"hepatocyte     18          1    4782.81      NaN -2065.27        267.00\n"}
+,{"stream_name":"stdout","time":13.790326696,"data":"hepatocyte     21          1    4922.73      NaN -1980.62        250.00\n"}
+,{"stream_name":"stdout","time":15.532905761,"data":"\n"}
+,{"stream_name":"stdout","time":15.532947331,"data":"saved liver_celltype_func_trajectories.png\n"}
+,{"stream_name":"stdout","time":15.532956499,"data":"\n"}
+,{"stream_name":"stdout","time":15.533011324,"data":"DONE (descriptive module only — no verdicts, no gates)\n"}
+,{"stream_name":"stderr","time":18.892560374,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18.892600497,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19.248422409,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19.248452494,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21.296221346,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":22.740296429,"data":"[NbConvertApp] Writing 343934 bytes to __results__.html\n"}
+]

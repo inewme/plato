@@ -1,0 +1,3 @@
+organ,sex,n_ages,min_reps,delta_noise_mean,delta_noise_max,score_span_first_to_last,delta_bio_10pct,noise_lt_bio
+Liver,F,8,2,,,2325.7393,232.5739,False
+Liver,M,10,3,107.0421,274.2974,3879.623,387.9623,True

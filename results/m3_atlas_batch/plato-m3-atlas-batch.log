@@ -1,0 +1,251 @@
+[{"stream_name":"stdout","time":4.274323511,"data":"plato_assets loaded: 300 aging_high, 300 aging_low genes\n"}
+,{"stream_name":"stdout","time":4.274379483,"data":"== covariates (commit 2578ed1, frozen) ==\n"}
+,{"stream_name":"stdout","time":4.274384095,"data":"  BAT             A=0.5  B=3\n"}
+,{"stream_name":"stdout","time":4.2743866950000005,"data":"  GAT             A=1.5  B=4\n"}
+,{"stream_name":"stdout","time":4.274389072,"data":"  MAT             A=1.0  B=4\n"}
+,{"stream_name":"stdout","time":4.274391451,"data":"  SCAT            A=1.0  B=4\n"}
+,{"stream_name":"stdout","time":4.274393759,"data":"  WBC             A=2.0  B=1\n"}
+,{"stream_name":"stdout","time":4.274396072,"data":"  bone            A=5.0  B=2\n"}
+,{"stream_name":"stdout","time":4.274398598,"data":"  brain           A=3.0  B=5\n"}
+,{"stream_name":"stdout","time":4.2744012399999995,"data":"  heart           A=1.0  B=5\n"}
+,{"stream_name":"stdout","time":4.27440362,"data":"  kidney          A=0.5  B=4\n"}
+,{"stream_name":"stdout","time":4.274405956,"data":"  liver           A=1.0  B=5\n"}
+,{"stream_name":"stdout","time":4.2744082930000005,"data":"  lung            A=1.0  B=4\n"}
+,{"stream_name":"stdout","time":4.274410843,"data":"  marrow          A=1.0  B=1\n"}
+,{"stream_name":"stdout","time":4.274413245,"data":"  muscle          A=1.5  B=3\n"}
+,{"stream_name":"stdout","time":4.274415588,"data":"  pancreas        A=1.0  B=5\n"}
+,{"stream_name":"stdout","time":4.274417915,"data":"  skin            A=1.5  B=2\n"}
+,{"stream_name":"stdout","time":4.274420479,"data":"  small_intestine A=1.0  B=3\n"}
+,{"stream_name":"stdout","time":4.274463195,"data":"  spleen          A=1.0  B=1\n"}
+,{"stream_name":"stdout","time":5.389274535,"data":"/tmp/geo/counts.csv.gz 40106215 bytes\n"}
+,{"stream_name":"stdout","time":5.55297677,"data":"/tmp/geo/meta.csv.gz 17294 bytes\n"}
+,{"stream_name":"stdout","time":5.63349123,"data":"age column raw values: {'1': 102, '9': 102, '12': 101, '15': 101, '6': 99, '18': 99, '3': 98, '21': 97, '27': 68, '24': 66, 'NA1': 1, 'NA2': 1, 'NA3': 1, 'NA4': 1, 'NA5': 1, 'NA6': 1, 'NA7': 1, 'NA8': 1, 'NA9': 1, 'NA10': 1, 'NA11': 1, 'NA12': 1, 'NA13': 1, 'NA14': 1}\n"}
+,{"stream_name":"stdout","time":5.651077577,"data":"WARNING dropping 14 non-numeric age rows: [{'Sample name': 'B14_384Bulk_Plate3_S38', 'characteristics: age': 'NA1'}, {'Sample name': 'D14_384Bulk_Plate3_S86', 'characteristics: age': 'NA2'}, {'Sample name': 'E14_384Bulk_Plate3_S110', 'characteristics: age': 'NA3'}, {'Sample name': 'F14_384Bulk_Plate3_S134', 'characteristics: age': 'NA4'}, {'Sample name': 'G14_384Bulk_Plate3_S158', 'characteristics: age': 'NA5'}, {'Sample name': 'H14_384Bulk_Plate3_S182', 'characteristics: age': 'NA6'}, {'Sample name': 'I14_384Bulk_Plate3_S206', 'characteristics: age': 'NA7'}, {'Sample name': 'J14_384Bulk_Plate3_S230', 'characteristics: age': 'NA8'}, {'Sample name': 'K14_384Bulk_Plate3_S254', 'characteristics: age': 'NA9'}, {'Sample name': 'L14_384Bulk_Plate3_S278', 'characteristics: age': 'NA10'}]\n"}
+,{"stream_name":"stdout","time":5.658915417,"data":"\n"}
+,{"stream_name":"stdout","time":5.658953421,"data":"== metadata tissue strings ==\n"}
+,{"stream_name":"stdout","time":5.659361792,"data":"  BAT: n=54\n"}
+,{"stream_name":"stdout","time":5.659747143,"data":"  Bone: n=55\n"}
+,{"stream_name":"stdout","time":5.660100263,"data":"  Brain: n=56\n"}
+,{"stream_name":"stdout","time":5.660479207,"data":"  GAT: n=56\n"}
+,{"stream_name":"stdout","time":5.661189659,"data":"  Heart: n=54\n"}
+,{"stream_name":"stdout","time":5.661772416,"data":"  Kidney: n=55\n"}
+,{"stream_name":"stdout","time":5.662164013,"data":"  Limb_Muscle: n=54\n"}
+,{"stream_name":"stdout","time":5.662464102,"data":"  Liver: n=55\n"}
+,{"stream_name":"stdout","time":5.662763618,"data":"  Lung: n=55\n"}
+,{"stream_name":"stdout","time":5.663140001,"data":"  MAT: n=56\n"}
+,{"stream_name":"stdout","time":5.663522401,"data":"  Marrow: n=54\n"}
+,{"stream_name":"stdout","time":5.663868145,"data":"  Pancreas: n=56\n"}
+,{"stream_name":"stdout","time":5.664169549,"data":"  SCAT: n=56\n"}
+,{"stream_name":"stdout","time":5.664539788,"data":"  Skin: n=51\n"}
+,{"stream_name":"stdout","time":5.664871331,"data":"  Small_Intestine: n=55\n"}
+,{"stream_name":"stdout","time":5.665199278,"data":"  Spleen: n=56\n"}
+,{"stream_name":"stdout","time":5.665645962,"data":"  WBC: n=55\n"}
+,{"stream_name":"stdout","time":5.665877867,"data":"mapped: {'BAT': 'BAT', 'GAT': 'GAT', 'MAT': 'MAT', 'SCAT': 'SCAT', 'Small_Intestine': 'small_intestine', 'Bone': 'bone', 'Brain': 'brain', 'Heart': 'heart', 'Kidney': 'kidney', 'Limb_Muscle': 'muscle', 'Liver': 'liver', 'Lung': 'lung', 'Marrow': 'marrow', 'Pancreas': 'pancreas', 'Skin': 'skin', 'Spleen': 'spleen', 'WBC': 'WBC'}\n"}
+,{"stream_name":"stdout","time":5.665894048,"data":"organs not found in metadata: []\n"}
+,{"stream_name":"stdout","time":5.66680976,"data":"counts header n_cols: 948\n"}
+,{"stream_name":"stdout","time":5.721756832,"data":"samples with count columns: 933\n"}
+,{"stream_name":"stdout","time":11.301067869,"data":"counts matrix: (54357, 933)\n"}
+,{"stream_name":"stdout","time":11.308759577,"data":"geneset coverage: aging_high 300/300, aging_low 300/300\n"}
+,{"stream_name":"stdout","time":18.475130085,"data":"\n"}
+,{"stream_name":"stdout","time":18.475170456,"data":"===== BAT (54 samples) =====\n"}
+,{"stream_name":"stderr","time":18.489850633,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":18.489885188,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.48989146,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.489895241,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.490283203,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.490306172,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":18.547537653,"data":"  F: dual_dBIC=2.7 1brk_dBIC=1.2 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=1.2\u003c6\n"}
+,{"stream_name":"stdout","time":18.594166497,"data":"  M: dual_dBIC=-2.7 1brk_dBIC=0.3 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=0.3\u003c6\n"}
+,{"stream_name":"stdout","time":18.595183213,"data":"\n"}
+,{"stream_name":"stdout","time":18.595222633,"data":"===== GAT (56 samples) =====\n"}
+,{"stream_name":"stderr","time":18.597728484,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":18.597775071,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.597782025,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.59778657,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.597849409,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.597867015,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":18.624295861,"data":"  F: dual_dBIC=-3.1 1brk_dBIC=-1.1 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.1\u003c6\n"}
+,{"stream_name":"stdout","time":18.6706127,"data":"  M: dual_dBIC=-3.4 1brk_dBIC=-0.9 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-0.9\u003c6\n"}
+,{"stream_name":"stdout","time":18.671451342,"data":"\n"}
+,{"stream_name":"stdout","time":18.67148093,"data":"===== MAT (56 samples) =====\n"}
+,{"stream_name":"stderr","time":18.673850885,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":18.673900733,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.673906713,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.67391085,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.673927464,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.673931709,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":18.716584184,"data":"  F: dual_dBIC=2.1 1brk_dBIC=-1.3 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.3\u003c6\n"}
+,{"stream_name":"stdout","time":18.775339986,"data":"  M: dual_dBIC=-3.4 1brk_dBIC=-2.5 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-2.5\u003c6\n"}
+,{"stream_name":"stdout","time":18.776391792,"data":"\n"}
+,{"stream_name":"stdout","time":18.776419219,"data":"===== SCAT (56 samples) =====\n"}
+,{"stream_name":"stderr","time":18.778733111,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":18.778763115,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.778768376,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.778772594,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.778780711,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.778785191,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":18.816635749,"data":"  F: dual_dBIC=-4.3 1brk_dBIC=-1.7 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.7\u003c6\n"}
+,{"stream_name":"stdout","time":18.86523135,"data":"  M: dual_dBIC=0.0 1brk_dBIC=3.2 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=3.2\u003c6\n"}
+,{"stream_name":"stdout","time":18.865998262,"data":"\n"}
+,{"stream_name":"stdout","time":18.866014765,"data":"===== WBC (55 samples) =====\n"}
+,{"stream_name":"stderr","time":18.868286236,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":18.868320715,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.868326822,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.868331705,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.868370754,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.86841,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":18.917072497,"data":"  F: dual_dBIC=-4.2 1brk_dBIC=-2.5 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-2.5\u003c6\n"}
+,{"stream_name":"stdout","time":18.951358867,"data":"  M: dual_dBIC=-3.0 1brk_dBIC=-0.7 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-0.7\u003c6\n"}
+,{"stream_name":"stdout","time":18.952133391,"data":"\n"}
+,{"stream_name":"stdout","time":18.952159292,"data":"===== bone (55 samples) =====\n"}
+,{"stream_name":"stderr","time":18.954443552,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":18.95447244,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.954477968,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.954481943,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":18.954486376,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":18.954490291,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":18.97667287,"data":"  F: dual_dBIC=-0.1 1brk_dBIC=2.2 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=2.2\u003c6\n"}
+,{"stream_name":"stdout","time":19.009813521,"data":"  M: dual_dBIC=-0.7 1brk_dBIC=2.6 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=2.6\u003c6\n"}
+,{"stream_name":"stdout","time":19.010576558,"data":"\n"}
+,{"stream_name":"stdout","time":19.010600855,"data":"===== brain (56 samples) =====\n"}
+,{"stream_name":"stderr","time":19.01277676,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":19.01280972,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.012815907,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.012820068,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.012875128,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.01289294,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":19.044076151,"data":"  F: dual_dBIC=-3.3 1brk_dBIC=-1.2 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.2\u003c6\n"}
+,{"stream_name":"stdout","time":19.076900108,"data":"  M: dual_dBIC=-6.2 1brk_dBIC=-2.6 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-2.6\u003c6\n"}
+,{"stream_name":"stdout","time":19.077553169,"data":"\n"}
+,{"stream_name":"stdout","time":19.077575642,"data":"===== heart (54 samples) =====\n"}
+,{"stream_name":"stderr","time":19.080294021,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":19.080324433,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.080410346,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.080426841,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.08064219,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.080651634,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":19.118090244,"data":"  F: dual_dBIC=-0.4 1brk_dBIC=-1.9 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.9\u003c6\n"}
+,{"stream_name":"stdout","time":19.152451643,"data":"  M: dual_dBIC=0.6 1brk_dBIC=-2.9 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-2.9\u003c6\n"}
+,{"stream_name":"stdout","time":19.153359164,"data":"\n"}
+,{"stream_name":"stdout","time":19.153384411,"data":"===== kidney (55 samples) =====\n"}
+,{"stream_name":"stderr","time":19.155551345,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":19.155584451,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.155590878,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.155595363,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.155633876,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.155639951,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":19.184474358,"data":"  F: dual_dBIC=-3.1 1brk_dBIC=-1.3 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.3\u003c6\n"}
+,{"stream_name":"stdout","time":19.230235729,"data":"  M: dual_dBIC=-5.1 1brk_dBIC=-1.7 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.7\u003c6\n"}
+,{"stream_name":"stdout","time":19.231010195,"data":"\n"}
+,{"stream_name":"stdout","time":19.23102899,"data":"===== liver (55 samples) =====\n"}
+,{"stream_name":"stderr","time":19.23330224,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":19.233339757,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.23334542,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.233349607,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":19.23340854,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":19.233415472,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":19.27562233,"data":"  F: dual_dBIC=1.9 1brk_dBIC=-0.1 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-0.1\u003c6\n"}
+,{"stream_name":"stdout","time":22.606120002,"data":"  M: dual_dBIC=5.2 1brk_dBIC=8.6 verdict=monotonic single_turn=1 t_ci=[4.5,16.5] hpd=[4.5,13.5] ratio=0.396(deceleration) t2mid=10.5 | flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":22.606855546,"data":"\n"}
+,{"stream_name":"stdout","time":22.606873016,"data":"===== lung (55 samples) =====\n"}
+,{"stream_name":"stderr","time":22.60947128,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":22.609505489,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.609527242,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.609530581,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.609533384,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.609535939,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":22.649408349,"data":"  F: dual_dBIC=-1.2 1brk_dBIC=-1.3 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.3\u003c6\n"}
+,{"stream_name":"stdout","time":22.675525619,"data":"  M: dual_dBIC=-4.6 1brk_dBIC=-1.3 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.3\u003c6\n"}
+,{"stream_name":"stdout","time":22.676358569,"data":"\n"}
+,{"stream_name":"stdout","time":22.67638371,"data":"===== marrow (54 samples) =====\n"}
+,{"stream_name":"stderr","time":22.678643998,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":22.678686031,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.678693203999998,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.678697525,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.678714571,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.678719335,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":22.709503712,"data":"  F: dual_dBIC=3.2 1brk_dBIC=0.5 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=0.5\u003c6\n"}
+,{"stream_name":"stdout","time":22.744001742000002,"data":"  M: dual_dBIC=-3.9 1brk_dBIC=-0.5 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-0.5\u003c6\n"}
+,{"stream_name":"stdout","time":22.744818807,"data":"\n"}
+,{"stream_name":"stdout","time":22.744842602,"data":"===== muscle (54 samples) =====\n"}
+,{"stream_name":"stderr","time":22.747006707,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":22.747031572,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.747036832,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.747060498,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.747184582,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.747200497,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":22.793402795,"data":"  F: dual_dBIC=-1.2 1brk_dBIC=-1.4 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.4\u003c6\n"}
+,{"stream_name":"stdout","time":22.837322058,"data":"  M: dual_dBIC=-3.6 1brk_dBIC=-0.9 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-0.9\u003c6\n"}
+,{"stream_name":"stdout","time":22.838077581,"data":"\n"}
+,{"stream_name":"stdout","time":22.838104066,"data":"===== pancreas (56 samples) =====\n"}
+,{"stream_name":"stderr","time":22.840323585,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":22.840372305,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.840378826,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.840383488,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.840400116,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.840404585,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":22.875267213,"data":"  F: dual_dBIC=6.8 1brk_dBIC=-0.6 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-0.6\u003c6\n"}
+,{"stream_name":"stdout","time":22.906686955,"data":"  M: dual_dBIC=-2.7 1brk_dBIC=-1.0 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.0\u003c6\n"}
+,{"stream_name":"stdout","time":22.907779547,"data":"\n"}
+,{"stream_name":"stdout","time":22.907807258,"data":"===== skin (51 samples) =====\n"}
+,{"stream_name":"stderr","time":22.910379332,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":22.910408108,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.91041465,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.910418944,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.910569261,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.910585465,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":22.937590797,"data":"  F: dual_dBIC=0.2 1brk_dBIC=2.9 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=2.9\u003c6\n"}
+,{"stream_name":"stdout","time":22.974753693,"data":"  M: dual_dBIC=-5.9 1brk_dBIC=-2.8 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-2.8\u003c6\n"}
+,{"stream_name":"stdout","time":22.975542514,"data":"\n"}
+,{"stream_name":"stdout","time":22.97557302,"data":"===== small_intestine (55 samples) =====\n"}
+,{"stream_name":"stderr","time":22.977940099,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":22.977975282,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.977980371,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.977984143,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":22.977987092,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":22.977989813,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":23.016936047,"data":"  F: dual_dBIC=-1.0 1brk_dBIC=-1.2 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.2\u003c6\n"}
+,{"stream_name":"stdout","time":23.054397002,"data":"  M: dual_dBIC=3.7 1brk_dBIC=1.5 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=1.5\u003c6\n"}
+,{"stream_name":"stdout","time":23.055171557,"data":"\n"}
+,{"stream_name":"stdout","time":23.05521022,"data":"===== spleen (56 samples) =====\n"}
+,{"stream_name":"stderr","time":23.057434967,"data":"/kaggle/src/script.py:267: RuntimeWarning: Mean of empty slice\n"}
+,{"stream_name":"stderr","time":23.057462229,"data":"  \"delta_noise_mean\": round(float(np.nanmean(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":23.057467667,"data":"/kaggle/src/script.py:268: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":23.057471722,"data":"  \"delta_noise_max\": round(float(np.nanmax(jack_std)), 4),\n"}
+,{"stream_name":"stderr","time":23.05755365,"data":"/kaggle/src/script.py:271: RuntimeWarning: All-NaN axis encountered\n"}
+,{"stream_name":"stderr","time":23.057572221,"data":"  \"noise_lt_bio\": bool(np.nanmax(jack_std) \u003c abs(span) * 0.10)})\n"}
+,{"stream_name":"stdout","time":23.094540615,"data":"  F: dual_dBIC=1.5 1brk_dBIC=-1.3 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-1.3\u003c6\n"}
+,{"stream_name":"stdout","time":23.132808111,"data":"  M: dual_dBIC=-5.5 1brk_dBIC=-3.2 verdict=monotonic single_turn=0 t_ci=[nan,nan] hpd=NA ratio=nan(NA) t2mid=nan | flags=delta_bic_1brk=-3.2\u003c6\n"}
+,{"stream_name":"stdout","time":23.161113801,"data":"\n"}
+,{"stream_name":"stdout","time":23.161143322,"data":"== structure verdicts (male main) ==           organ sex role  n_obs  n_ages  delta_bic_2brk verdict_dual       dual_reasons  delta_bic_1brk  single_turn  t_ci_low  t_ci_high  t_reportable                       t_ci_flags        hpd  boot_success    s1    s2         s1_ci  slope_ratio      ratio_ci  ratio_class  t2_midpoint_internal\n"}
+,{"stream_name":"stdout","time":23.161147414,"data":"            BAT   M main     39      10            -2.7    monotonic delta_bic=-2.7\u003c6.0             0.3            0       NaN        NaN             0             delta_bic_1brk=0.3\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.16115122,"data":"            GAT   M main     40      10            -3.4    monotonic delta_bic=-3.4\u003c6.0            -0.9            0       NaN        NaN             0            delta_bic_1brk=-0.9\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161154396,"data":"            MAT   M main     40      10            -3.4    monotonic delta_bic=-3.4\u003c6.0            -2.5            0       NaN        NaN             0            delta_bic_1brk=-2.5\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161157507,"data":"           SCAT   M main     40      10             0.0    monotonic  delta_bic=0.0\u003c6.0             3.2            0       NaN        NaN             0             delta_bic_1brk=3.2\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161160537,"data":"            WBC   M main     39      10            -3.0    monotonic delta_bic=-3.0\u003c6.0            -0.7            0       NaN        NaN             0            delta_bic_1brk=-0.7\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161165396,"data":"           bone   M main     39      10            -0.7    monotonic delta_bic=-0.7\u003c6.0             2.6            0       NaN        NaN             0             delta_bic_1brk=2.6\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161178337,"data":"          brain   M main     40      10            -6.2    monotonic delta_bic=-6.2\u003c6.0            -2.6            0       NaN        NaN             0            delta_bic_1brk=-2.6\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161181648,"data":"          heart   M main     39      10             0.6    monotonic  delta_bic=0.6\u003c6.0            -2.9            0       NaN        NaN             0            delta_bic_1brk=-2.9\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.16118455,"data":"         kidney   M main     39      10            -5.1    monotonic delta_bic=-5.1\u003c6.0            -1.7            0       NaN        NaN             0            delta_bic_1brk=-1.7\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161187482,"data":"          liver   M main     39      10             5.2    monotonic  delta_bic=5.2\u003c6.0             8.6            1       4.5       16.5             1 touch_edge=False; too_wide=False [4.5,13.5]           1.0 298.5 118.1 (180.9,482.5)        0.396 (0.220,0.612) deceleration                  10.5\n"}
+,{"stream_name":"stdout","time":23.161190347,"data":"           lung   M main     39      10            -4.6    monotonic delta_bic=-4.6\u003c6.0            -1.3            0       NaN        NaN             0            delta_bic_1brk=-1.3\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161193331,"data":"         marrow   M main     39      10            -3.9    monotonic delta_bic=-3.9\u003c6.0            -0.5            0       NaN        NaN             0            delta_bic_1brk=-0.5\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161196675,"data":"         muscle   M main     38      10            -3.6    monotonic delta_bic=-3.6\u003c6.0            -0.9            0       NaN        NaN             0            delta_bic_1brk=-0.9\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161199882,"data":"       pancreas   M main     40      10            -2.7    monotonic delta_bic=-2.7\u003c6.0            -1.0            0       NaN        NaN             0            delta_bic_1brk=-1.0\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161202798,"data":"           skin   M main     35       9            -5.9    monotonic delta_bic=-5.9\u003c6.0            -2.8            0       NaN        NaN             0            delta_bic_1brk=-2.8\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161205796,"data":"small_intestine   M main     40      10             3.7    monotonic  delta_bic=3.7\u003c6.0             1.5            0       NaN        NaN             0             delta_bic_1brk=1.5\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.161208731,"data":"         spleen   M main     40      10            -5.5    monotonic delta_bic=-5.5\u003c6.0            -3.2            0       NaN        NaN             0            delta_bic_1brk=-3.2\u003c6         NA           NaN   NaN   NaN            NA          NaN            NA           NA                   NaN\n"}
+,{"stream_name":"stdout","time":23.162754179,"data":"\n"}
+,{"stream_name":"stdout","time":23.162787466,"data":"== discriminator: usable organs=1 ['liver']\n"}
+,{"stream_name":"stdout","time":23.162793539,"data":"   exited (CI inestimable): ['BAT', 'GAT', 'MAT', 'SCAT', 'WBC', 'bone', 'brain', 'heart', 'kidney', 'lung', 'marrow', 'muscle', 'pancreas', 'skin', 'small_intestine', 'spleen']\n"}
+,{"stream_name":"stdout","time":23.16582685,"data":"organ  t2_midpoint_internal  cov_A_maturation  cov_B_aging_rank\n"}
+,{"stream_name":"stdout","time":23.165858072,"data":"liver                  10.5               1.0                 5\n"}
+,{"stream_name":"stdout","time":23.165862325,"data":"usable organs \u003c6 → discriminator_inestimable（预注册 §5 冻结）\n"}
+,{"stream_name":"stdout","time":24.524520987,"data":"DONE\n"}
+,{"stream_name":"stderr","time":28.218408996,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.218447863,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.666644272,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.666680278,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31.646329787,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":33.453557465,"data":"[NbConvertApp] Writing 380867 bytes to __results__.html\n"}
+]

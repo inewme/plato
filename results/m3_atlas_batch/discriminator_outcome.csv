@@ -1,0 +1,2 @@
+outcome,rho_A,p_A,rho_B,p_B,n_organs,exited_organs
+discriminator_inestimable_few_organs,,,,,1,BAT;GAT;MAT;SCAT;WBC;bone;brain;heart;kidney;lung;marrow;muscle;pancreas;skin;small_intestine;spleen
