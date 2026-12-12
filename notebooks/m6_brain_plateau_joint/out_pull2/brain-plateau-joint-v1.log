@@ -1,0 +1,38 @@
+[{"stream_name":"stdout","time":4.109956795,"data":"[17:05:04] ENC4 cortex: 196 Parse bundles\n"}
+,{"stream_name":"stderr","time":56.841349829,"data":"/kaggle/src/script.py:73: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":56.841399602,"data":"  with tarfile.open(p,\"r:gz\") as tf: tf.extractall(ex)\n"}
+,{"stream_name":"stdout","time":128.128615667,"data":"[17:07:08]   ENC4 40/196\n"}
+,{"stream_name":"stdout","time":210.420222115,"data":"[17:08:31]   ENC4 80/196\n"}
+,{"stream_name":"stdout","time":272.782104627,"data":"[17:09:33]   ENC4 120/196\n"}
+,{"stream_name":"stdout","time":338.642131584,"data":"[17:10:39]   ENC4 160/196\n"}
+,{"stream_name":"stdout","time":396.922079806,"data":"[17:11:37] ENC4 done: 196 bundles -\u003e 6 timepoints\n"}
+,{"stream_name":"stderr","time":416.477580751,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":416.477613526,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":416.477621188,"data":"boto3 1.44.4 requires botocore\u003c1.45.0,\u003e=1.44.4, but you have botocore 1.43.117 which is incompatible.\n"}
+,{"stream_name":"stderr","time":416.47762724,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":416.477632544,"data":"datasets 4.8.5 requires fsspec[http]\u003c=2026.2.0,\u003e=2023.1.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":416.477636052,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":416.477639472,"data":"gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":416.477642632,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":416.477645844,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":421.895946786,"data":"The \"stable\" release is currently 2025-11-08. Specify 'census_version=\"2025-11-08\"' in future calls to open_soma() to ensure data consistency.\n"}
+,{"stream_name":"stdout","time":430.732961431,"data":"[17:12:11] BA census FAILED: AttributeError: 'DataFrame' object has no attribute 'dataset_name'\n"}
+,{"stream_name":"stdout","time":430.733015251,"data":"[17:12:11] BA source unavailable -\u003e BA points skipped (honest note)\n"}
+,{"stream_name":"stdout","time":431.22404874,"data":"[17:12:11] TMS brain candidates: []\n"}
+,{"stream_name":"stdout","time":431.651592711,"data":"[17:12:12] GSE298260 suppl: ['GSE298260_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']\n"}
+,{"stream_name":"stdout","time":431.651659253,"data":"[17:12:12] PFC: no processed file -\u003e cross-check skipped (honest)\n"}
+,{"stream_name":"stdout","time":431.667843037,"data":"[17:12:12] joint: ENCODE4_cortex@0.133=464; ENCODE4_cortex@0.333=705; ENCODE4_cortex@0.467=582; ENCODE4_cortex@0.833=590; ENCODE4_cortex@1.2=403; ENCODE4_cortex@2.0=469\n"}
+,{"stream_name":"stdout","time":431.668586321,"data":"[17:12:12] point fit: dbic=1.56 break=1.2 supported=False\n"}
+,{"stream_name":"stdout","time":431.669781338,"data":"[17:12:12]   boot 0/500\n"}
+,{"stream_name":"stdout","time":431.741924462,"data":"[17:12:12]   boot 100/500\n"}
+,{"stream_name":"stdout","time":431.8124405,"data":"[17:12:12]   boot 200/500\n"}
+,{"stream_name":"stdout","time":431.884418352,"data":"[17:12:12]   boot 300/500\n"}
+,{"stream_name":"stdout","time":431.956481183,"data":"[17:12:12]   boot 400/500\n"}
+,{"stream_name":"stdout","time":433.116715805,"data":"[17:12:13] ALL DONE\n"}
+,{"stream_name":"stderr","time":436.278123622,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":436.278161741,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":436.615406606,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":436.615435443,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":437.556535429,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":438.879207302,"data":"[NbConvertApp] Writing 375214 bytes to __results__.html\n"}
+]

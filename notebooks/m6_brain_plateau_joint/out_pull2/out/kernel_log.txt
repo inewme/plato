@@ -1,0 +1,19 @@
+[17:05:04] ENC4 cortex: 196 Parse bundles
+[17:07:08]   ENC4 40/196
+[17:08:31]   ENC4 80/196
+[17:09:33]   ENC4 120/196
+[17:10:39]   ENC4 160/196
+[17:11:37] ENC4 done: 196 bundles -> 6 timepoints
+[17:12:11] BA census FAILED: AttributeError: 'DataFrame' object has no attribute 'dataset_name'
+[17:12:11] BA source unavailable -> BA points skipped (honest note)
+[17:12:11] TMS brain candidates: []
+[17:12:12] GSE298260 suppl: ['GSE298260_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']
+[17:12:12] PFC: no processed file -> cross-check skipped (honest)
+[17:12:12] joint: ENCODE4_cortex@0.133=464; ENCODE4_cortex@0.333=705; ENCODE4_cortex@0.467=582; ENCODE4_cortex@0.833=590; ENCODE4_cortex@1.2=403; ENCODE4_cortex@2.0=469
+[17:12:12] point fit: dbic=1.56 break=1.2 supported=False
+[17:12:12]   boot 0/500
+[17:12:12]   boot 100/500
+[17:12:12]   boot 200/500
+[17:12:12]   boot 300/500
+[17:12:12]   boot 400/500
+[17:12:13] ALL DONE

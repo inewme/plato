@@ -114,8 +114,12 @@ try:
     import cellxgene_census as ccx
     with ccx.open_soma() as cens:
         cdf=cens["census_info"]["datasets"].read().concat().to_pandas()
-        hit=cdf[cdf.dataset_name.str.contains("BrainAgingSpatialAtlas",case=False,na=False)]
-        log(f"census hit: {len(hit)} -> {[h for h in hit.dataset_name.tolist()[:3]]}")
+        namecol=[c for c in cdf.columns if "title" in c.lower() or "name" in c.lower()][0]
+        hit=cdf[cdf[namecol].str.contains("BrainAgingSpatialAtlas",case=False,na=False)]
+        if not len(hit):
+            hit=cdf[cdf[namecol].str.contains("aging",case=False,na=False) & cdf[namecol].str.contains("brain",case=False,na=False)]
+            log(f"broadened brain-aging hits: {len(hit)} -> {hit[namecol].tolist()[:6]}")
+        log(f"census hit: {len(hit)} -> {[h for h in hit[namecol].tolist()[:3]]}; cols={list(cdf.columns)}")
         if len(hit):
             ccx.download_source_h5ad(hit.iloc[0].dataset_id, to_path=ba_file)
 except Exception as e:
@@ -133,7 +137,7 @@ if os.path.exists(ba_file) and os.path.getsize(ba_file)>1e6:
             if "90 week" in v or v.startswith("21 "): return 21.0
             return np.nan
         mm=ages.map(ba_age).values.astype(float)
-        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc()
+        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc(); X=X.T.tocsc()
         feat=[str(g) for g in a.var_names]
         hi={i for i,g in enumerate(feat) if g in PANEL}
         X=norm_csc(X)
@@ -154,9 +158,17 @@ else:
 # ---------- 3. TMS droplet brain ----------
 tms_pts=[]
 try:
-    r=requests.get("https://api.figshare.com/v2/articles/12654728",timeout=60)
-    files=r.json()["files"]
-    brain=[f for f in files if "rain" in f["name"] and "droplet" in f["name"].lower()]
+    files=None
+    for _att in range(4):
+        try:
+            r=requests.get("https://api.figshare.com/v2/articles/12654728",timeout=60)
+            files=r.json()["files"]; break
+        except Exception as _e:
+            log(f"figshare attempt {_att}: {type(_e).__name__}"); time.sleep(8)
+    if files is None: raise RuntimeError("figshare API unreachable after retries")
+    log(f"figshare n_files={len(files)}; sample={[f['name'] for f in files[:15]]}")
+    brain=[f for f in files if "rain" in f["name"].lower()]
+    brain.sort(key=lambda f: (0 if "droplet" in f["name"].lower() else 1))
     log(f"TMS brain candidates: {[(f['name'],round(f['size']/1e6)) for f in brain]}")
     if brain:
         f=brain[0]; fn=f"{T}/tms_brain.h5ad"
@@ -168,7 +180,7 @@ try:
         log(f"TMS brain loaded: {a.n_obs} cells; obs cols: {list(a.obs.columns)[:14]}")
         ag=[c for c in a.obs.columns if c.lower() in ("age","age_group")][0]
         ages=a.obs[ag].astype(str).values
-        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc()
+        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc(); X=X.T.tocsc()
         feat=[str(g) for g in a.var_names]; hi={i for i,g in enumerate(feat) if g in PANEL}
         X=norm_csc(X)
         sc=score_csc_cols(X,hi); ok=~np.isnan(sc)
@@ -203,7 +215,7 @@ try:
         log(f"PFC downloaded {proc[0]} ({os.path.getsize(fn)/1e6:.0f}MB)")
         a=ad.read_h5ad(fn)
         log(f"PFC loaded {a.n_obs}; cols {list(a.obs.columns)[:10]}")
-        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc()
+        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc(); X=X.T.tocsc()
         feat=[str(g) for g in a.var_names]; hi={i for i,g in enumerate(feat) if g in PANEL}
         X=norm_csc(X); sc=score_csc_cols(X,hi); ok=~np.isnan(sc)
         agcol=[c for c in a.obs.columns if c.lower() in ("age","timepoint","age_group","condition","group")]

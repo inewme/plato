@@ -1,0 +1,49 @@
+[{"stream_name":"stdout","time":8.148164114,"data":"[17:16:49] ENC4 cortex: 196 Parse bundles\n"}
+,{"stream_name":"stderr","time":104.74766242,"data":"/kaggle/src/script.py:73: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":104.747719399,"data":"  with tarfile.open(p,\"r:gz\") as tf: tf.extractall(ex)\n"}
+,{"stream_name":"stdout","time":180.018742089,"data":"[17:19:41]   ENC4 40/196\n"}
+,{"stream_name":"stdout","time":268.029198928,"data":"[17:21:09]   ENC4 80/196\n"}
+,{"stream_name":"stdout","time":333.070599839,"data":"[17:22:14]   ENC4 120/196\n"}
+,{"stream_name":"stdout","time":406.104614733,"data":"[17:23:27]   ENC4 160/196\n"}
+,{"stream_name":"stdout","time":468.788909356,"data":"[17:24:29] ENC4 done: 196 bundles -\u003e 6 timepoints\n"}
+,{"stream_name":"stderr","time":495.115330635,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":495.11536545,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":495.115371014,"data":"boto3 1.44.4 requires botocore\u003c1.45.0,\u003e=1.44.4, but you have botocore 1.43.117 which is incompatible.\n"}
+,{"stream_name":"stderr","time":495.11537505,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":495.11537839,"data":"datasets 4.8.5 requires fsspec[http]\u003c=2026.2.0,\u003e=2023.1.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":495.115382245,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":495.115387364,"data":"gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":495.115392231,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":495.11539754,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":502.041526813,"data":"The \"stable\" release is currently 2025-11-08. Specify 'census_version=\"2025-11-08\"' in future calls to open_soma() to ensure data consistency.\n"}
+,{"stream_name":"stdout","time":512.823929757,"data":"[17:25:13] census hit: 0 -\u003e []; cols=['soma_joinid', 'citation', 'collection_id', 'collection_name', 'collection_doi', 'collection_doi_label', 'dataset_id', 'dataset_version_id', 'dataset_title', 'dataset_h5ad_path', 'dataset_total_cell_count']\n"}
+,{"stream_name":"stdout","time":512.824018934,"data":"[17:25:13] BA source unavailable -\u003e BA points skipped (honest note)\n"}
+,{"stream_name":"stdout","time":513.02219615,"data":"[17:25:14] figshare n_files=39; sample=['tabula-muris-senis-facs-processed-official-annotations-Aorta.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Kidney.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Diaphragm.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-BAT.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Large_Intestine.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Spleen.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Limb_Muscle.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-MAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Thymus.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Trachea.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Pancreas.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-GAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-SCAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Bladder.h5ad']\n"}
+,{"stream_name":"stdout","time":513.022279547,"data":"[17:25:14] TMS brain candidates: [('tabula-muris-senis-facs-processed-official-annotations-Brain_Non-Myeloid.h5ad', 319), ('tabula-muris-senis-facs-processed-official-annotations-Brain_Myeloid.h5ad', 411)]\n"}
+,{"stream_name":"stderr","time":519.326234616,"data":"/kaggle/src/script.py:176: FutureWarning: Moving element from .uns['neighbors']['distances'] to .obsp['distances'].\n"}
+,{"stream_name":"stderr","time":519.32627919,"data":"\n"}
+,{"stream_name":"stderr","time":519.326284762,"data":"This is where adjacency matrices should go now.\n"}
+,{"stream_name":"stderr","time":519.326289163,"data":"  a=ad.read_h5ad(fn)\n"}
+,{"stream_name":"stderr","time":519.32629299,"data":"/kaggle/src/script.py:176: FutureWarning: Moving element from .uns['neighbors']['connectivities'] to .obsp['connectivities'].\n"}
+,{"stream_name":"stderr","time":519.32629741,"data":"\n"}
+,{"stream_name":"stderr","time":519.326322711,"data":"This is where adjacency matrices should go now.\n"}
+,{"stream_name":"stderr","time":519.326326104,"data":"  a=ad.read_h5ad(fn)\n"}
+,{"stream_name":"stdout","time":519.538447198,"data":"[17:25:20] TMS brain loaded: 7249 cells; obs cols: ['FACS.selection', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'sex', 'subtissue', 'tissue', 'n_genes', 'n_counts', 'louvain']\n"}
+,{"stream_name":"stdout","time":523.897966263,"data":"[17:25:24] TMS FAILED: IndexError: boolean index did not match indexed array along axis 0; size of axis is 7249 but size of corresponding boolean axis is 22966\n"}
+,{"stream_name":"stdout","time":524.604257811,"data":"[17:25:25] GSE298260 suppl: ['GSE298260_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']\n"}
+,{"stream_name":"stdout","time":524.604286708,"data":"[17:25:25] PFC: no processed file -\u003e cross-check skipped (honest)\n"}
+,{"stream_name":"stdout","time":524.613675345,"data":"[17:25:25] joint: ENCODE4_cortex@0.133=464; ENCODE4_cortex@0.333=705; ENCODE4_cortex@0.467=582; ENCODE4_cortex@0.833=590; ENCODE4_cortex@1.2=403; ENCODE4_cortex@2.0=469\n"}
+,{"stream_name":"stdout","time":524.614511229,"data":"[17:25:25] point fit: dbic=1.56 break=1.2 supported=False\n"}
+,{"stream_name":"stdout","time":524.615756078,"data":"[17:25:25]   boot 0/500\n"}
+,{"stream_name":"stdout","time":524.695615861,"data":"[17:25:25]   boot 100/500\n"}
+,{"stream_name":"stdout","time":524.772927996,"data":"[17:25:25]   boot 200/500\n"}
+,{"stream_name":"stdout","time":524.844336318,"data":"[17:25:25]   boot 300/500\n"}
+,{"stream_name":"stdout","time":524.915071649,"data":"[17:25:25]   boot 400/500\n"}
+,{"stream_name":"stdout","time":526.448906316,"data":"[17:25:27] ALL DONE\n"}
+,{"stream_name":"stderr","time":530.449314081,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":530.449350285,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":530.940896179,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":530.940933384,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":532.010540278,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":533.926797619,"data":"[NbConvertApp] Writing 376719 bytes to __results__.html\n"}
+]

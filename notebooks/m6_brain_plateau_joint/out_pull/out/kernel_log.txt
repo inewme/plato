@@ -1,0 +1,19 @@
+[16:53:38] ENC4 cortex: 196 Parse bundles
+[16:55:29]   ENC4 40/196
+[16:56:54]   ENC4 80/196
+[16:57:59]   ENC4 120/196
+[16:59:07]   ENC4 160/196
+[17:00:06] ENC4 done: 196 bundles -> 6 timepoints
+[17:00:41] BA census FAILED: AttributeError: 'DataFrame' object has no attribute 'dataset_name'
+[17:00:41] BA source unavailable -> BA points skipped (honest note)
+[17:00:41] TMS FAILED: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[17:00:43] GSE298260 suppl: ['GSE298260_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']
+[17:00:43] PFC: no processed file -> cross-check skipped (honest)
+[17:00:43] joint: ENCODE4_cortex@0.133=464; ENCODE4_cortex@0.333=705; ENCODE4_cortex@0.467=582; ENCODE4_cortex@0.833=590; ENCODE4_cortex@1.2=403; ENCODE4_cortex@2.0=469
+[17:00:43] point fit: dbic=1.56 break=1.2 supported=False
+[17:00:43]   boot 0/500
+[17:00:43]   boot 100/500
+[17:00:44]   boot 200/500
+[17:00:44]   boot 300/500
+[17:00:44]   boot 400/500
+[17:00:45] ALL DONE
