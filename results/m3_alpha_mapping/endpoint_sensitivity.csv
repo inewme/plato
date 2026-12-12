@@ -1,0 +1,14 @@
+species,dropped,T_star,delta_vs_full,next_last_endpoint
+mouse,(none),2.0,0.0,(full set)
+mouse,CYP_activity,2.0,0.0,PFC_cognition
+mouse,albumin,2.0,0.0,PFC_cognition
+mouse,visual_acuity,2.0,0.0,PFC_cognition
+mouse,PFC_cognition,1.17,-0.83,albumin
+human,(none),20.0,0.0,(full set)
+human,clotting_VK,20.0,0.0,executive_function
+human,albumin,20.0,0.0,executive_function
+human,CYP3A4,20.0,0.0,executive_function
+human,CYP2C9_linear,20.0,0.0,executive_function
+human,visual_acuity,20.0,0.0,executive_function
+human,executive_function,12.0,-8.0,CYP2C9_linear
+human,"(structural-maturity variant, full set)",25.0,5.0,(variant band)

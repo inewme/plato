@@ -1,0 +1,106 @@
+# 出版级图三张（项3/4/5）：M3 17 器官轨迹阵列 / 肝组成效应分解 / M4 GTEx 13 组织阵列
+# 输入：results/ 既有 CSV（不改任何判定）；输出：results/figures/*.png（300 dpi）
+import os
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+FIGDIR = os.path.join(ROOT, "results", "figures")
+os.makedirs(FIGDIR, exist_ok=True)
+plt.rcParams.update({"font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
+                     "savefig.dpi": 300, "figure.dpi": 150})
+
+# ---------------------------------------------------------------- Fig 1: M3 17 器官轨迹（雄性主推断）
+s = pd.read_csv(os.path.join(ROOT, "results", "m3_atlas_batch", "atlas_bulk_scores_per_sample.csv"))
+m = s[s.sex == "M"]
+ORG_ORDER = ["BAT", "GAT", "MAT", "SCAT", "WBC", "bone", "brain", "heart", "kidney",
+             "liver", "lung", "marrow", "muscle", "pancreas", "skin", "small_intestine", "spleen"]
+LBL = {"WBC": "whole blood", "small_intestine": "small intestine"}
+fig, axes = plt.subplots(3, 6, figsize=(11, 5.2), sharex=True)
+axes = axes.ravel()
+for ax, organ in zip(axes, ORG_ORDER):
+    g = m[m.organ == organ]
+    agg = g.groupby("age_months")["aging_score"].agg(["mean", "sem", "count"])
+    ax.errorbar(agg.index, agg["mean"], yerr=agg["sem"], fmt="o-", ms=3, lw=1,
+                color="#3465a4", ecolor="#9db8d9", capsize=2)
+    b1, s1 = np.polyfit(g.age_months, g.aging_score, 1)
+    xs = np.array([agg.index.min(), agg.index.max()])
+    ax.plot(xs, b1 + s1 * xs, "--", lw=0.8, color="#c0392b")
+    tag = " (1-break)" if organ == "liver" else ""
+    ax.set_title(LBL.get(organ, organ) + tag, fontweight="bold" if organ == "liver" else "normal")
+axes[13].set_xlabel("age (months)"); axes[0].set_ylabel("aging-axis score")
+for ax in axes[12:]:
+    ax.set_xlabel("age (months)")
+for ax in (axes[0], axes[6], axes[12]):
+    ax.set_ylabel("aging-axis score")
+axes[-1].axis("off")
+fig.suptitle("Mouse bulk aging-axis trajectories, 17 organs (male, GSE132040; "
+             "red dashed = linear fit; liver = only 1-break organ, exploratory)", fontsize=9)
+fig.tight_layout(rect=[0, 0, 1, 0.95])
+fig.savefig(os.path.join(FIGDIR, "fig1_m3_17organ_trajectories.png"))
+plt.close(fig)
+print("fig1 saved", flush=True)
+
+# ---------------------------------------------------------------- Fig 2: 肝组成效应分解（细胞类型 func 轨迹）
+ct = pd.read_csv(os.path.join(ROOT, "results", "m3_func_desc", "liver_celltype_func_by_age.csv"))
+bulk = pd.read_csv(os.path.join(ROOT, "results", "m2_liver_bulk", "liver_bulk_scores_per_sample.csv"))
+bulk_col = "aging_score" if "aging_score" in bulk.columns else bulk.columns[-1]
+fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.8))
+ax = axes[0]
+agg = bulk.groupby("age_months")["func_score"].agg(["mean", "sem"])
+ax.errorbar(agg.index, agg["mean"], yerr=agg["sem"], fmt="s-", ms=4, lw=1.2,
+            color="#4d4d4d", capsize=2)
+ax.set_title("Liver bulk func score\n(no monotonic trend; oscillates ~12k, M2 dev#10)")
+ax.set_xlabel("age (months)"); ax.set_ylabel("func score")
+ax = axes[1]
+palette = {"hepatocyte": "#2a9d8f", "Kupffer cell": "#c0392b", "NK cell": "#8e44ad"}
+for celltype, g in ct.groupby("cell_type"):
+    g = g.sort_values("age_m")
+    c = palette.get(celltype, "#7f8c8d")
+    lw = 1.8 if celltype in palette else 0.8
+    a = 1.0 if celltype in palette else 0.45
+    ax.plot(g.age_m, g.func_mean, "o-", ms=3, lw=lw, color=c, alpha=a, label=celltype)
+ax.set_yscale("symlog", linthresh=100)
+ax.axhline(0, color="#bbbbbb", lw=0.6)
+ax.set_title("Per-cell-type func score (hepatocyte flat;\nKupffer/NK drop — composition drives bulk)")
+ax.set_xlabel("age (months)"); ax.set_ylabel("func score (symlog)")
+ax.legend(fontsize=6, ncol=2)
+fig.suptitle("Aging-func signal is cell-type-specific: hepatocyte flat, Kupffer/NK drop; "
+             "bulk func shows no net decline (male)", fontsize=9)
+fig.tight_layout(rect=[0, 0, 1, 0.92])
+fig.savefig(os.path.join(FIGDIR, "fig2_liver_composition_pair.png"))
+plt.close(fig)
+print("fig2 saved", flush=True)
+
+# ---------------------------------------------------------------- Fig 3: M4 GTEx 13 组织阵列
+g4 = pd.read_csv(os.path.join(ROOT, "results", "m4_gtex", "m4_gtex_scores_per_sample.csv"))
+order = (g4.groupby("organ")["aging_score"].mean().sort_values().index.tolist())
+fig, axes = plt.subplots(3, 5, figsize=(11, 5.2), sharex=True)
+axes = axes.ravel()
+MID = [24.5, 34.5, 44.5, 54.5, 64.5, 74.5]
+for ax, organ in zip(axes, order):
+    g = g4[g4.organ == organ]
+    agg = g.groupby("age_bin_mid")["aging_score"].agg(["mean", "sem"])
+    ax.errorbar(agg.index, agg["mean"], yerr=agg["sem"], fmt="o-", ms=3, lw=1,
+                color="#2c7fb8", ecolor="#a6cee3", capsize=2)
+    b1, s1 = np.polyfit(g.age_bin_mid, g.aging_score, 1)
+    xs = np.array([24.5, 74.5])
+    ax.plot(xs, b1 + s1 * xs, "--", lw=0.8, color="#c0392b")
+    ax.set_title(organ.replace("_", " "), fontsize=8)
+    ax.set_xticks(MID[::2])
+for ax in axes[10:]:
+    ax.set_xlabel("age bin midpoint (years)")
+for ax in (axes[0], axes[5], axes[10]):
+    ax.set_ylabel("aging-axis score")
+axes[-1].axis("off")
+fig.suptitle("Human adult aging-axis trajectories, 13 GTEx tissues (24.5-74.5 y; "
+             "all near-linear: dBIC_1brk<6 in 13/13; red dashed = linear fit)", fontsize=9)
+fig.tight_layout(rect=[0, 0, 1, 0.94])
+fig.savefig(os.path.join(FIGDIR, "fig3_m4_gtex_13tissue_trajectories.png"))
+plt.close(fig)
+print("fig3 saved", flush=True)
+print("DONE", flush=True)
