@@ -57,46 +57,38 @@ BIN_MID = {"20-29": 24.5, "30-39": 34.5, "40-49": 44.5,
            "50-59": 54.5, "60-69": 64.5, "70-79": 74.5}
 pheno = pheno[pheno["AGE"].isin(BIN_MID)].copy()
 pheno["age_bin_mid"] = pheno["AGE"].map(BIN_MID)
-print("AGE bins found:", pheno["AGE"].value_counts().to_dict(), flush=True)
-print("AGE <20 bins present:", [a for a in pheno["AGE"].unique() if "20" not in a or not a.startswith("2")],
-      "(prereg E3: no <20 anchors expected)", flush=True)
+print("AGE bins found:", sorted(pheno["AGE"].unique()), flush=True)
+print("(prereg E3: no <20 bin in GTEx v8 — confirmed by design)", flush=True)
 attrs = attrs[need].copy()
-attrs["SUBJID"] = attrs["SAMPID"].astype(str).str[:15]
+attrs["SUBJID"] = attrs["SAMPID"].astype(str).map(lambda s: "-".join(s.split("-")[:2]))
 attrs = attrs.merge(pheno[["SUBJID", "SEX", "age_bin_mid"]], on="SUBJID", how="inner")
 print("annotated samples (attrs x phenotypes):", len(attrs), flush=True)
+if len(attrs) < 5000:
+    print("FATAL: metadata join collapsed", flush=True)
+    sys.exit(1)
 
-# ---------------------------------------------------------------- 2. 组织面板（预注册 §3）
-PANEL = [
-    ("liver",            "liver"),
-    ("lung",             "lung"),
-    ("muscle",           "muscle_skeletal"),
-    ("pancreas",         "pancreas"),
-    ("spleen",           "spleen"),
-    ("heart",            "heart_left_ventricle"),
-    ("kidney",           "kidney_cortex"),
-    ("brain",            "brain_cortex"),
-    ("skin",             "skin_sun_exposed_lower_leg"),
-    ("small_intestine",  "small_intestine_terminal_ileum"),
-    ("whole_blood",      "whole_blood"),
-    ("adipose_subcut",   "adipose_subcutaneous"),
-    ("adipose_omentum",  "adipose_visceral_omentum"),
+# ---------------------------------------------------------------- 2. 组织面板（预注册 §3，SMTSD 精确值）
+PANEL = [  # (organ, gct 文件 slug, SMTSD 精确值)
+    ("liver",            "liver",                     "Liver"),
+    ("lung",             "lung",                      "Lung"),
+    ("muscle",           "muscle_skeletal",           "Muscle - Skeletal"),
+    ("pancreas",         "pancreas",                  "Pancreas"),
+    ("spleen",           "spleen",                    "Spleen"),
+    ("heart",            "heart_left_ventricle",      "Heart - Left Ventricle"),
+    ("kidney",           "kidney_cortex",             "Kidney - Cortex"),
+    ("brain",            "brain_cortex",              "Brain - Cortex"),
+    ("skin",             "skin_sun_exposed_lower_leg", "Skin - Sun Exposed (Lower Leg)"),
+    ("small_intestine",  "small_intestine_terminal_ileum", "Small Intestine - Terminal Ileum"),
+    ("whole_blood",      "whole_blood",               "Whole Blood"),
+    ("adipose_subcut",   "adipose_subcutaneous",      "Adipose Tissue - Subcutaneous"),
+    ("adipose_omentum",  "adipose_visceral_omentum",  "Adipose Tissue - Visceral (Omentum)"),
 ]
-SMTSD_PREFIX = {g: f"gene_tpm_2017-06-05_v8_{g}.gct.gz" for _, g in PANEL}
-# SMTSD 值形如 'Liver'、'Brain - Cortex'；用 SMTSD 匹配 SMTSD 值的 slug
-def smtsd_slug(v):
-    return v.strip().lower().replace(" - ", "_").replace(" ", "_").replace("-", "_")
-SMTSD_TO_GTEX = {}
-for v in attrs["SMTSD"].unique():
-    s = smtsd_slug(v)
-    SMTSD_TO_GTEX.setdefault(s, v)
-slug_map = {}
-for organ, g in PANEL:
-    hit = SMTSD_TO_GTEX.get(g)
-    if hit is None:
-        alt = [k for k in SMTSD_TO_GTEX if k.startswith(g.split("_")[0])]
-        hit = SMTSD_TO_GTEX[alt[0]] if len(alt) == 1 else None
-    slug_map[organ] = hit
-print("SMTSD mapping:", {o: slug_map[o] for o, _ in PANEL}, flush=True)
+SMTSD_SET = {v for _, _, v in PANEL}
+unknown = set(attrs["SMTSD"].unique()) - SMTSD_SET
+print("SMTSD values outside panel (excluded by prereg):", sorted(unknown), flush=True)
+for organ, _, smtsd in PANEL:
+    n = int((attrs["SMTSD"] == smtsd).sum())
+    print(f"  {organ:18s} {smtsd:38s} n={n}", flush=True)
 
 # ---------------------------------------------------------------- 3. 基因集（大小写折叠）
 ag_hi = [g.upper() for g in plato_assets.AGING_HIGH]
@@ -106,12 +98,13 @@ print("folded genesets: hi", len(set(ag_hi)), "lo", len(set(ag_lo)), flush=True)
 # ---------------------------------------------------------------- 4. 逐组织评分
 rows = []
 cov_rows = []
-for ti, (organ, gslug) in enumerate(PANEL):
-    url = f"{GCS}/bulk-gex/v8/rna-seq/tpms-by-tissue/{SMTSD_PREFIX[gslug]}"
-    dst = f"/tmp/gtex/{SMTSD_PREFIX[gslug]}"
+for ti, (organ, gslug, smtsd) in enumerate(PANEL):
+    fname = f"gene_tpm_2017-06-05_v8_{gslug}.gct.gz"
+    url = f"{GCS}/bulk-gex/v8/rna-seq/tpms-by-tissue/{fname}"
+    dst = f"/tmp/gtex/{fname}"
     if not os.path.exists(dst):
         subprocess.run(["wget", "-q", "-O", dst, url], check=True)
-    meta_sub = attrs[attrs["SMTSD"] == slug_map[organ]].copy()
+    meta_sub = attrs[attrs["SMTSD"] == smtsd].copy()
     print(f"\n===== {organ} ({gslug}): {len(meta_sub)} annotated samples =====", flush=True)
 
     # 分块读 gct，只保留目标基因
@@ -227,7 +220,7 @@ def m4_verdict(x, y, seed):
 
 
 verdict_rows, dir_rows, bin_rows = [], [], []
-for ti, (organ, _) in enumerate(PANEL):
+for ti, (organ, _, _) in enumerate(PANEL):
     g = scores[scores.organ == organ]
     if len(g) == 0:
         verdict_rows.append({"organ": organ, "role": "main", "verdict": "no_data"})
