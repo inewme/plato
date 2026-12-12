@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-plateau-assets",
+  "title": "plato-plateau-assets",
+  "code_file": "plato_assets.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

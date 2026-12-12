@@ -7,8 +7,8 @@
   "is_private": true,
   "enable_gpu": false,
   "enable_internet": true,
-  "dataset_sources": ["williamhlq/plato-plateau-assets"],
+  "dataset_sources": [],
   "competition_sources": [],
-  "kernel_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets"],
   "model_sources": []
 }

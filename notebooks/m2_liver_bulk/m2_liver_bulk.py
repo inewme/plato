@@ -10,8 +10,11 @@
 # - Go/No-Go 判据：LOO 噪声 δ_noise < δ_bio（10% 跨度约定，framework_spec QC-1 类比）
 #   且方向 sanity 成立
 #
-# 资产：/kaggle/input/plato-plateau-assets/plateau_assets.zip
-# （zip 内容 = plato 仓库 plateau/ 包 + axis2 锁定肝基因集；模块版本随数据集版本锁定）
+# 资产：utility kernel williamhlq/plato-plateau-assets（kernel_sources 挂载）
+# —— 单文件 plato_assets.py = plateau 模块平铺拼接 + axis2 锁定肝基因集内嵌。
+# 生成链见 plato 仓库 notebooks/m2_assets_kernel/gen_assets.py（偏正经办 #9：
+# 本机 GCS 上传通道不通，dataset 上传不可用，kernels push 通道已验证可用）
+import gzip
 import os
 import subprocess
 import sys
@@ -19,20 +22,17 @@ import sys
 import numpy as np
 import pandas as pd
 
-ASSETS_IN = "/kaggle/input/plato-plateau-assets"
-ASSETS = "/tmp/plato_assets"
-subprocess.run(["unzip", "-o", f"{ASSETS_IN}/plateau_assets.zip", "-d", ASSETS],
-               check=True)
-sys.path.insert(0, ASSETS)
+sys.path.insert(0, "/kaggle/input/plato-plateau-assets")
 
-from plateau.scoring_reuse import norm_log, rank_score            # noqa: E402
-from plateau.inference import plateau_verdict                     # noqa: E402
-from plateau.bayes_cp import bayes_cp_posterior, hpd_interval     # noqa: E402
+from plato_assets import (norm_log, rank_score, plateau_verdict,      # noqa: E402
+                          bayes_cp_posterior, hpd_interval,
+                          FUNCTIONAL_MARKERS, AGING_HIGH, AGING_LOW)
 
 OUT = "/kaggle/working"
 os.makedirs(OUT, exist_ok=True)
 SEED = 20261211
-print("plateau module loaded from", ASSETS, flush=True)
+print("plato_assets loaded:", len(FUNCTIONAL_MARKERS), "functional,",
+      len(AGING_HIGH), "aging_high,", len(AGING_LOW), "aging_low genes", flush=True)
 
 # ---------------------------------------------------------------- 1. 下载 GEO
 SUPP = ("https://ftp.ncbi.nlm.nih.gov/geo/series/GSE132nnn/GSE132040/suppl/"
@@ -83,14 +83,10 @@ usecols = [gene_col] + [s for s in liv_names if s in cols]
 cnt = pd.read_csv("/tmp/geo/counts.csv.gz", usecols=usecols, index_col=gene_col)
 print("counts (liver only):", cnt.shape, flush=True)
 
-# 基因标识符核查
-gs_dir = f"{ASSETS}/genesets_liver"
-def load_gs(name):
-    return pd.read_csv(f"{gs_dir}/{name}.csv")["gene"].astype(str).tolist()
-
-func_genes = load_gs("functional_markers")
-ag_hi = load_gs("aging_high")
-ag_lo = load_gs("aging_low")
+# 基因标识符核查（基因集来自 plato_assets 内嵌，axis2 stage 2 锁定口径）
+func_genes = list(FUNCTIONAL_MARKERS)
+ag_hi = list(AGING_HIGH)
+ag_lo = list(AGING_LOW)
 idx = set(cnt.index.astype(str))
 cov = {"functional_markers": sum(g in idx for g in func_genes),
        "aging_high": sum(g in idx for g in ag_hi),
