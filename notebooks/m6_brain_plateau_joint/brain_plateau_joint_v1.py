@@ -39,6 +39,42 @@ def score_csc_cols(mat, hi_rows):
 
 _SRC_SC={}  # (src, x_months) -> np.array of per-cell scores (for bootstrap)
 
+def score_h5ad_stream(fn, panel, agcol_pref=("age","age_group","development_stage","donor_age")):
+    """streaming per-cell rank_score straight from H5AD sparse storage (no full matrix in memory)"""
+    import h5py
+    a=ad.read_h5ad(fn, backed="r")
+    obs=a.obs; var=np.array([str(v) for v in a.var_names])
+    agcol=[c for c in obs.columns if c.lower() in agcol_pref][0]
+    ages=obs[agcol].astype(str).values
+    hi_arr=np.array([i for i,g in enumerate(var) if g in panel],dtype=int)
+    h=h5py.File(fn,"r"); g=h["X"]; shape=g.attrs["shape"]
+    n_cells=a.n_obs; n_var=a.n_vars
+    if not (shape[0]==n_cells and shape[1]==n_var):
+        log(f"X layout {shape} != (cells,genes) {n_cells},{n_var} -> transposing iteration")
+        data,indices,indptr=g["data"],g["indices"],g["indptr"]
+    else:
+        data,indices,indptr=g["data"],g["indices"],g["indptr"]
+    scores=np.full(n_cells,np.nan,dtype=np.float32)
+    if shape[0]==n_cells:
+        for i in range(n_cells):
+            lo,hi_=int(indptr[i]),int(indptr[i+1]); vals=data[lo:hi_]; rows_=indices[lo:hi_]
+            ndet=len(vals)
+            if ndet==0: continue
+            order=np.argsort(vals,kind="stable")
+            rr=np.empty(ndet,dtype=np.float32); rr[order]=np.arange(1,ndet+1,dtype=np.float32)
+            if len(hi_arr):
+                mask=np.isin(rows_,hi_arr)
+                if mask.sum()>=5: scores[i]=float(np.mean(rr[mask]))-(ndet+1)/2
+    else:
+        for j in range(n_var):
+            lo,hi_=int(indptr[j]),int(indptr[j+1]); vals=data[lo:hi_]; rows_=indices[lo:hi_]
+            for k in range(len(vals)):
+                i=rows_[k]
+                # build per-cell lists lazily: too costly; fallback marker
+            raise RuntimeError("CSC layout: streaming fallback not implemented")
+    h.close()
+    return scores, ages, agcol
+
 # ---------- 1. ENCODE4 cortex ----------
 sub=subprocess.run(["curl","-sL","--ssl-no-revoke","-m","60",
   "https://raw.githubusercontent.com/erebboah/enc4_mouse_paper/main/snrna/ref/enc4_mouse_metadata_fixed.csv"],
@@ -126,30 +162,23 @@ except Exception as e:
     log(f"BA census FAILED: {type(e).__name__}: {str(e)[:200]}")
 if os.path.exists(ba_file) and os.path.getsize(ba_file)>1e6:
     try:
-        a=ad.read_h5ad(ba_file)
-        log(f"BA loaded: {a.n_obs} cells; obs cols: {list(a.obs.columns)[:14]}")
-        agcol=[c for c in a.obs.columns if c.lower() in ("age","age_group","development_stage","donor_age")][0]
-        ages=a.obs[agcol].astype(str)
+        sc, ages, agcol = score_h5ad_stream(ba_file, PANEL)
+        log(f"BA streamed: {len(sc)} cells; ages: {pd.Series(ages).value_counts().to_dict()}")
         def ba_age(v):
             v=v.lower()
             if "4 week" in v or v.startswith("1 "): return 1.0
             if "24 week" in v or v.startswith("6 "): return 6.0
             if "90 week" in v or v.startswith("21 "): return 21.0
             return np.nan
-        mm=ages.map(ba_age).values.astype(float)
-        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc(); X=X.T.tocsc()
-        feat=[str(g) for g in a.var_names]
-        hi={i for i,g in enumerate(feat) if g in PANEL}
-        X=norm_csc(X)
-        sc=score_csc_cols(X,hi); ok=~np.isnan(sc)
-        sc=sc[ok]; m2=mm[ok]
-        m2=m2[~np.isnan(m2)]; sc2=sc[~np.isnan(mm[ok])]
-        log(f"BA scored cells: {ok.sum()}; ages: {pd.Series(m2).value_counts().to_dict()}")
+        mm=np.array([ba_age(v) for v in ages])
+        ok=~np.isnan(sc) & ~np.isnan(mm)
+        sc2=sc[ok]; m2=mm[ok]
         for age in [1.0,6.0,21.0]:
             s=sc2[m2==age]
             if len(s)>=500:
                 ba_pts.append({"x":age,"y":float(np.mean(s)),"n":int(len(s)),"src":"BrainAging_sn"})
                 _SRC_SC[("BrainAging_sn",age)]=s
+        log(f"BA scored cells: {len(sc2)}; age dist: {pd.Series(m2).value_counts().to_dict()}")
     except Exception as e:
         log(f"BA processing FAILED: {type(e).__name__}: {str(e)[:300]}")
 else:
@@ -176,22 +205,18 @@ try:
             resp.raise_for_status()
             with open(fn,"wb") as fh:
                 for ch in resp.iter_content(1<<20): fh.write(ch)
-        a=ad.read_h5ad(fn)
+        a=ad.read_h5ad(fn, backed="r")
         log(f"TMS brain loaded: {a.n_obs} cells; obs cols: {list(a.obs.columns)[:14]}")
-        ag=[c for c in a.obs.columns if c.lower() in ("age","age_group")][0]
-        ages=a.obs[ag].astype(str).values
-        X=sparse.csc_matrix(a.X) if not sparse.issparse(a.X) else a.X.tocsc(); X=X.T.tocsc()
-        feat=[str(g) for g in a.var_names]; hi={i for i,g in enumerate(feat) if g in PANEL}
-        X=norm_csc(X)
-        sc=score_csc_cols(X,hi); ok=~np.isnan(sc)
-        sc=sc[ok]; ag2=ages[ok]
+        sc, ages, _ = score_h5ad_stream(fn, PANEL)
         def tms_age(v):
             v=str(v).lower()
             for m in [30,24,21,18,6,3,1]:
                 if str(m) in v: return float(m)
             return np.nan
-        mm=np.array([tms_age(v) for v in ag2])
-        log(f"TMS scored: {int(ok.sum())} cells; ages: {pd.Series(mm).value_counts().to_dict()}")
+        mm=np.array([tms_age(v) for v in ages])
+        ok=~np.isnan(sc) & ~np.isnan(mm)
+        sc=sc[ok]; mm=mm[ok]
+        log(f"TMS scored: {len(sc)} cells; ages: {pd.Series(mm).value_counts().to_dict()}")
         for age in [1.0,3.0,18.0,21.0,24.0,30.0]:
             s=sc[mm==age]
             if len(s)>=500:
