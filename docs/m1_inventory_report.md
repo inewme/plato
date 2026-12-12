@@ -22,6 +22,8 @@
 
 逐条网页核实（GEO Series 页、Nature/PMC 原文、figshare、GTEx portal/NIH、NIA 新闻、HCA/HCATA 页面），axis2 已由 Kaggle kernel v6（2026-12-10）核实的条目直接复用并标注来源。核实日期 2026-12-11；凭记忆一律标"未核实"。核实记录见 MANIFEST.csv 各行 verification_status 列。
 
+**增补（2026-12-12，仲裁教训 #13）——归属核查三步法**：任何数据集归属/组成判断，入库前依次执行——① 先查 Series_relation（Super/SubSeries 结构，如 GSE132042=SuperSeries 继承 GSE132040 bulk 的 947 样本）；② 再核对 characteristics 原文字段（不凭平台/库信息推断 method 标签）；③ 最后用"样本数 vs 动物数"算术互斥做归属 sanity check（如 932 个 SS2 文库需 ≥41 只小鼠，与官方 21 只矛盾即证伪）。与轴方向 sanity 并列为核查前置项。
+
 ## 3. 小鼠侧盘点（详见 MANIFEST.csv 前 4 行）
 
 | 数据集 | 角色 | 年龄点 | 重复/性别 | 细胞数/样本 | 文件大小 | 核实状态 |
@@ -114,6 +116,7 @@ axis2 工程质疑 plato 的 FACS 更正，主张"GSE132042 有 932 个 facs 样
 | 6 | **axis2 MANIFEST 的 GSE132042 FACS 行记录有误**（"10 年龄组、每组织×年龄雄4+雌2"——实为 GSE132040 bulk 设计误记；实测三源一致：FACS 仅 3/18/21/24 月、21 只小鼠） | plato 侧已按实测更正（MANIFEST 行 2）；axis2 侧文件为只读，**须由用户转告 axis2 工程修正其 MANIFEST**，本工程不越界改写 |
 | 7 | kernel v1 曾把 subtissue 列误当 tissue 列（列名子串匹配顺序问题），得出"肝 droplet 仅 30m"的错误覆盖 | v9 改用显式列名修正；droplet 肝实际覆盖 6 年龄组 12 只 |
 | 8 | 核实工具链备忘：S3 `full-metadata.csv`（56MB，带标签）= 权威元数据（与官方 processed 对象逐格一致）；figshare 逐组织 h5ad 为旧格式（obs 结构化 Dataset、categories 缺失，codes 不可直接解读）；本地→S3/figshare 链路严重限流（~10KB/s），此类下载统计一律走 Kaggle | 已写入 kernel 脚本注释与偏正经办 |
+| 13 | axis2 质疑"932 个 facs 样本跨 10 年龄组"的根因：以平台/库信息推断 method 标签而非核对原文字段，把 SubSeries GSE132040 bulk（947 样本，经 SuperSeries GSE132042 继承）误标为 facs（§8.3 仲裁定论，2026-12-12 用户采纳后教训入库） | 归属核查三步法升格为常规规程（§2 增补：Series_relation → characteristics 原文 → 样本数 vs 动物数算术互斥）；仲裁 kernel（notebooks/geo_series_matrix_audit/）与证据链（results/m1_geo_audit/）保持可复跑，作双工程共用裁决证据；编号衔接：#9–#12 见 docs/m2_liver_pilot_report.md §6 |
 
 ## 10. 下一步
 
