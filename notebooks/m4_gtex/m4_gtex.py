@@ -80,8 +80,8 @@ PANEL = [  # (organ, gct 文件 slug, SMTSD 精确值)
     ("skin",             "skin_sun_exposed_lower_leg", "Skin - Sun Exposed (Lower leg)"),
     ("small_intestine",  "small_intestine_terminal_ileum", "Small Intestine - Terminal Ileum"),
     ("whole_blood",      "whole_blood",               "Whole Blood"),
-    ("adipose_subcut",   "adipose_subcutaneous",      "Adipose Tissue - Subcutaneous"),
-    ("adipose_omentum",  "adipose_visceral_omentum",  "Adipose Tissue - Visceral (Omentum)"),
+    ("adipose_subcut",   "adipose_subcutaneous",      "Adipose - Subcutaneous"),
+    ("adipose_omentum",  "adipose_visceral_omentum",  "Adipose - Visceral (Omentum)"),
 ]
 SMTSD_SET = {v for _, _, v in PANEL}
 unknown = set(attrs["SMTSD"].unique()) - SMTSD_SET
