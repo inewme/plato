@@ -1,0 +1,25 @@
+[17:58:47] ENC4 cortex: 196 Parse bundles
+[18:01:06]   ENC4 40/196
+[18:02:05]   ENC4 80/196
+[18:02:49]   ENC4 120/196
+[18:03:36]   ENC4 160/196
+[18:04:17] ENC4 done: 196 bundles -> 6 timepoints
+[18:04:52] broadened brain-aging hits: 1 -> ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']
+[18:04:52] census hit: 1 -> ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']; cols=['soma_joinid', 'citation', 'collection_id', 'collection_name', 'collection_doi', 'collection_doi_label', 'dataset_id', 'dataset_version_id', 'dataset_title', 'dataset_h5ad_path', 'dataset_total_cell_count']
+[18:06:58] X encoding=array; layout=(79667,20929)
+[18:06:58] BA processing FAILED: ValueError: Field names only allowed for compound types
+[18:06:59] figshare n_files=39; sample=['tabula-muris-senis-facs-processed-official-annotations-Aorta.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Kidney.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Diaphragm.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-BAT.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Large_Intestine.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Spleen.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Limb_Muscle.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-MAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Thymus.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Trachea.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Pancreas.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-GAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-SCAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Bladder.h5ad']
+[18:06:59] TMS brain candidates: [('tabula-muris-senis-facs-processed-official-annotations-Brain_Non-Myeloid.h5ad', 319), ('tabula-muris-senis-facs-processed-official-annotations-Brain_Myeloid.h5ad', 411)]
+[18:07:01] TMS brain loaded: 7249 cells; obs cols: ['FACS.selection', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'sex', 'subtissue', 'tissue', 'n_genes', 'n_counts', 'louvain']
+[18:07:01] X encoding=csr_matrix; layout=(7249,22966)
+[18:07:03] TMS scored: 626 cells; ages: {3.0: 319, 24.0: 170, 18.0: 137}
+[18:07:04] GSE298260 suppl: ['GSE298260_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']
+[18:07:04] PFC: no processed file -> cross-check skipped (honest)
+[18:07:04] joint: ENCODE4_cortex@0.133=464; ENCODE4_cortex@0.333=705; ENCODE4_cortex@0.467=582; ENCODE4_cortex@0.833=590; ENCODE4_cortex@1.2=403; ENCODE4_cortex@2.0=469
+[18:07:04] point fit: dbic=1.56 break=1.2 supported=False
+[18:07:04]   boot 0/500
+[18:07:04]   boot 100/500
+[18:07:04]   boot 200/500
+[18:07:04]   boot 300/500
+[18:07:04]   boot 400/500
+[18:07:05] ALL DONE

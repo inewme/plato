@@ -1,0 +1,9 @@
+[17:28:46] ENC4 cortex: 196 Parse bundles
+[17:30:53]   ENC4 40/196
+[17:32:16]   ENC4 80/196
+[17:33:18]   ENC4 120/196
+[17:34:24]   ENC4 160/196
+[17:35:23] ENC4 done: 196 bundles -> 6 timepoints
+[17:36:01] broadened brain-aging hits: 1 -> ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']
+[17:36:01] census hit: 1 -> ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']; cols=['soma_joinid', 'citation', 'collection_id', 'collection_name', 'collection_doi', 'collection_doi_label', 'dataset_id', 'dataset_version_id', 'dataset_title', 'dataset_h5ad_path', 'dataset_total_cell_count']
+[17:38:21] BA loaded: 79667 cells; obs cols: ['age', 'n_genes_by_counts', 'total_counts', 'total_counts_mt', 'n_genes', 'n_counts', 'clust_annot', 'sex_ontology_term_id', 'suspension_type', 'cell_type_ontology_term_id', 'assay_ontology_term_id', 'tissue_ontology_term_id', 'disease_ontology_term_id', 'self_reported_ethnicity_ontology_term_id']

@@ -1,0 +1,30 @@
+[{"stream_name":"stdout","time":5.587205045,"data":"[17:28:46] ENC4 cortex: 196 Parse bundles\n"}
+,{"stream_name":"stderr","time":59.501247738,"data":"/kaggle/src/script.py:73: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":59.501289658,"data":"  with tarfile.open(p,\"r:gz\") as tf: tf.extractall(ex)\n"}
+,{"stream_name":"stdout","time":132.463668333,"data":"[17:30:53]   ENC4 40/196\n"}
+,{"stream_name":"stdout","time":215.464866642,"data":"[17:32:16]   ENC4 80/196\n"}
+,{"stream_name":"stdout","time":278.053116408,"data":"[17:33:18]   ENC4 120/196\n"}
+,{"stream_name":"stdout","time":344.343179648,"data":"[17:34:24]   ENC4 160/196\n"}
+,{"stream_name":"stdout","time":402.922578008,"data":"[17:35:23] ENC4 done: 196 bundles -\u003e 6 timepoints\n"}
+,{"stream_name":"stderr","time":425.373147835,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":425.373181398,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":425.373188729,"data":"boto3 1.44.4 requires botocore\u003c1.45.0,\u003e=1.44.4, but you have botocore 1.43.117 which is incompatible.\n"}
+,{"stream_name":"stderr","time":425.373192982,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":425.373196295,"data":"datasets 4.8.5 requires fsspec[http]\u003c=2026.2.0,\u003e=2023.1.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":425.37319965,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":425.373203073,"data":"gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":425.37320696,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":425.37321184,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":432.33060585,"data":"The \"stable\" release is currently 2025-11-08. Specify 'census_version=\"2025-11-08\"' in future calls to open_soma() to ensure data consistency.\n"}
+,{"stream_name":"stdout","time":440.952917092,"data":"[17:36:01] broadened brain-aging hits: 1 -\u003e ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']\n"}
+,{"stream_name":"stdout","time":440.952961947,"data":"[17:36:01] census hit: 1 -\u003e ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']; cols=['soma_joinid', 'citation', 'collection_id', 'collection_name', 'collection_doi', 'collection_doi_label', 'dataset_id', 'dataset_version_id', 'dataset_title', 'dataset_h5ad_path', 'dataset_total_cell_count']\n"}
+,{"stream_name":"stderr","time":532.467510913,"data":"\rDownloading:   0%|          | 0.00/2.36G [00:00\u003c?, ?B/s]\rDownloading:   2%|▏         | 50.0M/2.36G [00:17\u003c13:27, 3.07MB/s]\rDownloading:  12%|█▏        | 300M/2.36G [00:17\u003c01:29, 24.8MB/s] \rDownloading:  21%|██        | 500M/2.36G [00:30\u003c01:21, 24.8MB/s]\rDownloading:  23%|██▎       | 550M/2.36G [00:40\u003c02:12, 14.7MB/s]\rDownloading:  37%|███▋      | 900M/2.36G [00:40\u003c00:51, 30.9MB/s]\rDownloading:  50%|████▉     | 1.17G/2.36G [00:53\u003c00:45, 28.1MB/s]\rDownloading:  60%|██████    | 1.42G/2.36G [00:53\u003c00:24, 41.0MB/s]\rDownloading:  62%|██████▏   | 1.46G/2.36G [01:10\u003c00:23, 41.0MB/s]\rDownloading:  64%|██████▍   | 1.51G/2.36G [01:11\u003c00:42, 21.1MB/s]\rDownloading:  77%|███████▋  | 1.81G/2.36G [01:12\u003c00:16, 34.9MB/s]\rDownloading:  89%|████████▉ | 2.10G/2.36G [01:25\u003c00:09, 29.4MB/s]\rDownloading: 100%|██████████| 2.36G/2.36G [01:25\u003c00:00, 29.5MB/s]\n"}
+,{"stream_name":"stdout","time":580.794121737,"data":"[17:38:21] BA loaded: 79667 cells; obs cols: ['age', 'n_genes_by_counts', 'total_counts', 'total_counts_mt', 'n_genes', 'n_counts', 'clust_annot', 'sex_ontology_term_id', 'suspension_type', 'cell_type_ontology_term_id', 'assay_ontology_term_id', 'tissue_ontology_term_id', 'disease_ontology_term_id', 'self_reported_ethnicity_ontology_term_id']\n"}
+,{"stream_name":"stderr","time":613.582684336,"data":"Killed\n"}
+,{"stream_name":"stderr","time":617.726179108,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":617.726238133,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":618.25420346,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":618.254274784,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":620.9065597,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":622.605814426,"data":"[NbConvertApp] Writing 379268 bytes to __results__.html\n"}
+]

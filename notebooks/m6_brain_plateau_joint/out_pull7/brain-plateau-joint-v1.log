@@ -1,0 +1,62 @@
+[{"stream_name":"stdout","time":4.7433575900000005,"data":"[18:10:27] ENC4 cortex: 196 Parse bundles\n"}
+,{"stream_name":"stderr","time":58.505300101,"data":"/kaggle/src/script.py:136: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":58.505363051,"data":"  with tarfile.open(p,\"r:gz\") as tf: tf.extractall(ex)\n"}
+,{"stream_name":"stdout","time":131.25705973,"data":"[18:12:33]   ENC4 40/196\n"}
+,{"stream_name":"stdout","time":215.774709041,"data":"[18:13:58]   ENC4 80/196\n"}
+,{"stream_name":"stdout","time":279.569589054,"data":"[18:15:02]   ENC4 120/196\n"}
+,{"stream_name":"stdout","time":347.10959828,"data":"[18:16:09]   ENC4 160/196\n"}
+,{"stream_name":"stdout","time":406.555979622,"data":"[18:17:09] ENC4 done: 196 bundles -\u003e 6 timepoints\n"}
+,{"stream_name":"stderr","time":427.914543901,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":427.914580373,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":427.914603598,"data":"boto3 1.44.4 requires botocore\u003c1.45.0,\u003e=1.44.4, but you have botocore 1.43.117 which is incompatible.\n"}
+,{"stream_name":"stderr","time":427.914610879,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":427.91461713,"data":"datasets 4.8.5 requires fsspec[http]\u003c=2026.2.0,\u003e=2023.1.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":427.914623827,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":427.914630284,"data":"gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2026.9.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":427.914635793,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":427.914641248,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":433.712314855,"data":"The \"stable\" release is currently 2025-11-08. Specify 'census_version=\"2025-11-08\"' in future calls to open_soma() to ensure data consistency.\n"}
+,{"stream_name":"stdout","time":442.307886561,"data":"[18:17:44] broadened brain-aging hits: 1 -\u003e ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']\n"}
+,{"stream_name":"stdout","time":442.307930677,"data":"[18:17:44] census hit: 1 -\u003e ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']; cols=['soma_joinid', 'citation', 'collection_id', 'collection_name', 'collection_doi', 'collection_doi_label', 'dataset_id', 'dataset_version_id', 'dataset_title', 'dataset_h5ad_path', 'dataset_total_cell_count']\n"}
+,{"stream_name":"stderr","time":598.618427965,"data":"\rDownloading:   0%|          | 0.00/2.36G [00:00\u003c?, ?B/s]\rDownloading:   2%|▏         | 50.0M/2.36G [00:11\u003c09:10, 4.51MB/s]\rDownloading:  12%|█▏        | 300M/2.36G [00:11\u003c01:01, 36.2MB/s] \rDownloading:  23%|██▎       | 550M/2.36G [00:27\u003c01:27, 22.4MB/s]\rDownloading:  35%|███▌      | 850M/2.36G [00:27\u003c00:37, 43.4MB/s]\rDownloading:  41%|████▏     | 0.98G/2.36G [00:40\u003c00:34, 43.4MB/s]\rDownloading:  43%|████▎     | 1.03G/2.36G [01:14\u003c02:05, 11.4MB/s]\rDownloading:  56%|█████▌    | 1.32G/2.36G [01:14\u003c00:58, 19.1MB/s]\rDownloading:  62%|██████▏   | 1.46G/2.36G [01:30\u003c00:50, 19.1MB/s]\rDownloading:  64%|██████▍   | 1.51G/2.36G [01:51\u003c01:18, 11.6MB/s]\rDownloading:  77%|███████▋  | 1.81G/2.36G [01:51\u003c00:32, 18.4MB/s]\rDownloading:  83%|████████▎ | 1.95G/2.36G [02:10\u003c00:23, 18.4MB/s]\rDownloading:  85%|████████▍ | 2.00G/2.36G [02:30\u003c00:34, 11.3MB/s]\rDownloading:  97%|█████████▋| 2.29G/2.36G [02:30\u003c00:03, 17.6MB/s]\rDownloading: 100%|██████████| 2.36G/2.36G [02:30\u003c00:00, 16.8MB/s]\n"}
+,{"stream_name":"stdout","time":602.440679466,"data":"[18:20:25] X encoding=array; layout=(79667,20929)\n"}
+,{"stream_name":"stdout","time":664.496873585,"data":"[18:21:27] BA streamed: 79667 cells; ages: {'4wk': 40972, '90wk': 38695}\n"}
+,{"stream_name":"stdout","time":664.611936128,"data":"[18:21:27] BA scored cells: 0; age dist: {}\n"}
+,{"stream_name":"stdout","time":665.111871258,"data":"[18:21:27] figshare n_files=39; sample=['tabula-muris-senis-facs-processed-official-annotations-Aorta.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Kidney.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Diaphragm.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-BAT.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Large_Intestine.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Spleen.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Limb_Muscle.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-MAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Thymus.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Trachea.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Pancreas.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-GAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-SCAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Bladder.h5ad']\n"}
+,{"stream_name":"stdout","time":665.11199485,"data":"[18:21:27] TMS brain candidates: [('tabula-muris-senis-facs-processed-official-annotations-Brain_Non-Myeloid.h5ad', 319), ('tabula-muris-senis-facs-processed-official-annotations-Brain_Myeloid.h5ad', 411)]\n"}
+,{"stream_name":"stderr","time":667.692911482,"data":"/kaggle/src/script.py:238: FutureWarning: Moving element from .uns['neighbors']['distances'] to .obsp['distances'].\n"}
+,{"stream_name":"stderr","time":667.692951794,"data":"\n"}
+,{"stream_name":"stderr","time":667.692958624,"data":"This is where adjacency matrices should go now.\n"}
+,{"stream_name":"stderr","time":667.692964527,"data":"  a=ad.read_h5ad(fn, backed=\"r\")\n"}
+,{"stream_name":"stderr","time":667.692970417,"data":"/kaggle/src/script.py:238: FutureWarning: Moving element from .uns['neighbors']['connectivities'] to .obsp['connectivities'].\n"}
+,{"stream_name":"stderr","time":667.692976064,"data":"\n"}
+,{"stream_name":"stderr","time":667.692981154,"data":"This is where adjacency matrices should go now.\n"}
+,{"stream_name":"stderr","time":667.692987063,"data":"  a=ad.read_h5ad(fn, backed=\"r\")\n"}
+,{"stream_name":"stdout","time":667.702444594,"data":"[18:21:30] TMS brain loaded: 7249 cells; obs cols: ['FACS.selection', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'sex', 'subtissue', 'tissue', 'n_genes', 'n_counts', 'louvain']\n"}
+,{"stream_name":"stderr","time":667.793806136,"data":"/kaggle/src/script.py:45: FutureWarning: Moving element from .uns['neighbors']['distances'] to .obsp['distances'].\n"}
+,{"stream_name":"stderr","time":667.793843737,"data":"\n"}
+,{"stream_name":"stderr","time":667.793849947,"data":"This is where adjacency matrices should go now.\n"}
+,{"stream_name":"stderr","time":667.793875393,"data":"  a=ad.read_h5ad(fn, backed=\"r\")\n"}
+,{"stream_name":"stderr","time":667.793879934,"data":"/kaggle/src/script.py:45: FutureWarning: Moving element from .uns['neighbors']['connectivities'] to .obsp['connectivities'].\n"}
+,{"stream_name":"stderr","time":667.793884224,"data":"\n"}
+,{"stream_name":"stderr","time":667.793888154,"data":"This is where adjacency matrices should go now.\n"}
+,{"stream_name":"stderr","time":667.793892218,"data":"  a=ad.read_h5ad(fn, backed=\"r\")\n"}
+,{"stream_name":"stdout","time":667.819668534,"data":"[18:21:30] X encoding=csr_matrix; layout=(7249,22966)\n"}
+,{"stream_name":"stdout","time":670.664620788,"data":"[18:21:33] TMS scored: 626 cells; ages: {3.0: 319, 24.0: 170, 18.0: 137}\n"}
+,{"stream_name":"stdout","time":674.662546767,"data":"[18:21:37] GSE298260 suppl: ['GSE298260_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']\n"}
+,{"stream_name":"stdout","time":674.662587238,"data":"[18:21:37] PFC: no processed file -\u003e cross-check skipped (honest)\n"}
+,{"stream_name":"stdout","time":674.672552956,"data":"[18:21:37] joint: ENCODE4_cortex@0.133=464; ENCODE4_cortex@0.333=705; ENCODE4_cortex@0.467=582; ENCODE4_cortex@0.833=590; ENCODE4_cortex@1.2=403; ENCODE4_cortex@2.0=469; TMS_facs_brain@3.0=851; TMS_facs_brain@18.0=319; TMS_facs_brain@24.0=291\n"}
+,{"stream_name":"stdout","time":674.673532787,"data":"[18:21:37] point fit: dbic=2.28 break=18.0 supported=False\n"}
+,{"stream_name":"stdout","time":674.675220218,"data":"[18:21:37]   boot 0/500\n"}
+,{"stream_name":"stdout","time":674.779847675,"data":"[18:21:37]   boot 100/500\n"}
+,{"stream_name":"stdout","time":674.882660423,"data":"[18:21:37]   boot 200/500\n"}
+,{"stream_name":"stdout","time":674.983472992,"data":"[18:21:37]   boot 300/500\n"}
+,{"stream_name":"stdout","time":675.083869693,"data":"[18:21:37]   boot 400/500\n"}
+,{"stream_name":"stdout","time":676.37398439,"data":"[18:21:38] ALL DONE\n"}
+,{"stream_name":"stderr","time":679.860794754,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":679.860831662,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":680.201003005,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":680.201033772,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":681.220700457,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":683.04335059,"data":"[NbConvertApp] Writing 397970 bytes to __results__.html\n"}
+]

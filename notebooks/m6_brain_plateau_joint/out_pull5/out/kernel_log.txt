@@ -1,0 +1,23 @@
+[17:44:09] ENC4 cortex: 196 Parse bundles
+[17:47:04]   ENC4 40/196
+[17:48:41]   ENC4 80/196
+[17:49:55]   ENC4 120/196
+[17:51:13]   ENC4 160/196
+[17:52:23] ENC4 done: 196 bundles -> 6 timepoints
+[17:53:07] broadened brain-aging hits: 1 -> ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']
+[17:53:07] census hit: 1 -> ['Molecular and spatial signatures of mouse brain aging at single-cell resolution']; cols=['soma_joinid', 'citation', 'collection_id', 'collection_name', 'collection_doi', 'collection_doi_label', 'dataset_id', 'dataset_version_id', 'dataset_title', 'dataset_h5ad_path', 'dataset_total_cell_count']
+[17:54:57] BA processing FAILED: KeyError: "Unable to synchronously open attribute (can't locate attribute: 'shape')"
+[17:54:58] figshare n_files=39; sample=['tabula-muris-senis-facs-processed-official-annotations-Aorta.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Kidney.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Diaphragm.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-BAT.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Large_Intestine.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Spleen.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Limb_Muscle.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-MAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Thymus.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Trachea.h5ad', 'tabula-muris-senis-droplet-processed-official-annotations-Pancreas.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-GAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-SCAT.h5ad', 'tabula-muris-senis-facs-processed-official-annotations-Bladder.h5ad']
+[17:54:58] TMS brain candidates: [('tabula-muris-senis-facs-processed-official-annotations-Brain_Non-Myeloid.h5ad', 319), ('tabula-muris-senis-facs-processed-official-annotations-Brain_Myeloid.h5ad', 411)]
+[17:55:05] TMS brain loaded: 7249 cells; obs cols: ['FACS.selection', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'sex', 'subtissue', 'tissue', 'n_genes', 'n_counts', 'louvain']
+[17:55:05] TMS FAILED: KeyError: "Unable to synchronously open attribute (can't locate attribute: 'shape')"
+[17:55:06] GSE298260 suppl: ['GSE298260_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']
+[17:55:06] PFC: no processed file -> cross-check skipped (honest)
+[17:55:06] joint: ENCODE4_cortex@0.133=464; ENCODE4_cortex@0.333=705; ENCODE4_cortex@0.467=582; ENCODE4_cortex@0.833=590; ENCODE4_cortex@1.2=403; ENCODE4_cortex@2.0=469
+[17:55:06] point fit: dbic=1.56 break=1.2 supported=False
+[17:55:06]   boot 0/500
+[17:55:06]   boot 100/500
+[17:55:06]   boot 200/500
+[17:55:06]   boot 300/500
+[17:55:06]   boot 400/500
+[17:55:09] ALL DONE
