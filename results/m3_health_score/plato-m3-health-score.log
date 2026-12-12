@@ -1,0 +1,74 @@
+[{"stream_name":"stdout","time":6.823514735,"data":"/tmp/geo/counts.csv.gz 40106215 bytes\n"}
+,{"stream_name":"stdout","time":6.891967128,"data":"/tmp/geo/meta.csv.gz 17294 bytes\n"}
+,{"stream_name":"stdout","time":6.952572676,"data":"samples: 947 organs: ['bat', 'bone', 'brain', 'gat', 'heart', 'kidney', 'limb', 'liver', 'lung', 'marrow', 'mat', 'na1', 'na10', 'na11', 'na12', 'na13', 'na14', 'na2', 'na3', 'na4', 'na5', 'na6', 'na7', 'na8', 'na9', 'pancreas', 'scat', 'skin', 'small', 'spleen', 'wbc']\n"}
+,{"stream_name":"stdout","time":12.120837095,"data":"counts: (54357, 947)\n"}
+,{"stream_name":"stdout","time":12.128594955,"data":"func/infl geneset overlap: 0 []\n"}
+,{"stream_name":"stdout","time":12.128632425,"data":"coverage: func 42/44, infl 24/24\n"}
+,{"stream_name":"stdout","time":19.716968377,"data":"  skip na1 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.718453178,"data":"  skip na10 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.719910743,"data":"  skip na11 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.721583114,"data":"  skip na12 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.72305903,"data":"  skip na13 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.724470967,"data":"  skip na14 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.725862057,"data":"  skip na2 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.727222313,"data":"  skip na3 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.728619684999998,"data":"  skip na4 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.729981648,"data":"  skip na5 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.731337684,"data":"  skip na6 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.73268298,"data":"  skip na7 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.733996561,"data":"  skip na8 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":19.735306096,"data":"  skip na9 l=1.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.279124653,"data":"  skip na1 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.280520047,"data":"  skip na10 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.281859511,"data":"  skip na11 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.283190355,"data":"  skip na12 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.284487753,"data":"  skip na13 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.28578257,"data":"  skip na14 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.286979153,"data":"  skip na2 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.28830934,"data":"  skip na3 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.289531468,"data":"  skip na4 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.290735494,"data":"  skip na5 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.292038744,"data":"  skip na6 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.293300725,"data":"  skip na7 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.294453435,"data":"  skip na8 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.295744875,"data":"  skip na9 l=0.5: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.926056361,"data":"  skip na1 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.927580138,"data":"  skip na10 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.928916641,"data":"  skip na11 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.93024638,"data":"  skip na12 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.931505523,"data":"  skip na13 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.932757678,"data":"  skip na14 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.934142976,"data":"  skip na2 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.935484405,"data":"  skip na3 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.936732742,"data":"  skip na4 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.937951694,"data":"  skip na5 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.939343675,"data":"  skip na6 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.94061215,"data":"  skip na7 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.941886109,"data":"  skip na8 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":20.943150173,"data":"  skip na9 l=2.0: n=0, ages=0\n"}
+,{"stream_name":"stdout","time":21.200592073,"data":" lambda    organ  n  slope_per_mo      slope_p  dBIC_1brk  dBIC_2brk  slope_func  slope_infl  infl_share_of_decline\n"}
+,{"stream_name":"stdout","time":21.200717218,"data":"    1.0      bat 54    -66.071436 1.924035e-02   0.766060   2.639817   25.948955   92.020390               0.582069\n"}
+,{"stream_name":"stdout","time":21.200727037,"data":"    1.0     bone 55    -12.514949 7.570184e-01  -3.347536  -3.494474   42.159927   54.674876               0.813737\n"}
+,{"stream_name":"stdout","time":21.200730005,"data":"    1.0    brain 56    -46.891215 7.377322e-02   5.060495   1.424770   28.613572   75.504787               0.616889\n"}
+,{"stream_name":"stdout","time":21.200732732,"data":"    1.0      gat 56    -98.938092 1.200972e-03  -2.441483   1.361060   62.955203  161.893295               0.620682\n"}
+,{"stream_name":"stdout","time":21.200735775,"data":"    1.0    heart 54    -71.904844 2.479945e-02  -3.298493  -4.593435   44.360511  116.265355               0.617873\n"}
+,{"stream_name":"stdout","time":21.200738424,"data":"    1.0   kidney 55   -116.266356 7.316680e-07  -3.501163  -6.642461   12.947097  129.213454               0.526371\n"}
+,{"stream_name":"stdout","time":21.200741378,"data":"    1.0     limb 54     -1.924184 9.528829e-01   0.122197  -0.295561   51.893181   53.817366               0.965480\n"}
+,{"stream_name":"stdout","time":21.20074398,"data":"    1.0    liver 55    -23.117928 5.083063e-01  -3.417529  -3.029875   48.544230   71.662158               0.756089\n"}
+,{"stream_name":"stdout","time":21.200746632,"data":"    1.0     lung 55   -129.302899 1.941406e-03   0.348223  -3.178246  -13.308627  115.994272               0.472872\n"}
+,{"stream_name":"stdout","time":21.200750833,"data":"    1.0   marrow 54    -75.008044 1.583904e-01  -3.678902  -7.245841  -15.420646   59.587398               0.442715\n"}
+,{"stream_name":"stdout","time":21.200754673,"data":"    1.0      mat 56    -74.658189 3.536393e-02  -0.549152  -3.652771   51.935955  126.594145               0.629032\n"}
+,{"stream_name":"stdout","time":21.200758665,"data":"    1.0 pancreas 56     -7.021872 7.868193e-01  -2.513577  -6.279778   34.987215   42.009087               0.856787\n"}
+,{"stream_name":"stdout","time":21.200762683,"data":"    1.0     scat 56     43.266339 1.672361e-01   0.144016  -2.601414   76.940441   33.674102              -3.510558\n"}
+,{"stream_name":"stdout","time":21.200766529,"data":"    1.0     skin 51     15.493640 7.173425e-01  -2.786588  -5.096849  -56.288278  -71.781918               0.822474\n"}
+,{"stream_name":"stdout","time":21.200770794,"data":"    1.0    small 55    -31.645815 1.270983e-01  -3.167794  -1.804778  -16.174030   15.471785               0.328365\n"}
+,{"stream_name":"stdout","time":21.200775566,"data":"    1.0   spleen 56    -31.300341 2.941149e-01  -2.495842  -4.661933   21.655084   52.955425               0.628508\n"}
+,{"stream_name":"stdout","time":21.200795825,"data":"    1.0      wbc 55     58.947546 6.635891e-03  -3.849163  -6.985938   34.159689  -24.787857               0.296026\n"}
+,{"stream_name":"stdout","time":21.218921985,"data":"DONE\n"}
+,{"stream_name":"stderr","time":24.566780690999998,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":24.56681731,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":24.967738686,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":24.96776989,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27.227194961,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":28.747085246,"data":"[NbConvertApp] Writing 302665 bytes to __results__.html\n"}
+]
