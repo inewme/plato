@@ -47,15 +47,14 @@ def score_h5ad_stream(fn, panel, agcol_pref=("age","age_group","development_stag
     agcol=[c for c in obs.columns if c.lower() in agcol_pref][0]
     ages=obs[agcol].astype(str).values
     hi_arr=np.array([i for i,g in enumerate(var) if g in panel],dtype=int)
-    h=h5py.File(fn,"r"); g=h["X"]; shape=g.attrs["shape"]
+    h=h5py.File(fn,"r"); g=h["X"]
+    et=g.attrs.get("encoding-type","csr_matrix") if "X" in h else "csr_matrix"
     n_cells=a.n_obs; n_var=a.n_vars
-    if not (shape[0]==n_cells and shape[1]==n_var):
-        log(f"X layout {shape} != (cells,genes) {n_cells},{n_var} -> transposing iteration")
+    log(f"X encoding={et}; layout=({n_cells},{n_var})")
+    if et=="csr_matrix" or n_cells<=n_var:
+        if et=="csc_matrix": raise RuntimeError(f"unexpected csc with layout ({n_cells},{n_var})")
         data,indices,indptr=g["data"],g["indices"],g["indptr"]
-    else:
-        data,indices,indptr=g["data"],g["indices"],g["indptr"]
-    scores=np.full(n_cells,np.nan,dtype=np.float32)
-    if shape[0]==n_cells:
+        scores=np.full(n_cells,np.nan,dtype=np.float32)
         for i in range(n_cells):
             lo,hi_=int(indptr[i]),int(indptr[i+1]); vals=data[lo:hi_]; rows_=indices[lo:hi_]
             ndet=len(vals)
@@ -66,12 +65,23 @@ def score_h5ad_stream(fn, panel, agcol_pref=("age","age_group","development_stag
                 mask=np.isin(rows_,hi_arr)
                 if mask.sum()>=5: scores[i]=float(np.mean(rr[mask]))-(ndet+1)/2
     else:
+        # CSC over cells axis: build per-cell from columns is costly -> stream genes accumulating
+        data,indices,indptr=g["data"],g["indices"],g["indptr"]
+        vals_list=[[] for _ in range(n_cells)]
         for j in range(n_var):
-            lo,hi_=int(indptr[j]),int(indptr[j+1]); vals=data[lo:hi_]; rows_=indices[lo:hi_]
-            for k in range(len(vals)):
-                i=rows_[k]
-                # build per-cell lists lazily: too costly; fallback marker
-            raise RuntimeError("CSC layout: streaming fallback not implemented")
+            lo,hi_=int(indptr[j]),int(indptr[j+1])
+            cells_=indices[lo:hi_]; vv=data[lo:hi_]
+            if len(vv)==0: continue
+            for ci,vv_ in zip(cells_,vv): vals_list[ci].append((j,vv_))
+        scores=np.full(n_cells,np.nan,dtype=np.float32)
+        for i in range(n_cells):
+            pairs=vals_list[i]; ndet=len(pairs)
+            if ndet==0: continue
+            vv=np.array([v for _,v in pairs]); order=np.argsort(vv,kind="stable")
+            rr=np.empty(ndet,dtype=np.float32); rr[order]=np.arange(1,ndet+1,dtype=np.float32)
+            rows_=np.array([j for j,_ in pairs],dtype=int)
+            mask=np.isin(rows_,hi_arr)
+            if mask.sum()>=5: scores[i]=float(np.mean(rr[mask]))-(ndet+1)/2
     h.close()
     return scores, ages, agcol
 
