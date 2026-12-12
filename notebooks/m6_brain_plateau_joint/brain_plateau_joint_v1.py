@@ -51,6 +51,23 @@ def score_h5ad_stream(fn, panel, agcol_pref=("age","age_group","development_stag
     et=g.attrs.get("encoding-type","csr_matrix") if "X" in h else "csr_matrix"
     n_cells=a.n_obs; n_var=a.n_vars
     log(f"X encoding={et}; layout=({n_cells},{n_var})")
+    if et=="array":
+        scores=np.full(n_cells,np.nan,dtype=np.float32)
+        CH=2000
+        for lo0 in range(0,n_cells,CH):
+            hi0=min(lo0+CH,n_cells)
+            blk=np.asarray(g[lo0:hi0,:],dtype=np.float32)
+            for r in range(blk.shape[0]):
+                vals=blk[r]; nz=np.where(vals>0)[0]
+                ndet=len(nz)
+                if ndet==0: continue
+                v2=vals[nz]; order=np.argsort(v2,kind="stable")
+                rr=np.empty(ndet,dtype=np.float32); rr[order]=np.arange(1,ndet+1,dtype=np.float32)
+                rows_=nz
+                if len(hi_arr):
+                    mask=np.isin(rows_,hi_arr)
+                    if mask.sum()>=5: scores[lo0+r]=float(np.mean(rr[mask]))-(ndet+1)/2
+        h.close(); return scores, ages, agcol
     if et=="csr_matrix" or n_cells<=n_var:
         if et=="csc_matrix": raise RuntimeError(f"unexpected csc with layout ({n_cells},{n_var})")
         data,indices,indptr=g["data"],g["indices"],g["indptr"]
@@ -174,11 +191,14 @@ if os.path.exists(ba_file) and os.path.getsize(ba_file)>1e6:
     try:
         sc, ages, agcol = score_h5ad_stream(ba_file, PANEL)
         log(f"BA streamed: {len(sc)} cells; ages: {pd.Series(ages).value_counts().to_dict()}")
+        import re
         def ba_age(v):
-            v=v.lower()
-            if "4 week" in v or v.startswith("1 "): return 1.0
-            if "24 week" in v or v.startswith("6 "): return 6.0
-            if "90 week" in v or v.startswith("21 "): return 21.0
+            m=re.search(r"(\d+)\s*(week|wk|month|mo|day|d)",str(v).lower())
+            if not m: return np.nan
+            n=int(m.group(1)); u=m.group(2)
+            if u in ("week","wk"): return n/4.345
+            if u in ("month","mo"): return float(n)
+            if u in ("day","d"): return n/30.4
             return np.nan
         mm=np.array([ba_age(v) for v in ages])
         ok=~np.isnan(sc) & ~np.isnan(mm)
@@ -229,9 +249,9 @@ try:
         log(f"TMS scored: {len(sc)} cells; ages: {pd.Series(mm).value_counts().to_dict()}")
         for age in [1.0,3.0,18.0,21.0,24.0,30.0]:
             s=sc[mm==age]
-            if len(s)>=500:
-                tms_pts.append({"x":age,"y":float(np.mean(s)),"n":int(len(s)),"src":"TMS_droplet_brain"})
-                _SRC_SC[("TMS_droplet_brain",age)]=s
+            if len(s)>=100:
+                tms_pts.append({"x":age,"y":float(np.mean(s)),"n":int(len(s)),"src":"TMS_facs_brain"})
+                _SRC_SC[("TMS_facs_brain",age)]=s
 except Exception as e:
     log(f"TMS FAILED: {type(e).__name__}: {str(e)[:300]}")
 
