@@ -1,0 +1,35 @@
+[{"stream_name":"stdout","time":3.397714876,"data":"== 1. figshare article 枚举 ==\n"}
+,{"stream_name":"stdout","time":3.946215159,"data":"article 12654728: 'Tabula Muris Senis Data Objects' n_files=39\n"}
+,{"stream_name":"stdout","time":3.946248958,"data":"liver candidates (2):\n"}
+,{"stream_name":"stdout","time":3.946252415,"data":"  id=23872526 size=134.1MB name=tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad\n"}
+,{"stream_name":"stdout","time":3.946255128,"data":"  id=23872763 size=308.1MB name=tabula-muris-senis-droplet-processed-official-annotations-Liver.h5ad\n"}
+,{"stream_name":"stdout","time":3.946258085,"data":"selected: {'droplet': 'tabula-muris-senis-droplet-processed-official-annotations-Liver.h5ad', 'facs': 'tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad'}\n"}
+,{"stream_name":"stdout","time":6.232616535,"data":"downloaded droplet: /tmp/tms/droplet.h5ad 308.1MB\n"}
+,{"stream_name":"stdout","time":7.469370173,"data":"downloaded facs: /tmp/tms/facs.h5ad 134.1MB\n"}
+,{"stream_name":"stdout","time":7.469398076,"data":"== 2. S3 full-metadata.csv ==\n"}
+,{"stream_name":"stdout","time":13.907609666,"data":"metadata (356213, 17) cols=['index', 'age', 'batch', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_counts', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'louvain', 'leiden']\n"}
+,{"stream_name":"stdout","time":14.26242677,"data":"\n"}
+,{"stream_name":"stdout","time":14.26245856,"data":"== 4. droplet: 解析 droplet.h5ad ==\n"}
+,{"stream_name":"stdout","time":14.802624665,"data":"  root keys: ['X', 'obs', 'obsm', 'raw.X', 'raw.var', 'uns', 'var', 'varm']\n"}
+,{"stream_name":"stdout","time":14.802669145,"data":"  use_raw=True\n"}
+,{"stream_name":"stdout","time":14.802675055,"data":"  var Dataset fields: ('index', 'n_cells')\n"}
+,{"stream_name":"stdout","time":14.802678801999999,"data":"  obs Dataset fields: ('index', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'n_counts', 'louvain', 'leiden') rows=7294\n"}
+,{"stream_name":"stdout","time":14.802685023,"data":"  X: sparse csr shape=(7294, 20138) dtype=float32\n"}
+,{"stream_name":"stdout","time":14.803822627,"data":"  X sample values: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 2.0, 2.0, 1.0, 1.0, 2.0, 3.0, 1.0, 1.0, 2.0]\n"}
+,{"stream_name":"stdout","time":14.803839662,"data":"  obs cols: ['age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'leiden', 'louvain', 'method', 'mouse.id', 'n_counts', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation']\n"}
+,{"stream_name":"stdout","time":14.803844749,"data":"  index[:3]: ['AAACCTGAGATGTCGG-1-9-0-0', 'AAAGCAATCGGAAATA-1-9-0-0', 'AAAGTAGAGGCCCTTG-1-9-0-0']\n"}
+,{"stream_name":"stdout","time":14.803848662,"data":"  var_names[:5]: ['Xkr4', 'Rp1', 'Sox17', 'Mrpl15', 'Lypla1'] n_genes=20138\n"}
+,{"stream_name":"stdout","time":14.807644772,"data":"  join_report: {}\n"}
+,{"stream_name":"stdout","time":14.820663067,"data":"  cell types (top8): {'6': 2929, '1': 2546, '4': 675, '2': 552, '7': 307, '0': 203, '8': 41, '5': 39}\n"}
+,{"stream_name":"stdout","time":14.821933494,"data":"  hepatocyte cells: 0/7294\n"}
+,{"stream_name":"stdout","time":14.836294038,"data":"  func coverage: direct=43 case-recovered=0 / 44\n"}
+,{"stream_name":"stdout","time":14.845641167,"data":"  aging coverage: hi=276+0/300 lo=276+0/300\n"}
+,{"stream_name":"stdout","time":14.846280027,"data":"  X 值核查：近似整数 → 按原始计数求和\n"}
+,{"stream_name":"stdout","time":14.846818783,"data":"  FATAL: 无 \u003e=100 细胞动物\n"}
+,{"stream_name":"stderr","time":17.777004023,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":17.77704018,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18.086371771,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18.086399434,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19.882224392,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21.170087698,"data":"[NbConvertApp] Writing 373501 bytes to __results__.html\n"}
+]

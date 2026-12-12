@@ -1,0 +1,133 @@
+[{"stream_name":"stdout","time":3.968986047,"data":"== 1. figshare article 枚举 ==\n"}
+,{"stream_name":"stdout","time":4.215905471,"data":"article 12654728: 'Tabula Muris Senis Data Objects' n_files=39\n"}
+,{"stream_name":"stdout","time":4.215944418,"data":"liver candidates (2):\n"}
+,{"stream_name":"stdout","time":4.215948114,"data":"  id=23872526 size=134.1MB name=tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad\n"}
+,{"stream_name":"stdout","time":4.215951328,"data":"  id=23872763 size=308.1MB name=tabula-muris-senis-droplet-processed-official-annotations-Liver.h5ad\n"}
+,{"stream_name":"stdout","time":4.215954054,"data":"selected: {'droplet': 'tabula-muris-senis-droplet-processed-official-annotations-Liver.h5ad', 'facs': 'tabula-muris-senis-facs-processed-official-annotations-Liver.h5ad'}\n"}
+,{"stream_name":"stdout","time":5.9307619129999996,"data":"downloaded droplet: /tmp/tms/droplet.h5ad 308.1MB\n"}
+,{"stream_name":"stdout","time":6.915770122,"data":"downloaded facs: /tmp/tms/facs.h5ad 134.1MB\n"}
+,{"stream_name":"stdout","time":6.915804791,"data":"== 2. S3 full-metadata.csv ==\n"}
+,{"stream_name":"stdout","time":13.167193455,"data":"metadata (356213, 17) cols=['index', 'age', 'batch', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_counts', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'louvain', 'leiden']\n"}
+,{"stream_name":"stdout","time":13.551353753,"data":"\n"}
+,{"stream_name":"stdout","time":13.55141135,"data":"== 4. droplet: 解析 droplet.h5ad ==\n"}
+,{"stream_name":"stdout","time":14.165801971,"data":"  root keys: ['X', 'obs', 'obsm', 'raw.X', 'raw.var', 'uns', 'var', 'varm']\n"}
+,{"stream_name":"stdout","time":14.165841302,"data":"  use_raw=True\n"}
+,{"stream_name":"stdout","time":14.16584684,"data":"  var Dataset fields: ('index', 'n_cells')\n"}
+,{"stream_name":"stdout","time":14.165851679,"data":"  obs Dataset fields: ('index', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation', 'n_counts', 'louvain', 'leiden') rows=7294\n"}
+,{"stream_name":"stdout","time":14.16585896,"data":"  X: sparse csr shape=(7294, 20138) dtype=float32\n"}
+,{"stream_name":"stdout","time":14.1667602,"data":"  X sample values: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 2.0, 2.0, 1.0, 1.0, 2.0, 3.0, 1.0, 1.0, 2.0]\n"}
+,{"stream_name":"stdout","time":14.166784469,"data":"  obs cols: ['age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'leiden', 'louvain', 'method', 'mouse.id', 'n_counts', 'n_genes', 'sex', 'subtissue', 'tissue', 'tissue_free_annotation']\n"}
+,{"stream_name":"stdout","time":14.166790742,"data":"  index[:3]: ['AAACCTGAGATGTCGG-1-9-0-0', 'AAAGCAATCGGAAATA-1-9-0-0', 'AAAGTAGAGGCCCTTG-1-9-0-0']\n"}
+,{"stream_name":"stdout","time":14.166812344,"data":"  var_names[:5]: ['Xkr4', 'Rp1', 'Sox17', 'Mrpl15', 'Lypla1'] n_genes=20138\n"}
+,{"stream_name":"stdout","time":14.183859641,"data":"  in-file cell_ontology_class top5: {'6': np.int64(2929), '1': np.int64(2546), '4': np.int64(675), '2': np.int64(552), '7': np.int64(307)}\n"}
+,{"stream_name":"stdout","time":14.709679873,"data":"  meta droplet index[:5]: ['AAACCTGCAGGGTACA-1-0-0-0-0', 'AAACCTGCAGTAAGCG-1-0-0-0-0', 'AAACCTGTCATTATCC-1-0-0-0-0', 'AAACGGGGTACAGTGG-1-0-0-0-0', 'AAACGGGGTCTTCTCG-1-0-0-0-0']\n"}
+,{"stream_name":"stdout","time":14.916422145,"data":"  meta droplet Liver cell[:5]: ['MACA_18m_F_LIVER_HEPATOCYTES_51_AAACCTGAGATGTCGG', 'MACA_18m_F_LIVER_HEPATOCYTES_51_AAAGCAATCGGAAATA', 'MACA_18m_F_LIVER_HEPATOCYTES_51_AAAGTAGAGGCCCTTG', 'MACA_18m_F_LIVER_HEPATOCYTES_51_AACCGCGAGAAACCGC', 'MACA_18m_F_LIVER_HEPATOCYTES_51_AACTCCCAGTTGTCGT']\n"}
+,{"stream_name":"stdout","time":15.295686967,"data":"  join candidate 'cell_col': meta_cell=1.0000 meta_index=0.0000 meta_index_nodot=0.0000 variant=1.0000\n"}
+,{"stream_name":"stdout","time":15.303179305,"data":"  join candidate 'index': meta_cell=0.0000 meta_index=0.0000 meta_index_nodot=0.0000 variant=0.0000\n"}
+,{"stream_name":"stdout","time":15.310742635,"data":"  join candidate 'index_nodot': meta_cell=0.0000 meta_index=0.0000 meta_index_nodot=0.0000 variant=0.0000\n"}
+,{"stream_name":"stdout","time":15.319278425,"data":"  meta join: mode=cell_col:exact match_rate=1.0000\n"}
+,{"stream_name":"stdout","time":15.324780672,"data":"  cross-check age: agreement=0.0000 | in-file[:3]=['2', '2', '2'] meta[:3]=['18m', '18m', '18m']\n"}
+,{"stream_name":"stdout","time":15.328612358,"data":"  cross-check sex: agreement=0.0000 | in-file[:3]=['0', '0', '0'] meta[:3]=['female', 'female', 'female']\n"}
+,{"stream_name":"stdout","time":15.332408527,"data":"  cross-check mouse.id: agreement=0.0000 | in-file[:3]=['5', '5', '5'] meta[:3]=['18-F-51', '18-F-51', '18-F-51']\n"}
+,{"stream_name":"stdout","time":15.339245685,"data":"  cell types (top8): {'hepatocyte': 2929, 'Kupffer cell': 2546, 'endothelial cell of hepatic sinusoid': 675, 'NK cell': 552, 'myeloid leukocyte': 307, 'B cell': 203, 'plasmacytoid dendritic cell': 41, 'hepatic stellate cell': 39}\n"}
+,{"stream_name":"stdout","time":15.339281043,"data":"  hepatocyte cells: 2929/7294\n"}
+,{"stream_name":"stdout","time":15.354970609,"data":"  func coverage: direct=43 case-recovered=0 / 44\n"}
+,{"stream_name":"stdout","time":15.365486831,"data":"  aging coverage: hi=276+0/300 lo=276+0/300\n"}
+,{"stream_name":"stdout","time":15.366149513,"data":"  X 值核查：近似整数 → 按原始计数求和\n"}
+,{"stream_name":"stdout","time":15.401164846,"data":"    animal 24-M-58 (age 24m male): 74 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":15.401203611,"data":"    animal 24-M-59 (age 24m male): 4 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":15.408831033,"data":"    animal 30-M-3 (age 30m male): 1 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":15.408867685,"data":"    animal 30-M-5 (age 30m male): 29 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":15.431136586,"data":"  pseudobulk: 20138 genes × 7 animals\n"}
+,{"stream_name":"stdout","time":15.43116627,"data":"  pseudobulk value sample: [0.0, 0.0, 1.0]\n"}
+,{"stream_name":"stdout","time":15.565106833,"data":"\n"}
+,{"stream_name":"stdout","time":15.565133968,"data":" animal  age_m    sex  n_cells  func_score  aging_score platform\n"}
+,{"stream_name":"stdout","time":15.565138625,"data":" 1-M-62      1   male      434 4790.357422 -3177.690430  droplet\n"}
+,{"stream_name":"stdout","time":15.565142214,"data":" 1-M-63      1   male      881 4956.095703 -2929.038574  droplet\n"}
+,{"stream_name":"stdout","time":15.565168534,"data":"18-F-51     18 female      267 4782.809570 -2065.270996  droplet\n"}
+,{"stream_name":"stdout","time":15.565172148,"data":"21-F-54     21 female      250 4922.732422 -1980.619141  droplet\n"}
+,{"stream_name":"stdout","time":15.565175485,"data":" 3-F-56      3 female      363 4839.511719 -3123.533691  droplet\n"}
+,{"stream_name":"stdout","time":15.56517896,"data":" 3-F-57      3 female      173 4567.058594 -2507.238281  droplet\n"}
+,{"stream_name":"stdout","time":15.565394905,"data":"3-M-8/9      3   male      453 4383.424805 -3024.488770  droplet\n"}
+,{"stream_name":"stdout","time":15.56541053,"data":"\n"}
+,{"stream_name":"stdout","time":15.565414132,"data":"== 4. facs: 解析 facs.h5ad ==\n"}
+,{"stream_name":"stdout","time":15.70703194,"data":"  root keys: ['X', 'obs', 'obsm', 'raw.X', 'raw.var', 'uns', 'var', 'varm']\n"}
+,{"stream_name":"stdout","time":15.707096509,"data":"  use_raw=True\n"}
+,{"stream_name":"stdout","time":15.707102201,"data":"  var Dataset fields: ('index', 'n_cells')\n"}
+,{"stream_name":"stdout","time":15.707105677,"data":"  obs Dataset fields: ('index', 'FACS.selection', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'method', 'mouse.id', 'sex', 'subtissue', 'tissue', 'n_genes', 'n_counts', 'louvain', 'leiden') rows=2859\n"}
+,{"stream_name":"stdout","time":15.707110669,"data":"  X: sparse csr shape=(2859, 22966) dtype=float32\n"}
+,{"stream_name":"stdout","time":15.707113807,"data":"  X sample values: [2170.0, 1653.0, 1636.0, 568.0, 243.0, 2269.0, 3097.0, 1830.0, 702.0, 861.0, 7282.0, 12.0, 762.0, 1554.0, 765.0, 152.0, 130.0, 1106.0, 653.0, 2626.0]\n"}
+,{"stream_name":"stdout","time":15.707116984,"data":"  obs cols: ['FACS.selection', 'age', 'cell', 'cell_ontology_class', 'cell_ontology_id', 'free_annotation', 'leiden', 'louvain', 'method', 'mouse.id', 'n_counts', 'n_genes', 'sex', 'subtissue', 'tissue']\n"}
+,{"stream_name":"stdout","time":15.707120136,"data":"  index[:3]: ['A10_B000767_B009945_S10.mm10-plus-4-0', 'A10_D045313_B009942_S10.mm10-plus-4-0', 'A11_B000767_B009945_S11.mm10-plus-4-0']\n"}
+,{"stream_name":"stdout","time":15.707123151,"data":"  var_names[:5]: ['0610005C13Rik', '0610007C21Rik', '0610007L01Rik', '0610007N19Rik', '0610007P08Rik'] n_genes=22966\n"}
+,{"stream_name":"stdout","time":15.712270237,"data":"  in-file cell_ontology_class top5: {'7': np.int64(1162), '6': np.int64(617), '3': np.int64(262), '0': np.int64(210), '9': np.int64(209)}\n"}
+,{"stream_name":"stdout","time":16.19979368,"data":"  meta facs index[:5]: ['A10_B000497_B009023_S10.mm10-plus-0-0-1', 'A10_B000756_B007446_S10.mm10-plus-0-0-1', 'A10_B000802_B009022_S10.mm10-plus-0-0-1', 'A10_B000927_B007456_S10.mm10-plus-0-0-1', 'A10_B001361_B007505_S10.mm10-plus-0-0-1']\n"}
+,{"stream_name":"stdout","time":16.316630664,"data":"  meta facs Liver cell[:5]: ['nan', 'nan', 'nan', 'nan', 'nan']\n"}
+,{"stream_name":"stdout","time":16.663602349,"data":"  join candidate 'cell_col': meta_cell=0.0000 meta_index=0.0000 meta_index_nodot=0.0000 variant=0.0000\n"}
+,{"stream_name":"stdout","time":16.672780549,"data":"  join candidate 'index': meta_cell=0.0000 meta_index=0.0000 meta_index_nodot=1.0000 variant=0.0000\n"}
+,{"stream_name":"stdout","time":16.680651056,"data":"  join candidate 'index_nodot': meta_cell=0.0000 meta_index=0.0000 meta_index_nodot=1.0000 variant=0.0000\n"}
+,{"stream_name":"stdout","time":16.68610547,"data":"  meta join: mode=index:exact match_rate=1.0000\n"}
+,{"stream_name":"stdout","time":16.68988709,"data":"  cross-check age: agreement=0.0000 | in-file[:3]=['1', '1', '1'] meta[:3]=['18m', '18m', '18m']\n"}
+,{"stream_name":"stdout","time":16.691576813,"data":"  cross-check sex: agreement=0.0000 | in-file[:3]=['0', '1', '0'] meta[:3]=['female', 'male', 'female']\n"}
+,{"stream_name":"stdout","time":16.69320112,"data":"  cross-check mouse.id: agreement=0.0000 | in-file[:3]=['5', '4', '5'] meta[:3]=['18_46_F', '18_45_M', '18_46_F']\n"}
+,{"stream_name":"stdout","time":16.697134705,"data":"  cell types (top8): {'hepatocyte': 1191, 'endothelial cell of hepatic sinusoid': 428, 'Kupffer cell': 215, 'myeloid leukocyte': 192, 'B cell': 178, 'mature NK T cell': 147, 'CD8-positive, alpha-beta T cell': 69, 'bronchial smooth muscle cell': 62}\n"}
+,{"stream_name":"stdout","time":16.697170432,"data":"  hepatocyte cells: 1191/2859\n"}
+,{"stream_name":"stdout","time":16.713308175999998,"data":"  func coverage: direct=43 case-recovered=0 / 44\n"}
+,{"stream_name":"stdout","time":16.725503284,"data":"  aging coverage: hi=276+0/300 lo=278+0/300\n"}
+,{"stream_name":"stdout","time":16.732390553,"data":"  X 值核查：近似整数 → 按原始计数求和\n"}
+,{"stream_name":"stdout","time":16.734578913,"data":"    animal 18_45_M (age 18m male): 94 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":16.734627451,"data":"    animal 18_46_F (age 18m female): 63 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":16.74214176,"data":"    animal 3_11_M (age 3m male): 3 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":16.74218025,"data":"    animal 3_56_F (age 3m female): 56 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":16.748480134,"data":"    animal 3_9_M (age 3m male): 3 hepatocytes \u003c100 → 剔除\n"}
+,{"stream_name":"stdout","time":16.755891726,"data":"  pseudobulk: 22966 genes × 4 animals\n"}
+,{"stream_name":"stdout","time":16.755924238,"data":"  pseudobulk value sample: [118898.0, 25598.0, 10772.0]\n"}
+,{"stream_name":"stdout","time":16.784918764,"data":"\n"}
+,{"stream_name":"stdout","time":16.784955727,"data":" animal  age_m    sex  n_cells  func_score  aging_score platform\n"}
+,{"stream_name":"stdout","time":16.784960972,"data":"18_53_M     18   male      226 4479.750000 -1939.954590     facs\n"}
+,{"stream_name":"stdout","time":16.784964907,"data":"24_58_M     24   male      258 5378.197266 -1827.102051     facs\n"}
+,{"stream_name":"stdout","time":16.784968852,"data":"24_59_M     24   male      120 5544.231445 -1495.341309     facs\n"}
+,{"stream_name":"stdout","time":16.784972556,"data":" 3_57_F      3 female      368 7277.930664 -3243.211914     facs\n"}
+,{"stream_name":"stdout","time":18.190991863,"data":"\n"}
+,{"stream_name":"stdout","time":18.19104718,"data":"== 5. LOO noise vs delta_bio（冻结判据，max 口径）==\n"}
+,{"stream_name":"stdout","time":18.212012274,"data":"\n"}
+,{"stream_name":"stdout","time":18.212043798,"data":"droplet composition:\n"}
+,{"stream_name":"stdout","time":18.2120492,"data":" age_m  n_animals                    sexes  n_cells_mean\n"}
+,{"stream_name":"stdout","time":18.21206401,"data":"     1          2              {'male': 2}    657.500000\n"}
+,{"stream_name":"stdout","time":18.212067984,"data":"     3          3 {'female': 2, 'male': 1}    329.666667\n"}
+,{"stream_name":"stdout","time":18.212071972,"data":"    18          1            {'female': 1}    267.000000\n"}
+,{"stream_name":"stdout","time":18.212075911,"data":"    21          1            {'female': 1}    250.000000\n"}
+,{"stream_name":"stdout","time":18.224829506,"data":"\n"}
+,{"stream_name":"stdout","time":18.224864516,"data":"facs composition:\n"}
+,{"stream_name":"stdout","time":18.224870501,"data":" age_m  n_animals         sexes  n_cells_mean\n"}
+,{"stream_name":"stdout","time":18.224874463,"data":"     3          1 {'female': 1}         368.0\n"}
+,{"stream_name":"stdout","time":18.224878399,"data":"    18          1   {'male': 1}         226.0\n"}
+,{"stream_name":"stdout","time":18.224882352,"data":"    24          2   {'male': 2}         189.0\n"}
+,{"stream_name":"stdout","time":18.231081586,"data":"\n"}
+,{"stream_name":"stdout","time":18.231113478,"data":"== LOO table ==\n"}
+,{"stream_name":"stdout","time":18.231119806,"data":"platform score                                               ages_all ages_loo_computable delta_noise_max delta_noise_mean  span_first_to_last  delta_bio_10pct  noise_lt_bio             verdict\n"}
+,{"stream_name":"stdout","time":18.231124966,"data":" droplet  func [np.int64(1), np.int64(3), np.int64(18), np.int64(21)]       [np.int64(3)]        114.7402         114.7402              49.505           4.9505         False          fail_noisy\n"}
+,{"stream_name":"stdout","time":18.231145231,"data":" droplet aging [np.int64(1), np.int64(3), np.int64(18), np.int64(21)]       [np.int64(3)]        165.4763         165.4763            1072.746         107.2746         False          fail_noisy\n"}
+,{"stream_name":"stdout","time":18.231149717,"data":"    facs  func              [np.int64(3), np.int64(18), np.int64(24)]                  []              NA               NA           -1816.717         181.6717         False inestimable_no_ages\n"}
+,{"stream_name":"stdout","time":18.231154212,"data":"    facs aging              [np.int64(3), np.int64(18), np.int64(24)]                  []              NA               NA            1581.990         158.1990         False inestimable_no_ages\n"}
+,{"stream_name":"stdout","time":18.232752325,"data":"\n"}
+,{"stream_name":"stdout","time":18.232778576,"data":"== verdict ==\n"}
+,{"stream_name":"stdout","time":18.232782795,"data":"platform        func_verdict  n_loo_ages      loo_ages delta_noise_max  delta_bio\n"}
+,{"stream_name":"stdout","time":18.232787031,"data":" droplet          fail_noisy           1 [np.int64(3)]        114.7402     4.9505\n"}
+,{"stream_name":"stdout","time":18.232790727,"data":"    facs inestimable_no_ages           0            []              NA   181.6717\n"}
+,{"stream_name":"stdout","time":18.234583587,"data":"\n"}
+,{"stream_name":"stdout","time":18.234615517,"data":"== direction ==\n"}
+,{"stream_name":"stdout","time":18.234622088,"data":"platform       score  spearman_rho        p expected  pass\n"}
+,{"stream_name":"stdout","time":18.234628017,"data":" droplet  func_score        -0.131 7.80e-01     down  True\n"}
+,{"stream_name":"stdout","time":18.234633008,"data":" droplet aging_score         0.767 4.41e-02       up  True\n"}
+,{"stream_name":"stdout","time":18.234638043,"data":"    facs  func_score        -0.316 6.84e-01     down  True\n"}
+,{"stream_name":"stdout","time":18.234643285,"data":"    facs aging_score         0.949 5.13e-02       up  True\n"}
+,{"stream_name":"stdout","time":18.234691272,"data":"\n"}
+,{"stream_name":"stdout","time":18.234705555,"data":"DONE\n"}
+,{"stream_name":"stderr","time":21.506744381,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21.506784138,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21.907640494,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21.907675043,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23.920072538,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":25.366564007,"data":"[NbConvertApp] Writing 393735 bytes to __results__.html\n"}
+]

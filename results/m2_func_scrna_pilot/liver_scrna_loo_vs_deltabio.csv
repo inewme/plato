@@ -1,0 +1,5 @@
+platform,score,ages_all,ages_loo_computable,delta_noise_max,delta_noise_mean,span_first_to_last,delta_bio_10pct,noise_lt_bio,verdict
+droplet,func,"[np.int64(1), np.int64(3), np.int64(18), np.int64(21)]",[np.int64(3)],114.7402,114.7402,49.505,4.9505,False,fail_noisy
+droplet,aging,"[np.int64(1), np.int64(3), np.int64(18), np.int64(21)]",[np.int64(3)],165.4763,165.4763,1072.746,107.2746,False,fail_noisy
+facs,func,"[np.int64(3), np.int64(18), np.int64(24)]",[],NA,NA,-1816.717,181.6717,False,inestimable_no_ages
+facs,aging,"[np.int64(3), np.int64(18), np.int64(24)]",[],NA,NA,1581.99,158.199,False,inestimable_no_ages

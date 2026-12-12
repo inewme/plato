@@ -1,0 +1,5 @@
+platform,score,spearman_rho,p,expected,pass
+droplet,func_score,-0.131,7.80e-01,down,True
+droplet,aging_score,0.767,4.41e-02,up,True
+facs,func_score,-0.316,6.84e-01,down,True
+facs,aging_score,0.949,5.13e-02,up,True

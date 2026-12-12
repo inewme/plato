@@ -1,0 +1,5 @@
+age_m,n_animals,sexes,n_cells_mean
+1,2,{'male': np.int64(2)},657.5
+3,3,"{'female': np.int64(2), 'male': np.int64(1)}",329.6666666666667
+18,1,{'female': np.int64(1)},267.0
+21,1,{'female': np.int64(1)},250.0

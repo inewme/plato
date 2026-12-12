@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m2-func-scrna-pilot",
+  "title": "plato-m2-func-scrna-pilot",
+  "code_file": "m2_func_scrna_pilot.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets"],
+  "model_sources": []
+}
