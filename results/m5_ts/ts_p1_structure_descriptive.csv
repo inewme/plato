@@ -1,0 +1,5 @@
+tissue,n_donors,verdict,note
+Kidney,1,inestimable_too_few_donors_with_age,
+Liver,4,monotonic,delta_bic=-0.9<6.0
+Lung,4,inestimable,fit_failed:too_few_levels
+Spleen,6,monotonic,delta_bic=0.2<6.0

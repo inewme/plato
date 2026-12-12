@@ -1,0 +1,99 @@
+[{"stream_name":"stdout","time":6.37529426,"data":"== 1. figshare TS v2 article 27921984 枚举 ==\n"}
+,{"stream_name":"stdout","time":6.704320928,"data":"  Kidney: Kidney_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 0.52GB\n"}
+,{"stream_name":"stdout","time":6.704355293,"data":"  Lung: Lung_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 3.79GB\n"}
+,{"stream_name":"stdout","time":6.704359454,"data":"  Spleen: Spleen_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 3.17GB\n"}
+,{"stream_name":"stdout","time":6.704362656,"data":"  Liver: Liver_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 0.99GB\n"}
+,{"stream_name":"stdout","time":7.68625741,"data":"\n"}
+,{"stream_name":"stdout","time":7.686289923,"data":"== 下载 Kidney: Kidney_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 0.52GB ==\n"}
+,{"stream_name":"stdout","time":11.367812842,"data":"\n"}
+,{"stream_name":"stdout","time":11.367959849,"data":"== 2. Kidney 结构 ==\n"}
+,{"stream_name":"stdout","time":13.231202206,"data":"n_obs=11376 n_var=61806 X nnz=32929407 X sample vals=[0.02, 3.06, 1.65, 1.07, 1.4, 0.51, 2.25, 3.66, 1.81, 0.02]\n"}
+,{"stream_name":"stdout","time":13.237953971,"data":"  WARNING: X 非整数（可能已归一化）——伪批量 sum 语义存疑，描述性照跑并记录\n"}
+,{"stream_name":"stdout","time":13.322230302,"data":"  donors×ages: {'TSP2': 61}\n"}
+,{"stream_name":"stdout","time":13.378794808,"data":"  coverage (大小写折叠): aging 268+235/600, func 31/44\n"}
+,{"stream_name":"stdout","time":13.379576031,"data":"  layers keys: ['decontXcounts', 'log_normalized', 'raw_counts', 'scale_data']\n"}
+,{"stream_name":"stdout","time":13.379688729,"data":"  raw layer: decontXcounts\n"}
+,{"stream_name":"stdout","time":14.945953145,"data":"  pool source: layers/decontXcounts shape=(11376, 61806) nnz=32929407 vals=[1.0, 808.0, 166.0, 76.0, 121.0, 26.0, 334.0, 1493.0, 201.0, 1.0]\n"}
+,{"stream_name":"stdout","time":14.946118971,"data":"  orientation rows=cells\n"}
+,{"stream_name":"stdout","time":15.241140562,"data":"  == Kidney 评分 ==\n"}
+,{"stream_name":"stdout","time":15.288516429,"data":"    TSP2/Kidney: 11376 cells age=61.0 ag=1590 fn=8233.333984375\n"}
+,{"stream_name":"stdout","time":15.303110599,"data":"\n"}
+,{"stream_name":"stdout","time":15.303147605,"data":"== 下载 Lung: Lung_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 3.79GB ==\n"}
+,{"stream_name":"stdout","time":45.882529181,"data":"\n"}
+,{"stream_name":"stdout","time":45.88256173,"data":"== 2. Lung 结构 ==\n"}
+,{"stream_name":"stdout","time":58.607203872,"data":"n_obs=65847 n_var=61806 X nnz=250611135 X sample vals=[2.45, 1.94, 1.34, 2.17, 0.94, 0.22, 0.15, 1.42, 0.74, 1.91]\n"}
+,{"stream_name":"stdout","time":58.607264152,"data":"  WARNING: X 非整数（可能已归一化）——伪批量 sum 语义存疑，描述性照跑并记录\n"}
+,{"stream_name":"stdout","time":58.763370097,"data":"  donors×ages: {'TSP1': 59, 'TSP14': 59, 'TSP2': 61, 'TSP25': 60}\n"}
+,{"stream_name":"stdout","time":58.822554334,"data":"  coverage (大小写折叠): aging 268+235/600, func 31/44\n"}
+,{"stream_name":"stdout","time":58.823463884,"data":"  layers keys: ['decontXcounts', 'log_normalized', 'raw_counts', 'scale_data']\n"}
+,{"stream_name":"stdout","time":58.823505251,"data":"  raw layer: decontXcounts\n"}
+,{"stream_name":"stdout","time":70.338924226,"data":"  pool source: layers/decontXcounts shape=(65847, 61806) nnz=250611135 vals=[261.0, 146.0, 69.0, 190.0, 38.0, 6.0, 4.0, 77.0, 27.0, 142.0]\n"}
+,{"stream_name":"stdout","time":70.339395506,"data":"  orientation rows=cells\n"}
+,{"stream_name":"stdout","time":72.224200728,"data":"  == Lung 评分 ==\n"}
+,{"stream_name":"stdout","time":72.262843746,"data":"    TSP1/Lung: 16484 cells age=59.0 ag=926 fn=5952.80078125\n"}
+,{"stream_name":"stdout","time":72.300654953,"data":"    TSP14/Lung: 12999 cells age=59.0 ag=-923 fn=7611.12109375\n"}
+,{"stream_name":"stdout","time":72.339176471,"data":"    TSP2/Lung: 24648 cells age=61.0 ag=414 fn=8812.2265625\n"}
+,{"stream_name":"stdout","time":72.376210931,"data":"    TSP25/Lung: 11716 cells age=60.0 ag=591 fn=5201.845703125\n"}
+,{"stream_name":"stdout","time":72.500943142,"data":"\n"}
+,{"stream_name":"stdout","time":72.500986006,"data":"== 下载 Spleen: Spleen_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 3.17GB ==\n"}
+,{"stream_name":"stdout","time":99.259883692,"data":"\n"}
+,{"stream_name":"stdout","time":99.259927494,"data":"== 2. Spleen 结构 ==\n"}
+,{"stream_name":"stdout","time":110.00309717,"data":"n_obs=70448 n_var=61806 X nnz=204530275 X sample vals=[0.01, 0.21, 0.76, 0.08, 0.17, 0.57, 0.09, 1.21, 2.1, 0.87]\n"}
+,{"stream_name":"stdout","time":110.003512942,"data":"  WARNING: X 非整数（可能已归一化）——伪批量 sum 语义存疑，描述性照跑并记录\n"}
+,{"stream_name":"stdout","time":110.215225968,"data":"  donors×ages: {'TSP14': 59, 'TSP2': 61, 'TSP21': 45, 'TSP25': 60, 'TSP27': 56, 'TSP7': 69}\n"}
+,{"stream_name":"stdout","time":110.27323304,"data":"  coverage (大小写折叠): aging 268+235/600, func 31/44\n"}
+,{"stream_name":"stdout","time":110.273988192,"data":"  layers keys: ['decontXcounts', 'log_normalized', 'raw_counts', 'scale_data']\n"}
+,{"stream_name":"stdout","time":110.274102966,"data":"  raw layer: decontXcounts\n"}
+,{"stream_name":"stdout","time":119.918303878,"data":"  pool source: layers/decontXcounts shape=(70448, 61806) nnz=204530275 vals=[1.0, 30.0, 142.0, 10.0, 24.0, 96.0, 12.0, 298.0, 905.0, 175.0]\n"}
+,{"stream_name":"stdout","time":119.918790353,"data":"  orientation rows=cells\n"}
+,{"stream_name":"stdout","time":121.516850727,"data":"  == Spleen 评分 ==\n"}
+,{"stream_name":"stdout","time":121.556628296,"data":"    TSP14/Spleen: 21463 cells age=59.0 ag=1140 fn=2882.09765625\n"}
+,{"stream_name":"stdout","time":121.595443961,"data":"    TSP2/Spleen: 8948 cells age=61.0 ag=1168 fn=3628.400390625\n"}
+,{"stream_name":"stdout","time":121.633073496,"data":"    TSP21/Spleen: 13479 cells age=45.0 ag=871 fn=1413.638671875\n"}
+,{"stream_name":"stdout","time":121.673024408,"data":"    TSP25/Spleen: 4105 cells age=60.0 ag=443 fn=-986.28515625\n"}
+,{"stream_name":"stdout","time":121.711590973,"data":"    TSP27/Spleen: 13106 cells age=56.0 ag=607 fn=1531.03515625\n"}
+,{"stream_name":"stdout","time":121.750563662,"data":"    TSP7/Spleen: 9347 cells age=69.0 ag=1297 fn=4879.7421875\n"}
+,{"stream_name":"stdout","time":121.857288545,"data":"\n"}
+,{"stream_name":"stdout","time":121.857324771,"data":"== 下载 Liver: Liver_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad 0.99GB ==\n"}
+,{"stream_name":"stdout","time":129.298630149,"data":"\n"}
+,{"stream_name":"stdout","time":129.298674272,"data":"== 2. Liver 结构 ==\n"}
+,{"stream_name":"stdout","time":132.70819416,"data":"n_obs=22214 n_var=61806 X nnz=62769831 X sample vals=[0.75, 0.34, 1.47, 2.39, 2.43, 3.22, 0.54, 0.41, 0.84, 0.1]\n"}
+,{"stream_name":"stdout","time":132.708248309,"data":"  WARNING: X 非整数（可能已归一化）——伪批量 sum 语义存疑，描述性照跑并记录\n"}
+,{"stream_name":"stdout","time":132.765646894,"data":"  donors×ages: {'TSP14': 59, 'TSP17': 60, 'TSP19': 36, 'TSP6': 67}\n"}
+,{"stream_name":"stdout","time":132.809142016,"data":"  coverage (大小写折叠): aging 268+235/600, func 31/44\n"}
+,{"stream_name":"stdout","time":132.80999854,"data":"  layers keys: ['decontXcounts', 'log_normalized', 'raw_counts', 'scale_data']\n"}
+,{"stream_name":"stdout","time":132.810537665,"data":"  raw layer: decontXcounts\n"}
+,{"stream_name":"stdout","time":135.815489873,"data":"  pool source: layers/decontXcounts shape=(22214, 61806) nnz=62769831 vals=[11.0, 4.0, 33.0, 98.0, 102.0, 236.0, 7.0, 5.0, 13.0, 1.0]\n"}
+,{"stream_name":"stdout","time":135.815672593,"data":"  orientation rows=cells\n"}
+,{"stream_name":"stdout","time":136.368513418,"data":"  == Liver 评分 ==\n"}
+,{"stream_name":"stdout","time":136.402706616,"data":"    TSP14/Liver: 7025 cells age=59.0 ag=-845 fn=19317.87109375\n"}
+,{"stream_name":"stdout","time":136.434158914,"data":"    TSP17/Liver: 2114 cells age=60.0 ag=-630 fn=8326.984375\n"}
+,{"stream_name":"stdout","time":136.466443052,"data":"    TSP19/Liver: 7888 cells age=36.0 ag=-1197 fn=15343.3046875\n"}
+,{"stream_name":"stdout","time":136.501958585,"data":"    TSP6/Liver: 5187 cells age=67.0 ag=-654 fn=17890.41796875\n"}
+,{"stream_name":"stdout","time":136.57090891,"data":"\n"}
+,{"stream_name":"stdout","time":136.570934469,"data":"== 3. P1 描述性结构判定（预期不可判，仅记录）==\n"}
+,{"stream_name":"stdout","time":136.640578711,"data":"tissue  n_donors                             verdict                      note\n"}
+,{"stream_name":"stdout","time":136.640614643,"data":"Kidney         1 inestimable_too_few_donors_with_age                          \n"}
+,{"stream_name":"stdout","time":136.640620723,"data":" Liver         4                           monotonic        delta_bic=-0.9\u003c6.0\n"}
+,{"stream_name":"stdout","time":136.640626145,"data":"  Lung         4                         inestimable fit_failed:too_few_levels\n"}
+,{"stream_name":"stdout","time":136.64063126,"data":"Spleen         6                           monotonic         delta_bic=0.2\u003c6.0\n"}
+,{"stream_name":"stdout","time":136.640635994,"data":"\n"}
+,{"stream_name":"stdout","time":136.640640597,"data":"== 4. P2 方向性 sanity（\u003e60 vs \u003c40，null 可接受，不判定）==\n"}
+,{"stream_name":"stdout","time":136.654748959,"data":"tissue score  n_young  n_old  mean_lt40  mean_gt60 gt60_not_higher\n"}
+,{"stream_name":"stdout","time":136.654777588,"data":"Kidney  func        0      1        NaN        NaN            None\n"}
+,{"stream_name":"stdout","time":136.654783203,"data":"Kidney aging        0      1        NaN        NaN            None\n"}
+,{"stream_name":"stdout","time":136.654788292,"data":" Liver  func        1      1    15343.3    17890.4           False\n"}
+,{"stream_name":"stdout","time":136.654793495,"data":" Liver aging        1      1    -1196.8     -654.2           False\n"}
+,{"stream_name":"stdout","time":136.654798556,"data":"  Lung  func        0      1        NaN        NaN            None\n"}
+,{"stream_name":"stdout","time":136.654803655,"data":"  Lung aging        0      1        NaN        NaN            None\n"}
+,{"stream_name":"stdout","time":136.654808548,"data":"Spleen  func        0      2        NaN        NaN            None\n"}
+,{"stream_name":"stdout","time":136.654813491,"data":"Spleen aging        0      2        NaN        NaN            None\n"}
+,{"stream_name":"stdout","time":136.654818238,"data":"\n"}
+,{"stream_name":"stdout","time":136.654822693,"data":"DONE (descriptive replay only; no pass/fail verdict)\n"}
+,{"stream_name":"stderr","time":140.176507617,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":140.176565056,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":140.761444278,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":140.76155494,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":143.924283255,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":145.906730962,"data":"[NbConvertApp] Writing 343104 bytes to __results__.html\n"}
+]

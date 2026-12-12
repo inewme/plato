@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m5-calico-replay",
+  "title": "plato-m5-calico-replay",
+  "code_file": "m5_calico.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets"],
+  "model_sources": []
+}

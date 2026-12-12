@@ -1,0 +1,9 @@
+tissue,score,n_young,n_old,mean_lt40,mean_gt60,gt60_not_higher
+Kidney,func,0,1,,,
+Kidney,aging,0,1,,,
+Liver,func,1,1,15343.3,17890.4,False
+Liver,aging,1,1,-1196.8,-654.2,False
+Lung,func,0,1,,,
+Lung,aging,0,1,,,
+Spleen,func,0,2,,,
+Spleen,aging,0,2,,,

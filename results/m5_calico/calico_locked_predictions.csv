@@ -1,0 +1,5 @@
+prediction,verdict,n_up,n_down,n_main_celltypes,note
+P1_celltype,not_executable_animal_metadata_unreliable,,,,"GCS animal 列生物学不自洽（ID 1/3 同现两年龄组，v10 簇级 16down/8up 结果作废）；条码 join 率 0.03-0.90 有偏；命名级细胞类型标签不可得"
+P1_whole_tissue,PASS_all_tissues_up,3,0,3,"RAW.tar canonical：肾/肺/脾 young mean -116/344/-157 → old mean 262/466/223，全部 old>young"
+P2_no_change_point,recorded_by_design,,,,
+P3_tech_rep_merge,executed,,,,"42 h5 → 21 animal×tissue units（每单位 2 库合并）"

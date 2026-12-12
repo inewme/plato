@@ -1,0 +1,172 @@
+[{"stream_name":"stdout","time":3.584649428,"data":"== 1. Calico MCA GCS h5ad（主通路，自带标签）==\n"}
+,{"stream_name":"stdout","time":6.411569687,"data":"\n"}
+,{"stream_name":"stdout","time":6.411615812,"data":"-- Kidney (80MB) --\n"}
+,{"stream_name":"stdout","time":6.418909625,"data":"  root keys: ['X', 'obs', 'uns', 'var']\n"}
+,{"stream_name":"stdout","time":6.576370006,"data":"  n_obs=7695 n_var=10937 X nnz=9429034 X vals=[1.0, 15.0, 11.0, 5.0, 27.0, 31.0, 9.0, 16.0, 3.0, 18.0]\n"}
+,{"stream_name":"stdout","time":6.579825417,"data":"  X 整数性: 近似整数\n"}
+,{"stream_name":"stdout","time":6.581073304,"data":"  animal values: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]\n"}
+,{"stream_name":"stdout","time":6.605105947,"data":"  cell_type: {'3': 2243, '7': 1261, '0': 1073, '6': 1061, '1': 917, '10': 374, '4': 198, '2': 197}\n"}
+,{"stream_name":"stdout","time":6.616962674,"data":"  pred_type: {'0': 2246, '7': 2115, '5': 1185, '4': 1046, '1': 832, '2': 255, '3': 9, '6': 7}\n"}
+,{"stream_name":"stdout","time":6.628150971,"data":"  subtype: {'10': 2243, '1': 1073, '12': 1061, '3': 740, '2': 575, '5': 469, '16': 374, '4': 263}\n"}
+,{"stream_name":"stdout","time":6.638451181,"data":"  age: {'1': 4653, '0': 3042}\n"}
+,{"stream_name":"stdout","time":6.638490888,"data":"  池化源: X 整数字性=True\n"}
+,{"stream_name":"stdout","time":6.707865902,"data":"  animal×age crosstab:\n"}
+,{"stream_name":"stdout","time":6.707897741,"data":"col_0     0     1\n"}
+,{"stream_name":"stdout","time":6.707902659,"data":"row_0            \n"}
+,{"stream_name":"stdout","time":6.707906825,"data":"1       680   945\n"}
+,{"stream_name":"stdout","time":6.707910861,"data":"2      1822     0\n"}
+,{"stream_name":"stdout","time":6.7079146099999996,"data":"3       540   937\n"}
+,{"stream_name":"stdout","time":6.707918665,"data":"4         0  1259\n"}
+,{"stream_name":"stdout","time":6.707922655,"data":"5         0  1512\n"}
+,{"stream_name":"stdout","time":6.718522636,"data":"  cell_type: {'3': 2243, '7': 1261, '0': 1073, '6': 1061, '1': 917, '10': 374, '4': 198, '2': 197}\n"}
+,{"stream_name":"stdout","time":6.728974567,"data":"  pred_type: {'0': 2246, '7': 2115, '5': 1185, '4': 1046, '1': 832, '2': 255, '3': 9, '6': 7}\n"}
+,{"stream_name":"stdout","time":6.740155506,"data":"  subtype: {'10': 2243, '1': 1073, '12': 1061, '3': 740, '2': 575, '5': 469, '16': 374, '4': 263}\n"}
+,{"stream_name":"stdout","time":6.751494391,"data":"  age: {'1': 4653, '0': 3042}\n"}
+,{"stream_name":"stdout","time":6.865686134,"data":"  pools: 49 (animal_age×pred_type)\n"}
+,{"stream_name":"stdout","time":12.455522079,"data":"\n"}
+,{"stream_name":"stdout","time":12.455582335,"data":"-- Lung (208MB) --\n"}
+,{"stream_name":"stdout","time":12.456467615,"data":"  root keys: ['X', 'obs', 'uns', 'var']\n"}
+,{"stream_name":"stdout","time":12.780802851,"data":"  n_obs=20755 n_var=10299 X nnz=25284859 X vals=[1.0, 1.0, 3.0, 1.0, 3.0, 1.0, 2.0, 1.0, 2.0, 1.0]\n"}
+,{"stream_name":"stdout","time":12.780848508,"data":"  X 整数性: 近似整数\n"}
+,{"stream_name":"stdout","time":12.782665679,"data":"  animal values: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]\n"}
+,{"stream_name":"stdout","time":12.810222495,"data":"  cell_type: {'6': 5644, '0': 3624, '11': 2934, '1': 2541, '4': 1559, '10': 1494, '8': 751, '2': 698}\n"}
+,{"stream_name":"stdout","time":12.837228032,"data":"  pred_type: {'6': 5676, '0': 3665, '11': 2964, '1': 2522, '10': 1565, '4': 1553, '2': 697, '8': 651}\n"}
+,{"stream_name":"stdout","time":12.864847697,"data":"  subtype: {'11': 5644, '0': 3624, '6': 1835, '9': 1559, '1': 1551, '15': 1494, '2': 990, '13': 751}\n"}
+,{"stream_name":"stdout","time":12.890794557,"data":"  age: {'0': 10460, '1': 10295}\n"}
+,{"stream_name":"stdout","time":12.890834569,"data":"  池化源: X 整数字性=True\n"}
+,{"stream_name":"stdout","time":12.949977023,"data":"  animal×age crosstab:\n"}
+,{"stream_name":"stdout","time":12.950014355,"data":"col_0     0     1\n"}
+,{"stream_name":"stdout","time":12.950019602,"data":"row_0            \n"}
+,{"stream_name":"stdout","time":12.950023534,"data":"1      4439     0\n"}
+,{"stream_name":"stdout","time":12.950028033,"data":"2      3896     0\n"}
+,{"stream_name":"stdout","time":12.950032378,"data":"3      2125  4013\n"}
+,{"stream_name":"stdout","time":12.950036917,"data":"4         0  3842\n"}
+,{"stream_name":"stdout","time":12.950041666,"data":"5         0  2440\n"}
+,{"stream_name":"stdout","time":12.975974142,"data":"  cell_type: {'6': 5644, '0': 3624, '11': 2934, '1': 2541, '4': 1559, '10': 1494, '8': 751, '2': 698}\n"}
+,{"stream_name":"stdout","time":13.002264109,"data":"  pred_type: {'6': 5676, '0': 3665, '11': 2964, '1': 2522, '10': 1565, '4': 1553, '2': 697, '8': 651}\n"}
+,{"stream_name":"stdout","time":13.028729084,"data":"  subtype: {'11': 5644, '0': 3624, '6': 1835, '9': 1559, '1': 1551, '15': 1494, '2': 990, '13': 751}\n"}
+,{"stream_name":"stdout","time":13.054403123,"data":"  age: {'0': 10460, '1': 10295}\n"}
+,{"stream_name":"stdout","time":13.294935809,"data":"  pools: 78 (animal_age×pred_type)\n"}
+,{"stream_name":"stdout","time":19.143218518,"data":"\n"}
+,{"stream_name":"stdout","time":19.143260253,"data":"-- Spleen (216MB) --\n"}
+,{"stream_name":"stdout","time":19.144066143,"data":"  root keys: ['X', 'obs', 'uns', 'var']\n"}
+,{"stream_name":"stdout","time":19.502461111,"data":"  n_obs=26843 n_var=8795 X nnz=26338646 X vals=[1.0, 1.0, 1.0, 1.0, 2.0, 1.0, 2.0, 1.0, 1.0, 2.0]\n"}
+,{"stream_name":"stdout","time":19.503544002,"data":"  X 整数性: 近似整数\n"}
+,{"stream_name":"stdout","time":19.505111147,"data":"  animal values: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]\n"}
+,{"stream_name":"stdout","time":19.539166938,"data":"  cell_type: {'0': 17829, '1': 7138, '2': 1564, '3': 312}\n"}
+,{"stream_name":"stdout","time":19.572777585,"data":"  pred_type: {'0': 18019, '1': 7194, '3': 1310, '4': 256, '2': 64}\n"}
+,{"stream_name":"stdout","time":19.608040026,"data":"  subtype: {'0': 17829, '1': 3854, '3': 3107, '5': 590, '4': 492, '2': 482, '7': 312, '6': 177}\n"}
+,{"stream_name":"stdout","time":19.64189594,"data":"  age: {'0': 13815, '1': 13028}\n"}
+,{"stream_name":"stdout","time":19.641936683,"data":"  池化源: X 整数字性=True\n"}
+,{"stream_name":"stdout","time":19.719367506,"data":"  animal×age crosstab:\n"}
+,{"stream_name":"stdout","time":19.719407937,"data":"col_0     0     1\n"}
+,{"stream_name":"stdout","time":19.719413002,"data":"row_0            \n"}
+,{"stream_name":"stdout","time":19.719417208,"data":"1      4854  1200\n"}
+,{"stream_name":"stdout","time":19.719421266,"data":"2      3702     0\n"}
+,{"stream_name":"stdout","time":19.719425243,"data":"3      5259  4872\n"}
+,{"stream_name":"stdout","time":19.719429287,"data":"4         0  3048\n"}
+,{"stream_name":"stdout","time":19.719433301,"data":"5         0  3908\n"}
+,{"stream_name":"stdout","time":19.751793047,"data":"  cell_type: {'0': 17829, '1': 7138, '2': 1564, '3': 312}\n"}
+,{"stream_name":"stdout","time":19.785394356,"data":"  pred_type: {'0': 18019, '1': 7194, '3': 1310, '4': 256, '2': 64}\n"}
+,{"stream_name":"stdout","time":19.818017731,"data":"  subtype: {'0': 17829, '1': 3854, '3': 3107, '5': 590, '4': 492, '2': 482, '7': 312, '6': 177}\n"}
+,{"stream_name":"stdout","time":19.85075086,"data":"  age: {'0': 13815, '1': 13028}\n"}
+,{"stream_name":"stdout","time":20.124735187,"data":"  pools: 35 (animal_age×pred_type)\n"}
+,{"stream_name":"stdout","time":20.139590831,"data":"\n"}
+,{"stream_name":"stdout","time":20.139625467,"data":"== 2. GEO RAW.tar 全组织伪批量（P3 按动物合并技术重复）==\n"}
+,{"stream_name":"stdout","time":29.178108678,"data":"RAW.tar 211.7MB\n"}
+,{"stream_name":"stderr","time":29.181367227,"data":"/kaggle/src/script.py:232: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":29.181397935,"data":"  tf.extractall(TMP)\n"}
+,{"stream_name":"stdout","time":29.415814688,"data":"h5 files (39)\n"}
+,{"stream_name":"stdout","time":29.561452474,"data":"  GSM3895924_Y1K1_filtered_feature_bc_matrix.h5: 1836 cells × 28691 genes → Y1/Kidney\n"}
+,{"stream_name":"stdout","time":29.717484311,"data":"  GSM3895924_Y1K2_filtered_feature_bc_matrix.h5: 1863 cells × 28691 genes → Y1/Kidney\n"}
+,{"stream_name":"stdout","time":29.92646617,"data":"  GSM3895925_Y1L1_filtered_feature_bc_matrix.h5: 1911 cells × 28691 genes → Y1/Lung\n"}
+,{"stream_name":"stdout","time":30.111572356,"data":"  GSM3895925_Y1L2_filtered_feature_bc_matrix.h5: 1798 cells × 28691 genes → Y1/Lung\n"}
+,{"stream_name":"stdout","time":30.187024675,"data":"  GSM3895926_Y1S1_filtered_feature_bc_matrix.h5: 1332 cells × 28691 genes → Y1/Spleen\n"}
+,{"stream_name":"stdout","time":30.277712801,"data":"  GSM3895927_Y3K1_filtered_feature_bc_matrix.h5: 1455 cells × 28691 genes → Y3/Kidney\n"}
+,{"stream_name":"stdout","time":30.372695669,"data":"  GSM3895927_Y3K2_filtered_feature_bc_matrix.h5: 1565 cells × 28691 genes → Y3/Kidney\n"}
+,{"stream_name":"stdout","time":30.576829578,"data":"  GSM3895928_Y3L1_filtered_feature_bc_matrix.h5: 2448 cells × 28691 genes → Y3/Lung\n"}
+,{"stream_name":"stdout","time":30.796766967,"data":"  GSM3895928_Y3L2_filtered_feature_bc_matrix.h5: 2613 cells × 28691 genes → Y3/Lung\n"}
+,{"stream_name":"stdout","time":30.93430711,"data":"  GSM3895929_Y3S1_filtered_feature_bc_matrix.h5: 2687 cells × 28691 genes → Y3/Spleen\n"}
+,{"stream_name":"stdout","time":31.093044666,"data":"  GSM3895929_Y3S2_filtered_feature_bc_matrix.h5: 2587 cells × 28691 genes → Y3/Spleen\n"}
+,{"stream_name":"stdout","time":31.176197032,"data":"  GSM3895930_Y4K1_filtered_feature_bc_matrix.h5: 1862 cells × 28691 genes → Y4/Kidney\n"}
+,{"stream_name":"stdout","time":31.257813614,"data":"  GSM3895930_Y4K2_filtered_feature_bc_matrix.h5: 1860 cells × 28691 genes → Y4/Kidney\n"}
+,{"stream_name":"stdout","time":31.409593349,"data":"  GSM3895931_Y4L1_filtered_feature_bc_matrix.h5: 2312 cells × 28691 genes → Y4/Lung\n"}
+,{"stream_name":"stdout","time":31.5650264,"data":"  GSM3895931_Y4L2_filtered_feature_bc_matrix.h5: 2321 cells × 28691 genes → Y4/Lung\n"}
+,{"stream_name":"stdout","time":31.649069832,"data":"  GSM3895932_Y4S1_filtered_feature_bc_matrix.h5: 1705 cells × 28691 genes → Y4/Spleen\n"}
+,{"stream_name":"stdout","time":31.755292243,"data":"  GSM3895932_Y4S2_filtered_feature_bc_matrix.h5: 1625 cells × 28691 genes → Y4/Spleen\n"}
+,{"stream_name":"stdout","time":31.842712378999998,"data":"  GSM3895933_Y5K1_filtered_feature_bc_matrix.h5: 2460 cells × 28691 genes → Y5/Kidney\n"}
+,{"stream_name":"stdout","time":31.948307693,"data":"  GSM3895933_Y5K2_filtered_feature_bc_matrix.h5: 2492 cells × 28691 genes → Y5/Kidney\n"}
+,{"stream_name":"stdout","time":32.025950749,"data":"  GSM3895934_Y5L1_filtered_feature_bc_matrix.h5: 1699 cells × 28691 genes → Y5/Lung\n"}
+,{"stream_name":"stdout","time":32.15260621,"data":"  GSM3895934_Y5L2_filtered_feature_bc_matrix.h5: 2084 cells × 28691 genes → Y5/Lung\n"}
+,{"stream_name":"stdout","time":32.248238333,"data":"  GSM3895935_Y5S1_filtered_feature_bc_matrix.h5: 2377 cells × 28691 genes → Y5/Spleen\n"}
+,{"stream_name":"stdout","time":32.353483694,"data":"  GSM3895935_Y5S2_filtered_feature_bc_matrix.h5: 2242 cells × 28691 genes → Y5/Spleen\n"}
+,{"stream_name":"stdout","time":32.489888177,"data":"  GSM3895936_O1K1_filtered_feature_bc_matrix.h5: 1871 cells × 28691 genes → O1/Kidney\n"}
+,{"stream_name":"stdout","time":32.498267888,"data":"  GSM3895936_O1K2_filtered_feature_bc_matrix.h5: 7022 cells × 28691 genes → O1/Kidney\n"}
+,{"stream_name":"stdout","time":32.696617495,"data":"  GSM3895937_O1L1_filtered_feature_bc_matrix.h5: 2715 cells × 28691 genes → O1/Lung\n"}
+,{"stream_name":"stdout","time":32.927168348,"data":"  GSM3895937_O1L2_filtered_feature_bc_matrix.h5: 2955 cells × 28691 genes → O1/Lung\n"}
+,{"stream_name":"stdout","time":33.103125557,"data":"  GSM3895938_O1S1_filtered_feature_bc_matrix.h5: 2785 cells × 28691 genes → O1/Spleen\n"}
+,{"stream_name":"stdout","time":33.271798565,"data":"  GSM3895938_O1S2_filtered_feature_bc_matrix.h5: 2802 cells × 28691 genes → O1/Spleen\n"}
+,{"stream_name":"stdout","time":33.410791118,"data":"  GSM3895939_O2K1_filtered_feature_bc_matrix.h5: 1925 cells × 28691 genes → O2/Kidney\n"}
+,{"stream_name":"stdout","time":33.550871246,"data":"  GSM3895939_O2K2_filtered_feature_bc_matrix.h5: 1903 cells × 28691 genes → O2/Kidney\n"}
+,{"stream_name":"stdout","time":33.713482712,"data":"  GSM3895940_O2L1_filtered_feature_bc_matrix.h5: 2288 cells × 28691 genes → O2/Lung\n"}
+,{"stream_name":"stdout","time":33.884862493,"data":"  GSM3895940_O2L2_filtered_feature_bc_matrix.h5: 2501 cells × 28691 genes → O2/Lung\n"}
+,{"stream_name":"stdout","time":33.975026015,"data":"  GSM3895941_O2S1_filtered_feature_bc_matrix.h5: 2195 cells × 28691 genes → O2/Spleen\n"}
+,{"stream_name":"stdout","time":34.138244046,"data":"  GSM3895941_O2S2_filtered_feature_bc_matrix.h5: 2384 cells × 28691 genes → O2/Spleen\n"}
+,{"stream_name":"stdout","time":34.241854431,"data":"  GSM3895942_O3K1_filtered_feature_bc_matrix.h5: 1701 cells × 28691 genes → O3/Kidney\n"}
+,{"stream_name":"stdout","time":34.428298579,"data":"  GSM3895943_O3L1_filtered_feature_bc_matrix.h5: 2610 cells × 28691 genes → O3/Lung\n"}
+,{"stream_name":"stdout","time":34.572757308999996,"data":"  GSM3895944_O3S1_filtered_feature_bc_matrix.h5: 2877 cells × 28691 genes → O3/Spleen\n"}
+,{"stream_name":"stdout","time":34.777587005,"data":"  GSM3895944_O3S2_filtered_feature_bc_matrix.h5: 2914 cells × 28691 genes → O3/Spleen\n"}
+,{"stream_name":"stdout","time":34.777633756,"data":"units: 21 animal×tissue; files/unit=[1, 2]\n"}
+,{"stream_name":"stdout","time":34.777642675,"data":"\n"}
+,{"stream_name":"stdout","time":34.777652152,"data":"== 3. 评分 ==\n"}
+,{"stream_name":"stdout","time":34.778250271,"data":"  root keys: ['X', 'obs', 'uns', 'var']\n"}
+,{"stream_name":"stdout","time":34.921727728,"data":"  root keys: ['X', 'obs', 'uns', 'var']\n"}
+,{"stream_name":"stdout","time":35.263199403,"data":"  root keys: ['X', 'obs', 'uns', 'var']\n"}
+,{"stream_name":"stdout","time":37.180022013,"data":"GCS cell-pop pools scored: 162\n"}
+,{"stream_name":"stdout","time":37.804743825,"data":"\n"}
+,{"stream_name":"stdout","time":37.804778399,"data":"whole-tissue pseudobulk (RAW):\n"}
+,{"stream_name":"stdout","time":37.81452221,"data":"age_group    old  young\n"}
+,{"stream_name":"stdout","time":37.814580628,"data":"tissue                 \n"}
+,{"stream_name":"stdout","time":37.814606061,"data":"Kidney     261.8 -116.4\n"}
+,{"stream_name":"stdout","time":37.814610609,"data":"Lung       465.8  344.3\n"}
+,{"stream_name":"stdout","time":37.814614577,"data":"Spleen     223.3 -157.2\n"}
+,{"stream_name":"stdout","time":37.814618511,"data":"\n"}
+,{"stream_name":"stdout","time":37.814622332,"data":"== 4. P1 判定 ==\n"}
+,{"stream_name":"stdout","time":37.819913901,"data":"主要细胞群体（两年龄组各 ≥2 动物有池）n=24\n"}
+,{"stream_name":"stdout","time":37.852681912,"data":"tissue cell_pop  young_mean  old_mean direction\n"}
+,{"stream_name":"stdout","time":37.852719869,"data":"Kidney        0      -500.5    -674.5 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852725717,"data":"Kidney        1       466.1     339.5 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852729848,"data":"Kidney        2      -198.7    -341.2 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.85273368,"data":"Kidney        4     -1039.0   -1176.9 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.85273835,"data":"Kidney        5       425.4     282.3 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852743078,"data":"Kidney        7       111.7     145.6 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.8527477,"data":"  Lung        0      -169.4    -125.7 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.852752543,"data":"  Lung        1       -98.4    -228.5 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852756494,"data":"  Lung       10       348.7     324.7 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852760621,"data":"  Lung       11      -479.0    -632.7 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.85276457,"data":"  Lung       12      -258.5    -248.5 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.852768542,"data":"  Lung        2        87.8      94.3 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.852772474,"data":"  Lung        3      -114.6      35.3 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.852776614,"data":"  Lung        4       224.0     156.6 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852782474,"data":"  Lung        5       344.8      38.9 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.85279184,"data":"  Lung        6     -1018.8   -1116.5 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852794618,"data":"  Lung        7       223.6     127.8 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852797265,"data":"  Lung        8       223.2     -69.4 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852799976,"data":"  Lung        9         3.6      63.3 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.852802765,"data":"Spleen        0       232.0      95.8 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852805471,"data":"Spleen        1        80.2     -65.7 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852808063,"data":"Spleen        2       -55.9     -28.7 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.852810793,"data":"Spleen        3       424.7     335.2 old\u003cyoung\n"}
+,{"stream_name":"stdout","time":37.852813483,"data":"Spleen        4       126.9     145.6 old\u003eyoung\n"}
+,{"stream_name":"stdout","time":37.85779005,"data":"\n"}
+,{"stream_name":"stdout","time":37.857829311,"data":"P1 cell-pop level: 8 up / 16 down → CONFLICT_16down_8up\n"}
+,{"stream_name":"stdout","time":37.857836042,"data":"P1 whole-tissue level: → PASS_all_tissues_up\n"}
+,{"stream_name":"stdout","time":37.859144063,"data":"\n"}
+,{"stream_name":"stdout","time":37.859167652,"data":"DONE (one-shot replay; no iteration, no callback)\n"}
+,{"stream_name":"stderr","time":40.882445828,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":40.882486731,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":41.218310802,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":41.21834081,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":43.161584462,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":44.52451681,"data":"[NbConvertApp] Writing 363134 bytes to __results__.html\n"}
+]
