@@ -77,7 +77,7 @@ PANEL = [  # (organ, gct 文件 slug, SMTSD 精确值)
     ("heart",            "heart_left_ventricle",      "Heart - Left Ventricle"),
     ("kidney",           "kidney_cortex",             "Kidney - Cortex"),
     ("brain",            "brain_cortex",              "Brain - Cortex"),
-    ("skin",             "skin_sun_exposed_lower_leg", "Skin - Sun Exposed (Lower Leg)"),
+    ("skin",             "skin_sun_exposed_lower_leg", "Skin - Sun Exposed (Lower leg)"),
     ("small_intestine",  "small_intestine_terminal_ileum", "Small Intestine - Terminal Ileum"),
     ("whole_blood",      "whole_blood",               "Whole Blood"),
     ("adipose_subcut",   "adipose_subcutaneous",      "Adipose Tissue - Subcutaneous"),
