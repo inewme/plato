@@ -1,0 +1,148 @@
+[{"stream_name":"stdout","time":7.309345872,"data":"plato_assets loaded: 300 aging_high, 300 aging_low genes\n"}
+,{"stream_name":"stdout","time":8.042816299,"data":"sample attrs: (22951, 63) phenotypes: (980, 4)\n"}
+,{"stream_name":"stdout","time":8.069525227,"data":"AGE bins found: ['20-29', '30-39', '40-49', '50-59', '60-69', '70-79']\n"}
+,{"stream_name":"stdout","time":8.069612545,"data":"(prereg E3: no \u003c20 bin in GTEx v8 — confirmed by design)\n"}
+,{"stream_name":"stdout","time":8.127961645,"data":"annotated samples (attrs x phenotypes): 22951\n"}
+,{"stream_name":"stdout","time":8.129781436,"data":"SMTSD values outside panel (excluded by prereg): ['Adrenal Gland', 'Artery - Aorta', 'Artery - Coronary', 'Artery - Tibial', 'Bladder', 'Brain - Amygdala', 'Brain - Anterior cingulate cortex (BA24)', 'Brain - Caudate (basal ganglia)', 'Brain - Cerebellar Hemisphere', 'Brain - Cerebellum', 'Brain - Frontal Cortex (BA9)', 'Brain - Hippocampus', 'Brain - Hypothalamus', 'Brain - Nucleus accumbens (basal ganglia)', 'Brain - Putamen (basal ganglia)', 'Brain - Spinal cord (cervical c-1)', 'Brain - Substantia nigra', 'Breast - Mammary Tissue', 'Cells - Cultured fibroblasts', 'Cells - EBV-transformed lymphocytes', 'Cells - Leukemia cell line (CML)', 'Cervix - Ectocervix', 'Cervix - Endocervix', 'Colon - Sigmoid', 'Colon - Transverse', 'Esophagus - Gastroesophageal Junction', 'Esophagus - Mucosa', 'Esophagus - Muscularis', 'Fallopian Tube', 'Heart - Atrial Appendage', 'Kidney - Medulla', 'Minor Salivary Gland', 'Nerve - Tibial', 'Ovary', 'Pituitary', 'Prostate', 'Skin - Not Sun Exposed (Suprapubic)', 'Stomach', 'Testis', 'Thyroid', 'Uterus', 'Vagina']\n"}
+,{"stream_name":"stdout","time":8.131902015,"data":"  liver              Liver                                  n=251\n"}
+,{"stream_name":"stdout","time":8.13408704,"data":"  lung               Lung                                   n=867\n"}
+,{"stream_name":"stdout","time":8.13650499,"data":"  muscle             Muscle - Skeletal                      n=1132\n"}
+,{"stream_name":"stdout","time":8.138669362,"data":"  pancreas           Pancreas                               n=360\n"}
+,{"stream_name":"stdout","time":8.140735254,"data":"  spleen             Spleen                                 n=260\n"}
+,{"stream_name":"stdout","time":8.142905664,"data":"  heart              Heart - Left Ventricle                 n=689\n"}
+,{"stream_name":"stdout","time":8.144851783,"data":"  kidney             Kidney - Cortex                        n=100\n"}
+,{"stream_name":"stdout","time":8.146830744,"data":"  brain              Brain - Cortex                         n=325\n"}
+,{"stream_name":"stdout","time":8.148762627,"data":"  skin               Skin - Sun Exposed (Lower leg)         n=849\n"}
+,{"stream_name":"stdout","time":8.150832419,"data":"  small_intestine    Small Intestine - Terminal Ileum       n=193\n"}
+,{"stream_name":"stdout","time":8.15286666,"data":"  whole_blood        Whole Blood                            n=3288\n"}
+,{"stream_name":"stdout","time":8.154942958,"data":"  adipose_subcut     Adipose - Subcutaneous                 n=763\n"}
+,{"stream_name":"stdout","time":8.157235843,"data":"  adipose_omentum    Adipose - Visceral (Omentum)           n=564\n"}
+,{"stream_name":"stdout","time":8.15730749,"data":"folded genesets: hi 300 lo 300\n"}
+,{"stream_name":"stdout","time":8.417670152,"data":"\n"}
+,{"stream_name":"stdout","time":8.41773153,"data":"===== liver (liver): 251 annotated samples =====\n"}
+,{"stream_name":"stdout","time":8.418709447,"data":"  gct dims='56200\\t228\\t0\\t0', sample cols=226, matched=226\n"}
+,{"stream_name":"stdout","time":10.63244984,"data":"gene matrix: (505, 226) kept samples: 226\n"}
+,{"stream_name":"stdout","time":10.67622218,"data":"liver: scored 226 samples\n"}
+,{"stream_name":"stdout","time":11.123208516,"data":"\n"}
+,{"stream_name":"stdout","time":11.12324329,"data":"===== lung (lung): 867 annotated samples =====\n"}
+,{"stream_name":"stdout","time":11.124061439,"data":"  gct dims='56200\\t580\\t0\\t0', sample cols=578, matched=578\n"}
+,{"stream_name":"stdout","time":16.913501286,"data":"gene matrix: (505, 578) kept samples: 578\n"}
+,{"stream_name":"stdout","time":16.983201176,"data":"lung: scored 578 samples\n"}
+,{"stream_name":"stdout","time":17.475231072,"data":"\n"}
+,{"stream_name":"stdout","time":17.475265173,"data":"===== muscle (muscle_skeletal): 1132 annotated samples =====\n"}
+,{"stream_name":"stdout","time":17.476794824,"data":"  gct dims='56200\\t805\\t0\\t0', sample cols=803, matched=803\n"}
+,{"stream_name":"stdout","time":25.031816854,"data":"gene matrix: (505, 803) kept samples: 803\n"}
+,{"stream_name":"stdout","time":25.133170241,"data":"muscle: scored 803 samples\n"}
+,{"stream_name":"stdout","time":25.363843327,"data":"\n"}
+,{"stream_name":"stdout","time":25.363880726,"data":"===== pancreas (pancreas): 360 annotated samples =====\n"}
+,{"stream_name":"stdout","time":25.365006781,"data":"  gct dims='56200\\t330\\t0\\t0', sample cols=328, matched=328\n"}
+,{"stream_name":"stdout","time":28.262518538,"data":"gene matrix: (505, 328) kept samples: 328\n"}
+,{"stream_name":"stdout","time":28.303449495,"data":"pancreas: scored 328 samples\n"}
+,{"stream_name":"stdout","time":28.662224874,"data":"\n"}
+,{"stream_name":"stdout","time":28.66225882,"data":"===== spleen (spleen): 260 annotated samples =====\n"}
+,{"stream_name":"stdout","time":28.66327157,"data":"  gct dims='56200\\t243\\t0\\t0', sample cols=241, matched=241\n"}
+,{"stream_name":"stdout","time":31.140450248,"data":"gene matrix: (505, 241) kept samples: 241\n"}
+,{"stream_name":"stdout","time":31.180258258,"data":"spleen: scored 241 samples\n"}
+,{"stream_name":"stdout","time":31.492222542,"data":"\n"}
+,{"stream_name":"stdout","time":31.492273092,"data":"===== heart (heart_left_ventricle): 689 annotated samples =====\n"}
+,{"stream_name":"stdout","time":31.493278834,"data":"  gct dims='56200\\t434\\t0\\t0', sample cols=432, matched=432\n"}
+,{"stream_name":"stdout","time":35.363194268,"data":"gene matrix: (505, 432) kept samples: 432\n"}
+,{"stream_name":"stdout","time":35.421377704,"data":"heart: scored 432 samples\n"}
+,{"stream_name":"stdout","time":35.57073938,"data":"\n"}
+,{"stream_name":"stdout","time":35.570781966,"data":"===== kidney (kidney_cortex): 100 annotated samples =====\n"}
+,{"stream_name":"stdout","time":35.571539939,"data":"  gct dims='56200\\t87\\t0\\t0', sample cols=85, matched=85\n"}
+,{"stream_name":"stdout","time":36.378152804,"data":"gene matrix: (505, 85) kept samples: 85\n"}
+,{"stream_name":"stdout","time":36.392296883,"data":"kidney: scored 85 samples\n"}
+,{"stream_name":"stdout","time":36.590037427,"data":"\n"}
+,{"stream_name":"stdout","time":36.590071231,"data":"===== brain (brain_cortex): 325 annotated samples =====\n"}
+,{"stream_name":"stdout","time":36.590783644,"data":"  gct dims='56200\\t257\\t0\\t0', sample cols=255, matched=255\n"}
+,{"stream_name":"stdout","time":38.702860585,"data":"gene matrix: (505, 255) kept samples: 255\n"}
+,{"stream_name":"stdout","time":38.734088798,"data":"brain: scored 255 samples\n"}
+,{"stream_name":"stdout","time":39.188804336,"data":"\n"}
+,{"stream_name":"stdout","time":39.1888617,"data":"===== skin (skin_sun_exposed_lower_leg): 849 annotated samples =====\n"}
+,{"stream_name":"stdout","time":39.190030259,"data":"  gct dims='56200\\t703\\t0\\t0', sample cols=701, matched=701\n"}
+,{"stream_name":"stdout","time":45.746284487,"data":"gene matrix: (505, 701) kept samples: 701\n"}
+,{"stream_name":"stdout","time":45.832707837,"data":"skin: scored 701 samples\n"}
+,{"stream_name":"stdout","time":46.219356018,"data":"\n"}
+,{"stream_name":"stdout","time":46.219386312,"data":"===== small_intestine (small_intestine_terminal_ileum): 193 annotated samples =====\n"}
+,{"stream_name":"stdout","time":46.220210935,"data":"  gct dims='56200\\t189\\t0\\t0', sample cols=187, matched=187\n"}
+,{"stream_name":"stdout","time":47.924838292,"data":"gene matrix: (505, 187) kept samples: 187\n"}
+,{"stream_name":"stdout","time":47.949998048,"data":"small_intestine: scored 187 samples\n"}
+,{"stream_name":"stdout","time":48.291796029,"data":"\n"}
+,{"stream_name":"stdout","time":48.291846161,"data":"===== whole_blood (whole_blood): 3288 annotated samples =====\n"}
+,{"stream_name":"stdout","time":48.293392346,"data":"  gct dims='56200\\t757\\t0\\t0', sample cols=755, matched=755\n"}
+,{"stream_name":"stdout","time":54.026784535,"data":"gene matrix: (505, 755) kept samples: 755\n"}
+,{"stream_name":"stdout","time":54.138943238,"data":"whole_blood: scored 755 samples\n"}
+,{"stream_name":"stdout","time":54.976235634,"data":"\n"}
+,{"stream_name":"stdout","time":54.976274153,"data":"===== adipose_subcut (adipose_subcutaneous): 763 annotated samples =====\n"}
+,{"stream_name":"stdout","time":54.977359111,"data":"  gct dims='56200\\t665\\t0\\t0', sample cols=663, matched=663\n"}
+,{"stream_name":"stdout","time":60.295613356,"data":"gene matrix: (505, 663) kept samples: 663\n"}
+,{"stream_name":"stdout","time":60.375750042,"data":"adipose_subcut: scored 663 samples\n"}
+,{"stream_name":"stdout","time":61.006043423,"data":"\n"}
+,{"stream_name":"stdout","time":61.006101061,"data":"===== adipose_omentum (adipose_visceral_omentum): 564 annotated samples =====\n"}
+,{"stream_name":"stdout","time":61.00718759,"data":"  gct dims='56200\\t543\\t0\\t0', sample cols=541, matched=541\n"}
+,{"stream_name":"stdout","time":65.779969973,"data":"gene matrix: (505, 541) kept samples: 541\n"}
+,{"stream_name":"stdout","time":65.848509178,"data":"adipose_omentum: scored 541 samples\n"}
+,{"stream_name":"stdout","time":65.90886696,"data":"\n"}
+,{"stream_name":"stdout","time":65.908897857,"data":"===== verdict liver: n=226, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":65.964677013,"data":"  d1=-4.7 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-10.1 flags=delta_bic_1brk=-4.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":65.972634639,"data":"\n"}
+,{"stream_name":"stdout","time":65.972680663,"data":"===== verdict lung: n=578, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.005190262,"data":"  d1=1.9 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-4.1 flags=delta_bic_1brk=1.9\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.011882306,"data":"\n"}
+,{"stream_name":"stdout","time":66.011945872,"data":"===== verdict muscle: n=803, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.066145542,"data":"  d1=-5.9 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-12.0 flags=delta_bic_1brk=-5.9\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.072894334,"data":"\n"}
+,{"stream_name":"stdout","time":66.072936327,"data":"===== verdict pancreas: n=328, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.110832356,"data":"  d1=-0.4 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-5.7 flags=delta_bic_1brk=-0.4\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.116994609,"data":"\n"}
+,{"stream_name":"stdout","time":66.117036103,"data":"===== verdict spleen: n=241, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.170317067,"data":"  d1=-2.7 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-7.5 flags=delta_bic_1brk=-2.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.176858576,"data":"\n"}
+,{"stream_name":"stdout","time":66.176897356,"data":"===== verdict heart: n=432, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.214209314,"data":"  d1=-4.9 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-10.7 flags=delta_bic_1brk=-4.9\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.220283992,"data":"\n"}
+,{"stream_name":"stdout","time":66.220323681,"data":"===== verdict kidney: n=85, used_bins=[34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.230450973,"data":"  d1=-4.2 single=0 ci=[nan,nan] rep=0 ratio=nan d2=nan flags=delta_bic_1brk=-4.2\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.236466716,"data":"\n"}
+,{"stream_name":"stdout","time":66.236507808,"data":"===== verdict brain: n=255, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.270689434,"data":"  d1=-4.5 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-5.1 flags=delta_bic_1brk=-4.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.277294398,"data":"\n"}
+,{"stream_name":"stdout","time":66.277332202,"data":"===== verdict skin: n=701, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.312428136,"data":"  d1=4.0 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-2.3 flags=delta_bic_1brk=4.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.318496046,"data":"\n"}
+,{"stream_name":"stdout","time":66.318535283,"data":"===== verdict small_intestine: n=187, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.343348316,"data":"  d1=0.5 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-3.1 flags=delta_bic_1brk=0.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.35006816,"data":"\n"}
+,{"stream_name":"stdout","time":66.350110454,"data":"===== verdict whole_blood: n=755, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.389608631,"data":"  d1=-1.5 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-7.5 flags=delta_bic_1brk=-1.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.396637408,"data":"\n"}
+,{"stream_name":"stdout","time":66.396678749,"data":"===== verdict adipose_subcut: n=663, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.456271451,"data":"  d1=0.1 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-5.1 flags=delta_bic_1brk=0.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.462645975,"data":"\n"}
+,{"stream_name":"stdout","time":66.462695248,"data":"===== verdict adipose_omentum: n=541, used_bins=[24.5, 34.5, 44.5, 54.5, 64.5, 74.5] =====\n"}
+,{"stream_name":"stdout","time":66.526780789,"data":"  d1=-3.5 single=0 ci=[nan,nan] rep=0 ratio=nan d2=-9.6 flags=delta_bic_1brk=-3.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":66.541331143,"data":"\n"}
+,{"stream_name":"stdout","time":66.541368398,"data":"== verdicts ==           organ role  n_obs  n_bins  lin_slope  delta_bic_1brk  single_turn  t_ci_low  t_ci_high  t_reportable                          t_ci_flags  boot_success  s1  s2  slope_ratio  delta_bic_2brk\n"}
+,{"stream_name":"stdout","time":66.541375888,"data":"          liver main    226       6     -0.081            -4.7            0       NaN        NaN             0 delta_bic_1brk=-4.7\u003c6 (near-linear)           NaN NaN NaN          NaN           -10.1\n"}
+,{"stream_name":"stdout","time":66.541400985,"data":"           lung main    578       6      0.069             1.9            0       NaN        NaN             0  delta_bic_1brk=1.9\u003c6 (near-linear)           NaN NaN NaN          NaN            -4.1\n"}
+,{"stream_name":"stdout","time":66.541404382,"data":"         muscle main    803       6      0.098            -5.9            0       NaN        NaN             0 delta_bic_1brk=-5.9\u003c6 (near-linear)           NaN NaN NaN          NaN           -12.0\n"}
+,{"stream_name":"stdout","time":66.541407363,"data":"       pancreas main    328       6      0.028            -0.4            0       NaN        NaN             0 delta_bic_1brk=-0.4\u003c6 (near-linear)           NaN NaN NaN          NaN            -5.7\n"}
+,{"stream_name":"stdout","time":66.541413472,"data":"         spleen main    241       6      0.027            -2.7            0       NaN        NaN             0 delta_bic_1brk=-2.7\u003c6 (near-linear)           NaN NaN NaN          NaN            -7.5\n"}
+,{"stream_name":"stdout","time":66.541416565,"data":"          heart main    432       6      0.061            -4.9            0       NaN        NaN             0 delta_bic_1brk=-4.9\u003c6 (near-linear)           NaN NaN NaN          NaN           -10.7\n"}
+,{"stream_name":"stdout","time":66.541419526,"data":"         kidney main     84       5      0.031            -4.2            0       NaN        NaN             0 delta_bic_1brk=-4.2\u003c6 (near-linear)           NaN NaN NaN          NaN             NaN\n"}
+,{"stream_name":"stdout","time":66.541422644,"data":"          brain main    255       6      0.066            -4.5            0       NaN        NaN             0 delta_bic_1brk=-4.5\u003c6 (near-linear)           NaN NaN NaN          NaN            -5.1\n"}
+,{"stream_name":"stdout","time":66.541425611,"data":"           skin main    701       6      0.019             4.0            0       NaN        NaN             0  delta_bic_1brk=4.0\u003c6 (near-linear)           NaN NaN NaN          NaN            -2.3\n"}
+,{"stream_name":"stdout","time":66.541429667,"data":"small_intestine main    187       6     -0.173             0.5            0       NaN        NaN             0  delta_bic_1brk=0.5\u003c6 (near-linear)           NaN NaN NaN          NaN            -3.1\n"}
+,{"stream_name":"stdout","time":66.541432656,"data":"    whole_blood main    755       6      0.043            -1.5            0       NaN        NaN             0 delta_bic_1brk=-1.5\u003c6 (near-linear)           NaN NaN NaN          NaN            -7.5\n"}
+,{"stream_name":"stdout","time":66.541435701,"data":" adipose_subcut main    663       6      0.060             0.1            0       NaN        NaN             0  delta_bic_1brk=0.1\u003c6 (near-linear)           NaN NaN NaN          NaN            -5.1\n"}
+,{"stream_name":"stdout","time":66.541438673,"data":"adipose_omentum main    541       6     -0.035            -3.5            0       NaN        NaN             0 delta_bic_1brk=-3.5\u003c6 (near-linear)           NaN NaN NaN          NaN            -9.6\n"}
+,{"stream_name":"stdout","time":66.542276473,"data":"SUMMARY: near-linear/monotonic=13, 1-break candidates=0, CI-reportable breakpoints=0 (prereg E2 expected: mostly near-linear; E3: maturation point inestimable by design)\n"}
+,{"stream_name":"stdout","time":66.54230736,"data":"DONE\n"}
+,{"stream_name":"stderr","time":70.257111894,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":70.257149833,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":70.731472817,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":70.731519931,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":73.641696598,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":75.296072845,"data":"[NbConvertApp] Writing 353284 bytes to __results__.html\n"}
+]

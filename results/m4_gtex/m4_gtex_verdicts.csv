@@ -1,0 +1,14 @@
+organ,role,n_obs,n_bins,lin_slope,delta_bic_1brk,single_turn,t_ci_low,t_ci_high,t_reportable,t_ci_flags,boot_success,s1,s2,slope_ratio,delta_bic_2brk
+liver,main,226,6,-0.081,-4.7,0,,,0,delta_bic_1brk=-4.7<6 (near-linear),,,,,-10.1
+lung,main,578,6,0.069,1.9,0,,,0,delta_bic_1brk=1.9<6 (near-linear),,,,,-4.1
+muscle,main,803,6,0.098,-5.9,0,,,0,delta_bic_1brk=-5.9<6 (near-linear),,,,,-12.0
+pancreas,main,328,6,0.028,-0.4,0,,,0,delta_bic_1brk=-0.4<6 (near-linear),,,,,-5.7
+spleen,main,241,6,0.027,-2.7,0,,,0,delta_bic_1brk=-2.7<6 (near-linear),,,,,-7.5
+heart,main,432,6,0.061,-4.9,0,,,0,delta_bic_1brk=-4.9<6 (near-linear),,,,,-10.7
+kidney,main,84,5,0.031,-4.2,0,,,0,delta_bic_1brk=-4.2<6 (near-linear),,,,,
+brain,main,255,6,0.066,-4.5,0,,,0,delta_bic_1brk=-4.5<6 (near-linear),,,,,-5.1
+skin,main,701,6,0.019,4.0,0,,,0,delta_bic_1brk=4.0<6 (near-linear),,,,,-2.3
+small_intestine,main,187,6,-0.173,0.5,0,,,0,delta_bic_1brk=0.5<6 (near-linear),,,,,-3.1
+whole_blood,main,755,6,0.043,-1.5,0,,,0,delta_bic_1brk=-1.5<6 (near-linear),,,,,-7.5
+adipose_subcut,main,663,6,0.06,0.1,0,,,0,delta_bic_1brk=0.1<6 (near-linear),,,,,-5.1
+adipose_omentum,main,541,6,-0.035,-3.5,0,,,0,delta_bic_1brk=-3.5<6 (near-linear),,,,,-9.6
