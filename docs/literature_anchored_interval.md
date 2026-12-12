@@ -45,7 +45,42 @@
 - 本表是**第一代区间**：由现有知识直接给出，独立于公共数据判定能力。它不改变第一问的答案（公共数据 + 锁定判据下不可定位），也不被其削弱。
 - 交 P3 条件映射（α 不可辨识，映射为条件性量化）与 P4 规格表（未来实验双标志设计以钉死 α，将条件区间收敛为真区间；本表区间作为**旁证基准**写入规格表）。
 
-## 6. 出处清单
+## 7. 锚点裁决（2026-12-12 用户指令）：单一"成熟完成点"取哪个定义？
+
+> 本节取代 §2/§3 综合行的"端点谱并列"读法：按用户裁决，不把各功能 a/b/c… 各自成熟时间并列成区间，而是裁决单一锚点定义，把区间重新收敛为**一个点**。
+
+### 7.1 两种候选定义（多方查证）
+
+| 定义 | 小鼠数值 | 人数值 | 证据 |
+|---|---|---|---|
+| **口径 1：性成熟为标志** | 阴道开启 P29.1±2.4、首情 P41±2、包皮分离 P36.5±1.1；围青春期窗 28–40 d（雌）/30–40 d（雄）→ **P28–42 ≈ 0.9–1.4 月** | 男 Tanner V ~16–18 岁、女 ~14–16 岁；骨骼龄 17 岁普遍完成 → **~14–18 岁** | Endocrinology 2018 综述 [11]；Deboer & Li 2011（经 PubMed 27590721 引述）[12]；青春期临床综述 [13] |
+| **口径 2：最后功能成熟时点** | 前额叶回路在青春期经历小胶质介导分解与重接线，成年样模式与认知成熟于青春期后达成（成像纵贯）→ 末端 ≈ 青春期末 **~P60 ≈ 2 月** | 执行功能规范轨迹（多数据集联合）18–20 岁达成人水平（结构成熟口径 ~25 岁）→ **18–20 岁** | Neuron 2023（小鼠 PFC 青春期重构为认知成熟所需）[14]；Nat Commun 2023 规范轨迹 [15] |
+
+### 7.2 裁决：口径 2 最正确
+
+1. **逻辑一致性**：复合 func 评分/衰老轴在任一成分仍在上升时不可能平坦——"平台起点"在数学上就是各端点成熟时点的上确界 max(端点)。口径 1 给出的性成熟点早于末端功能成熟，用它当"完成点"会把仍在上行的尾迹并入平台，定义上自相矛盾。
+2. **实证判别**：两口径的偏离集中在脑——小鼠性成熟 P28–42 vs 前额叶青春期后重接线至 ~P60（差 ~3 周）；人性成熟 14–18 岁 vs 执行功能 18–20 岁成熟（差 2–7 岁）。肝/视觉等早熟端点两口径本来就重合，分歧完全由"最后成熟的功能"决定——恰是口径 2 的定义域。
+3. **与本 project 数据自洽**：小鼠肝减速点 CI [4.5, 16.5] 月 > 2 月完成点（平台先于可测减速，序关系成立）；COV_A brain = 3.0 月与 P60 = 2 月同量级；规格表首年龄点 2 月恰落在完成点上（设计无需改动）。
+4. **口径 1 的保留价值**：作为跨物种同源、测量精确的**下界锚**与寿命比例换算的事件锚（计划 §五"发育事件锚定"），不上位为完成点。
+
+### 7.3 重新锚定的第一代"点"
+
+- **小鼠成熟完成点（平台起点）≈ 2 月**（保守带 1.4–2 月，覆盖品系变异与端点窗口）。
+- **人成熟完成点 ≈ 18–20 岁**（执行功能规范轨迹，A 级；结构成熟口径保守带至 25 岁）。
+- 推论（诚实注记）：人 GTEx 轴起点 24.5 岁的 20–29 bin 可能含 18–25 岁成熟尾迹——不推翻 M4 近线性结论，但在 M4 报告措辞中如实带一句"最年轻 bin 可能残留成熟贡献"。
+- 前提声明：口径 2 的"最后功能"依赖预注册端点集（本表 §2/§3 已注册的端点 + 前额叶/执行功能）；未注册的更晚端点不在定义域内，否则定义本身不可判定。
+
+### 7.4 新增出处
+
+11. Comparing postnatal development of gonadal hormones and associated social behaviors in rats, mice, and humans. Endocrinology. 2018;159(7):2596（围青春期窗表）。
+12. Does puberty mark a transition in sensitive periods for plasticity in the associative neocortex?（PubMed 27590721；阴道开启/首情/包皮分离数值）。
+13. Normal pubertal development: clinical aspects（Tanner 时点、青春期完成 16–18 岁）。
+14. Reorganization of adolescent prefrontal cortex circuitry is required for mouse cognitive maturation. Neuron. 2023（S0896-6273(23)00805-X）。
+15. A canonical trajectory of executive function maturation from adolescence to adulthood. Nat Commun. 2023（s41467-023-42540-8；18–20 岁达成人水平）。
+
+## 8. 出处清单
+
+（§1–§5 与 §7 共用；11–15 为 §7 新增）
 
 1. Effectiveness of the liver micronucleus assay using juvenile mice（PMC5559381）——小鼠 CYP 活性 PND15–25 与 mRNA PND20–30 引述。
 2. Hart SN, Cui Y, Klaassen CD, Zhong XB. Three patterns of cytochrome P450 gene expression during liver maturation in mice. Drug Metab Dispos. 2009;37:116–121.
