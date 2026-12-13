@@ -1,0 +1,13 @@
+{
+  "id": "williamhlq/liver-dev-v1",
+  "title": "liver-dev-v1",
+  "code_file": "liver_dev_v1.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets"]
+}
