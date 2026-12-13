@@ -291,9 +291,16 @@ for link in bin_links:
         path = f"/tmp/{name}"
         open(path, "wb").write(rr.content)
         si_files.append(path)
+    else:
+        log(name, "non-PK head:", rr.content[:400])
+        open(f"/tmp/{name}.resp", "wb").write(rr.content[:200000])
 if not si_files:
+    dumps = {}
+    for f in os.listdir("/tmp"):
+        if f.endswith(".resp"):
+            dumps[f] = open(f"/tmp/{f}", "rb").read().decode("utf-8", "ignore")[:3000]
     write_blocker("PMC SI xlsx not downloadable from Kaggle cloud (POW/403) - contact-author path remains",
-                  {"links": bin_links})
+                  {"links": bin_links, "response_dumps": dumps})
 log("SI files:", si_files)
 
 # ------------------------------------------------- 2. SI parsing -> plate_meta {plate: (age, ad)}
