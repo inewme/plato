@@ -324,10 +324,10 @@ ax.set_ylabel("synaptic func rank_score"); ax.set_xlabel("age")
 ax.set_title("Triangulation of the 2->3mo jump (frozen bands)")
 ax.legend(fontsize=7)
 ax = axes[1]
-ax.errorbar(tp_mean.age_months, tp_mean.mean, yerr=tp_mean.sd, fmt="o-", capsize=3,
+ax.errorbar(tp_mean["age_months"], tp_mean["mean"], yerr=tp_mean["sd"], fmt="o-", capsize=3,
             color="C0", label="Hahn cortex all sexes (mean +/- SD)")
 male_tp = (ctm.groupby("age_months").agg(mean=("score_syn", "mean")).reset_index())
-ax.plot(male_tp.age_months, male_tp.mean, "s--", color="C1", ms=4, label="male only")
+ax.plot(male_tp["age_months"], male_tp["mean"], "s--", color="C1", ms=4, label="male only")
 ax.set_xlabel("age (months)"); ax.set_ylabel("synaptic func rank_score")
 ax.set_title("Hahn cortex trajectory 3->28mo (bulk, descriptive)")
 ax.legend(fontsize=8)
