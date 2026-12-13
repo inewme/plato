@@ -255,15 +255,15 @@ tf = tarfile.open(TAR, "r|*")
 for m in tf:
     name = m.name.split("/")[-1]
     fobj = tf.extractfile(m)
-    if name == "RNA_cell_annotation.csv":
+    if name.endswith("_RNA_cell_annotation.csv") or name.endswith("_RNA_cell_annotation.csv.gz"):
         w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
         cell_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
         log("cell_annot", cell_annot.shape, list(cell_annot.columns))
-    elif name == "RNA_gene_annotation.csv":
+    elif name.endswith("_RNA_gene_annotation.csv") or name.endswith("_RNA_gene_annotation.csv.gz"):
         w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
         gene_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
         log("gene_annot", gene_annot.shape, list(gene_annot.columns))
-    elif name == "RNA_gene_count.txt":
+    elif name.endswith("_RNA_gene_count.txt") or name.endswith("_RNA_gene_count.txt.gz"):
         w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
         gc_probe = []
         for i, raw in enumerate(io.TextIOWrapper(w, "utf-8", buffering=1 << 20)):
@@ -356,7 +356,7 @@ gc_mode = None
 tf = tarfile.open(TAR, "r|*")
 for m in tf:
     name = m.name.split("/")[-1]
-    if name != "RNA_gene_count.txt":
+    if not (name.endswith("_RNA_gene_count.txt") or name.endswith("_RNA_gene_count.txt.gz")):
         continue
     fobj = tf.extractfile(m)
     wrapper = io.TextIOWrapper(gzip.open(fobj, "rb") if name.endswith(".gz") else fobj,
