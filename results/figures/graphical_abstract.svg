@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="712" viewBox="0 0 1640 712">
+  <defs>
+    <style>
+      .ptitle { font: 700 30px "Segoe UI", Arial, sans-serif; fill: #14243c; }
+      .psub   { font: 400 16px "Segoe UI", Arial, sans-serif; fill: #4a5a72; }
+      .h1     { font: 700 21px "Segoe UI", Arial, sans-serif; fill: #ffffff; }
+      .h2     { font: 700 16px "Segoe UI", Arial, sans-serif; fill: #14243c; }
+      .body   { font: 400 14.5px "Segoe UI", Arial, sans-serif; fill: #26334a; }
+      .small  { font: 400 12.5px "Segoe UI", Arial, sans-serif; fill: #55647d; }
+      .num    { font: 700 15px "Segoe UI", Arial, sans-serif; fill: #0e7c7b; }
+      .key    { font: 700 14.5px "Segoe UI", Arial, sans-serif; fill: #b23a48; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1640" height="960" fill="#f7f9fc"/>
+
+  <!-- Title band -->
+  <rect x="0" y="0" width="1640" height="64" fill="#14243c"/>
+  <text x="24" y="30" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#ffffff">A first-generation localization of the maturity-completion point</text>
+  <text x="24" y="52" font-family="Segoe UI, Arial" font-size="15" fill="#9fb3d1">mouse ≈ 2 months  ·  human 18–20 years  ·  post-pubertal maturation tail  —  found ≠ measured</text>
+  <text x="1616" y="40" text-anchor="end" font-family="Segoe UI, Arial" font-size="14" fill="#9fb3d1">preregistered audit + specification</text>
+
+  <!-- ============ PANEL 1: three-layer structure ============ -->
+  <rect x="20" y="84" width="388" height="560" rx="10" fill="#ffffff" stroke="#d6dfec"/>
+  <rect x="20" y="84" width="388" height="42" rx="10" fill="#1f3b5c"/>
+  <text x="214" y="112" text-anchor="middle" class="h1">① FOUND — three-layer structure</text>
+
+  <text x="36" y="152" class="h2">Completion point = last function to mature</text>
+  <text x="36" y="172" class="small">"a point without a band is an overclaim"</text>
+
+  <!-- mouse axis -->
+  <text x="36" y="206" class="body" font-weight="700">MOUSE</text>
+  <line x1="60" y1="240" x2="380" y2="240" stroke="#26334a" stroke-width="2"/>
+  <rect x="238" y="228" width="64" height="24" fill="#0e7c7b" opacity="0.30"/>
+  <circle cx="302" cy="240" r="9" fill="#b23a48"/>
+  <circle cx="106" cy="240" r="7" fill="#e0a458"/>
+  <text x="302" y="222" text-anchor="middle" class="num">≈ 2 mo</text>
+  <text x="270" y="268" text-anchor="middle" class="small">band [1.4, 2] mo</text>
+  <text x="106" y="222" text-anchor="middle" class="small">puberty P28–42</text>
+  <text x="106" y="268" text-anchor="middle" class="small">lower-bound landmark</text>
+  <text x="380" y="240" dx="6" dy="4" class="small">mo</text>
+
+  <!-- human axis -->
+  <text x="36" y="312" class="body" font-weight="700">HUMAN</text>
+  <line x1="60" y1="346" x2="380" y2="346" stroke="#26334a" stroke-width="2"/>
+  <rect x="196" y="334" width="122" height="24" fill="#0e7c7b" opacity="0.30"/>
+  <circle cx="257" cy="346" r="9" fill="#b23a48"/>
+  <circle cx="118" cy="346" r="7" fill="#e0a458"/>
+  <text x="257" y="328" text-anchor="middle" class="num">≈ 18–20 y</text>
+  <text x="257" y="374" text-anchor="middle" class="small">band to 25 y (structural)</text>
+  <text x="118" y="328" text-anchor="middle" class="small">puberty 14–18 y</text>
+
+  <!-- tail bracket -->
+  <path d="M 106 396 L 106 408 L 302 408 L 302 396" stroke="#e0a458" stroke-width="2" fill="none"/>
+  <text x="204" y="428" text-anchor="middle" class="body">tail W = completion − puberty</text>
+  <text x="204" y="446" text-anchor="middle" class="small">mouse 18–32 d · human 0–6 y (typ. 2–6)</text>
+
+  <rect x="36" y="470" width="356" height="150" rx="8" fill="#f2f6fb" stroke="#d6dfec"/>
+  <text x="50" y="496" class="h2">4-species pattern (W / lifespan)</text>
+  <text x="50" y="522" class="body">mouse 2–4% · rat 0.7–2%</text>
+  <text x="50" y="542" class="body">dog 3–12% · human 2.5–7.5%</text>
+  <text x="50" y="562" class="body">(rhesus 3–12%, estimate-grade)</text>
+  <text x="50" y="588" class="small">a small, order-consistent slice of lifespan</text>
+  <text x="50" y="604" class="small">— the brain-plasticity window; last function</text>
+  <text x="50" y="620" class="small">is prefrontal/executive in every species</text>
+
+  <!-- ============ PANEL 2: two-wing CIs ============ -->
+  <rect x="428" y="84" width="388" height="560" rx="10" fill="#ffffff" stroke="#d6dfec"/>
+  <rect x="428" y="84" width="388" height="42" rx="10" fill="#0e7c7b"/>
+  <text x="622" y="112" text-anchor="middle" class="h1">② MEASURED — two wing CIs</text>
+  <text x="622" y="148" text-anchor="middle" class="small">first transcriptome-level plateau-onset intervals (CI-only)</text>
+
+  <!-- liver mini-curve -->
+  <text x="444" y="176" class="h2" fill="#0e7c7b">LIVER (GSE58827, 12 ages)</text>
+  <path d="M 460 302 C 495 236, 530 206, 570 200 L 790 196" stroke="#0e7c7b" stroke-width="3.5" fill="none"/>
+  <rect x="462" y="262" width="42" height="13" fill="#b23a48" opacity="0.35"/>
+  <text x="512" y="273" class="key">CI [0.016, 0.411] mo</text>
+  <text x="460" y="322" class="small">exploratory (FPKM) · high plateau holds at 2 mo</text>
+
+  <!-- muscle mini-curve -->
+  <text x="444" y="356" class="h2" fill="#0e7c7b">MUSCLE (ENCODE4 snRNA)</text>
+  <path d="M 460 370 C 505 412, 555 426, 635 426 L 790 426" stroke="#0e7c7b" stroke-width="3.5" fill="none"/>
+  <rect x="556" y="438" width="66" height="13" fill="#b23a48" opacity="0.35"/>
+  <text x="640" y="466" text-anchor="middle" class="key">CI [0.833, 2.0] mo</text>
+  <text x="640" y="484" text-anchor="middle" class="small">descending-to-plateau · bootstrap 100% · descriptive (n=2)</text>
+
+  <!-- cortex rising -->
+  <text x="444" y="516" class="h2" fill="#b23a48">CORTEX (ENCODE4 snRNA)</text>
+  <path d="M 460 596 C 520 570, 580 546, 640 520 C 680 502, 720 490, 790 478" stroke="#b23a48" stroke-width="3.5" fill="none"/>
+  <text x="616" y="548" class="body">still rising at 2 mo →</text>
+  <text x="616" y="566" class="body">brain = latest tissue ≈ 2 mo</text>
+
+  <rect x="444" y="600" width="356" height="28" rx="6" fill="#0e7c7b" opacity="0.12"/>
+  <text x="622" y="620" text-anchor="middle" class="body" font-weight="700">dual-source convergence at ≈ 2 months</text>
+
+  <!-- ============ PANEL 3: four gates ============ -->
+  <rect x="836" y="84" width="388" height="560" rx="10" fill="#ffffff" stroke="#d6dfec"/>
+  <rect x="836" y="84" width="388" height="42" rx="10" fill="#b23a48"/>
+  <text x="1030" y="112" text-anchor="middle" class="h1">③ WHY PUBLIC DATA STOP HERE</text>
+  <text x="1030" y="148" text-anchor="middle" class="small">preregistered audit — precision boundary, not "nonexistence"</text>
+
+  <rect x="852" y="168" width="356" height="54" rx="8" fill="#fdf1f2" stroke="#e7c3c8"/>
+  <text x="866" y="190" class="key">GATE 1 · signal-to-noise</text>
+  <text x="866" y="210" class="body">func δ_noise 114.7 vs δ_bio 4.95 → 23× — no premise</text>
+
+  <rect x="852" y="230" width="356" height="54" rx="8" fill="#fdf1f2" stroke="#e7c3c8"/>
+  <text x="866" y="252" class="key">GATE 2 · structure</text>
+  <text x="866" y="272" class="body">dual breakpoints 0/17 organs; liver single (exploratory)</text>
+
+  <rect x="852" y="292" width="356" height="54" rx="8" fill="#fdf1f2" stroke="#e7c3c8"/>
+  <text x="866" y="314" class="key">GATE 3 · explanation</text>
+  <text x="866" y="334" class="body">discriminator "inestimable" (usable organs 1 &lt; 6)</text>
+
+  <rect x="852" y="354" width="356" height="54" rx="8" fill="#fdf1f2" stroke="#e7c3c8"/>
+  <text x="866" y="376" class="key">GATE 4 · human design</text>
+  <text x="866" y="396" class="body">GTEx 13/13 near-linear; no anchor &lt; 20 y — by design</text>
+
+  <rect x="852" y="424" width="356" height="88" rx="8" fill="#f2f6fb" stroke="#d6dfec"/>
+  <text x="866" y="448" class="key">5-sweep radar close-out (R1–R5)</text>
+  <text x="866" y="470" class="body">no func-measurable density at 4–6 months,</text>
+  <text x="866" y="488" class="body">anywhere (panel / modality / tissue all fail)</text>
+  <text x="866" y="506" class="small">PsychAD 0–97 y atlas → logged as v2 candidate only</text>
+
+  <rect x="852" y="524" width="356" height="100" rx="8" fill="#f2f6fb" stroke="#d6dfec"/>
+  <text x="866" y="548" class="key">Cross-cohort scale jump</text>
+  <text x="866" y="570" class="body">+81% at 2→3 mo between cohorts; bulk @3 mo = 7106</text>
+  <text x="866" y="588" class="body">outside all preregistered bands</text>
+  <text x="866" y="610" class="small">rank-centering baselines differ: bulk ~20k genes vs 3–8k</text>
+
+  <!-- ============ PANEL 4: specification ============ -->
+  <rect x="1244" y="84" width="376" height="560" rx="10" fill="#ffffff" stroke="#d6dfec"/>
+  <rect x="1244" y="84" width="376" height="42" rx="10" fill="#e0a458"/>
+  <text x="1432" y="112" text-anchor="middle" class="h1" fill="#14243c">④ WHAT WOULD MEASURE IT</text>
+
+  <text x="1260" y="152" class="h2">Minimal dual-marker specification</text>
+  <text x="1260" y="176" class="body">same-batch animals, both marker families:</text>
+  <text x="1274" y="196" class="body">• physiological performance battery + frailty index</text>
+  <text x="1274" y="216" class="body">• maturity markers  • snRNA ≥ 5,000 nuclei / tissue</text>
+  <text x="1260" y="244" class="body">6 age points, 2–15 months × 4–6 mice</text>
+  <text x="1260" y="266" class="key">= 24–36 animals → pin α → true intervals</text>
+  <text x="1260" y="288" class="small">first point at 2 mo lands on the mouse completion point</text>
+
+  <rect x="1260" y="316" width="344" height="140" rx="8" fill="#fbf3e6" stroke="#ecd9b8"/>
+  <text x="1274" y="342" class="h2">Brain CI blocked twice on public data</text>
+  <text x="1274" y="366" class="body">density: &lt; 3 measured points in 4–18 mo domain</text>
+  <text x="1274" y="386" class="body">scale: cross-modal rank-centering discontinuity</text>
+  <text x="1274" y="410" class="small">ENCODE4 upgrade condition (≥3 points in 2–15 mo)</text>
+  <text x="1274" y="428" class="small">= exactly this design — audit validates its own spec</text>
+
+  <rect x="1260" y="474" width="344" height="146" rx="8" fill="#f2f6fb" stroke="#d6dfec"/>
+  <text x="1274" y="500" class="h2">Deliverables</text>
+  <text x="1274" y="524" class="body">• three-layer localization + conservative band</text>
+  <text x="1274" y="544" class="body">• two tissue-level measured CIs (first ever)</text>
+  <text x="1274" y="564" class="body">• tail W — preregistered testable observable</text>
+  <text x="1274" y="584" class="body">• composition evidence pair (bulk is masked)</text>
+  <text x="1274" y="604" class="small">all criteria frozen in commits before execution</text>
+
+  <!-- footer -->
+  <rect x="0" y="656" width="1640" height="56" fill="#14243c"/>
+  <text x="24" y="682" font-family="Segoe UI, Arial" font-size="15" fill="#ffffff">Wording discipline: "found" = first-generation localization (literature-anchored + two wing CIs + conservative band) ·  "cannot" = curve-level direct measurement under locked criteria on public data</text>
+  <text x="24" y="700" font-family="Segoe UI, Arial" font-size="12.5" fill="#9fb3d1">All preregistrations and per-dataset verdicts: MANIFEST.csv + results/m6_radar/ (sweeps R1–R5)</text>
+</svg>
