@@ -266,7 +266,7 @@ for m in tf:
     elif name.endswith("_RNA_gene_count.txt") or name.endswith("_RNA_gene_count.txt.gz"):
         w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
         gc_probe = []
-        for i, raw in enumerate(io.TextIOWrapper(w, "utf-8", buffering=1 << 20)):
+        for i, raw in enumerate(io.TextIOWrapper(w, "utf-8")):
             gc_probe.append(raw[:400].rstrip())
             if i >= 2:
                 break
@@ -300,11 +300,19 @@ if cell_annot is None:
     write_blocker("RNA_cell_annotation.csv missing from tar")
 id_col = find_col(cell_annot, ["cell_id", "barcode"]) or cell_annot.columns[0]
 age_col = find_col(cell_annot, ["age", "month", "timepoint", "pnd"])
-geno_col = find_col(cell_annot, ["genotype", "mouse_line", "line"])
-ndet_col = find_col(cell_annot, ["ngenes", "n_genes", "num_genes", "detected"])
-numi_col = find_col(cell_annot, ["numi", "n_umi", "total_umi", "umi"])
+geno_col = find_col(cell_annot, ["genotype", "mouse_line"])
+if age_col is None:
+    age_col = "sample"          # EasySci sample naming encodes age; parse below, blocker if unmatchable
+    deviations.append("no dedicated age column; age parsed from sample-name field")
+if geno_col is None:
+    geno_col = "sample"         # genotype parsed from sample-name field (AD markers) else WT assumption
+    deviations.append("no dedicated genotype column; AD markers parsed from sample-name field, remainder assumed WT (registered assumption)")
+ndet_col = find_col(cell_annot, ["gene_count", "ngenes", "n_genes", "num_genes", "detected"])
+numi_col = find_col(cell_annot, ["umi_count", "umicount", "numi", "n_umi", "total_umi", "umi"])
 sex_col = find_col(cell_annot, ["sex"])
 log("matched:", dict(id=id_col, age=age_col, geno=geno_col, ndet=ndet_col, numi=numi_col, sex=sex_col))
+if age_col == "sample" or geno_col == "sample":
+    log("sample field unique values (first 30):", sorted(set(cell_annot["sample"].astype(str)))[:30])
 if age_col is None or geno_col is None:
     write_blocker("age/genotype columns unmatchable in RNA_cell_annotation.csv",
                   {"runinfo_note": "SRA runinfo deprecated endpoint; annotation lacked age/genotype"})
@@ -360,7 +368,7 @@ for m in tf:
         continue
     fobj = tf.extractfile(m)
     wrapper = io.TextIOWrapper(gzip.open(fobj, "rb") if name.endswith(".gz") else fobj,
-                               "utf-8", buffering=1 << 22)
+                               "utf-8")
     n_lines = 0
     for raw in wrapper:
         n_lines += 1
