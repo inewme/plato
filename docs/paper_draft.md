@@ -96,7 +96,7 @@
 
 ## §8 数据与代码可用性（骨架）
 
-- 全部判据/预注册文档 commit 链（36fcdcf…tag v1.0-atlas-audit 及后续 v1.2）；Kaggle kernels（m2/m3/m4/m5 系列）+ utility kernel plato-plateau-assets；MANIFEST.csv 数据条目终态；OSF/Zenodo 存档 DOI（待上传后回填，指引见 docs/zenodo_osf_archive.md）；英文骨架 docs/paper_draft_EN.md。
+- 全部判据/预注册文档 commit 链（36fcdcf…tag v1.0-atlas-audit 及后续 v1.2）；Kaggle kernels（m2/m3/m4/m5 系列）+ utility kernel plato-plateau-assets；MANIFEST.csv 数据条目终态；OSF/Zenodo 存档 DOI（待上传后回填，指引见 docs/zenodo_osf_archive.md）；**英文全文 v1.5 已完成** docs/paper_draft_EN.md（~7,000 词，正向先行改版同步，含冻结管线细节 §2.1、跨物种 W 表、完整附录 A 预答辩、31 条参考文献；投稿顺位不入稿）。
 
 ## 附录 A 审稿预演（Red-team Mock Review）
 
