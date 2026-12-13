@@ -1,0 +1,2 @@
+n_loo_fits,dbic_min,dbic_max,dbic_median,pass_frac,break_values,break_within_delivered_ci_frac
+28,-15.33,-10.34,-12.879999999999999,1.0,"[0.833, 1.2]",1.0
