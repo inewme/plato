@@ -96,7 +96,7 @@
 
 ## §8 数据与代码可用性（骨架）
 
-- 全部判据/预注册文档 commit 链（36fcdcf…tag v1.0-atlas-audit 及后续 v1.2）；Kaggle kernels（m2/m3/m4/m5 系列）+ utility kernel plato-plateau-assets；MANIFEST.csv 数据条目终态；OSF/Zenodo 存档 DOI（待上传后回填，指引见 docs/zenodo_osf_archive.md）；**英文全文 v1.5 已完成** docs/paper_draft_EN.md（~7,000 词，正向先行改版同步，含冻结管线细节 §2.1、跨物种 W 表、完整附录 A 预答辩、31 条参考文献；投稿顺位不入稿）。
+- 全部判据/预注册文档 commit 链（36fcdcf…tag v1.0-atlas-audit 及后续 v1.2）；Kaggle kernels（m2/m3/m4/m5 系列）+ utility kernel plato-plateau-assets；MANIFEST.csv 数据条目终态；**Zenodo 归档已上线（2026-12-13，GitHub inewme/plato 联动）**：concept DOI **10.5281/zenodo.25146921**（总 DOI，指向最新版本）、version DOI 10.5281/zenodo.25146922（v1.5-maturity-localization 快照，tag 指向 HEAD 1a9cf33）；后续新 tag → 新 Zenodo 版本，不覆盖已有版本（时间戳纪律 docs/zenodo_osf_archive.md §3）；OSF 项目未开（指引同文件，可后补）；**英文全文 v1.5 已完成** docs/paper_draft_EN.md（~7,000 词，正向先行改版同步，含冻结管线细节 §2.1、跨物种 W 表、完整附录 A 预答辩、31 条参考文献；投稿顺位不入稿）。
 
 ## 附录 A 审稿预演（Red-team Mock Review）
 
