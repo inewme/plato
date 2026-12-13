@@ -1,0 +1,14 @@
+module,unit,n,n_bins,sigma,mde_knee_sigma,power_knee_d2,mde_bump_sigma,power_bump_d2
+m4_gtex,adipose_omentum,541,6,7.25,1.5,1.0,1.0,1.0
+m4_gtex,adipose_subcut,663,6,7.02,1.5,1.0,1.0,1.0
+m4_gtex,brain,255,6,4.56,3.0,0.603,1.5,1.0
+m4_gtex,heart,432,6,6.7,2.0,0.977,1.0,1.0
+m4_gtex,kidney,84,5,8.74,3.0,0.463,1.5,1.0
+m4_gtex,liver,226,6,6.79,3.0,0.55,1.5,1.0
+m4_gtex,lung,578,6,7.36,1.5,0.997,1.0,1.0
+m4_gtex,muscle,803,6,6.08,1.5,1.0,1.0,1.0
+m4_gtex,pancreas,328,6,7.2,2.0,0.883,1.0,1.0
+m4_gtex,skin,701,6,7.29,1.5,1.0,1.0,1.0
+m4_gtex,small_intestine,187,6,12.87,3.0,0.723,1.5,1.0
+m4_gtex,spleen,241,6,5.42,3.0,0.757,1.5,1.0
+m4_gtex,whole_blood,755,6,6.26,1.5,1.0,1.0,1.0
