@@ -17,6 +17,8 @@ plt.rcParams.update({"font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
 # ---------------------------------------------------------------- Fig 1: M3 17 器官轨迹（雄性主推断）
 s = pd.read_csv(os.path.join(ROOT, "results", "m3_atlas_batch", "atlas_bulk_scores_per_sample.csv"))
 m = s[s.sex == "M"]
+VERD = pd.read_csv(os.path.join(ROOT, "results", "m3_atlas_batch", "atlas_structure_verdicts.csv"))
+VERD_M = VERD[VERD.sex == "M"].set_index("organ")
 ORG_ORDER = ["BAT", "GAT", "MAT", "SCAT", "WBC", "bone", "brain", "heart", "kidney",
              "liver", "lung", "marrow", "muscle", "pancreas", "skin", "small_intestine", "spleen"]
 LBL = {"WBC": "whole blood", "small_intestine": "small intestine"}
@@ -30,16 +32,21 @@ for ax, organ in zip(axes, ORG_ORDER):
     slope, inter = np.polyfit(g.age_months, g.aging_score, 1)
     xs = np.array([agg.index.min(), agg.index.max()])
     ax.plot(xs, inter + slope * xs, "--", lw=0.8, color="#c0392b")
-    tag = " (1-break)" if organ == "liver" else ""
-    ax.set_title(LBL.get(organ, organ) + tag, fontweight="bold" if organ == "liver" else "normal")
+    dbic = VERD_M.loc[organ, "delta_bic_1brk"]
+    tag = f" (ΔBIC {dbic:g})"
+    if organ == "liver":
+        tag += ", 1-break, exploratory"
+    ax.set_title(LBL.get(organ, organ) + tag,
+                 fontweight="bold" if organ == "liver" else "normal", fontsize=8)
 axes[13].set_xlabel("age (months)"); axes[0].set_ylabel("aging-axis score")
 for ax in axes[12:]:
     ax.set_xlabel("age (months)")
 for ax in (axes[0], axes[6], axes[12]):
     ax.set_ylabel("aging-axis score")
 axes[-1].axis("off")
-fig.suptitle("Mouse bulk aging-axis trajectories, 17 organs (male, GSE132040; "
-             "red dashed = linear fit; liver = only 1-break organ, exploratory)", fontsize=9)
+fig.suptitle("Mouse bulk aging-axis trajectories, 17 organs (male, GSE132040, n=4/age; "
+             "red dashed = linear fit; panel titles = ΔBIC(1-brk vs linear), pass at ≥6: liver only, exploratory)",
+             fontsize=9)
 fig.tight_layout(rect=[0, 0, 1, 0.95])
 fig.savefig(os.path.join(FIGDIR, "fig1_m3_17organ_trajectories.png"))
 plt.close(fig)
@@ -63,7 +70,11 @@ for celltype, g in ct.groupby("cell_type"):
     c = palette.get(celltype, "#7f8c8d")
     lw = 1.8 if celltype in palette else 0.8
     a = 1.0 if celltype in palette else 0.45
-    ax.plot(g.age_m, g.func_mean, "o-", ms=3, lw=lw, color=c, alpha=a, label=celltype)
+    if len(g) >= 4:
+        ax.plot(g.age_m, g.func_mean, "o-", ms=3, lw=lw, color=c, alpha=a, label=celltype)
+    else:
+        # sparse series: markers only, no implied continuity
+        ax.plot(g.age_m, g.func_mean, "o", ms=4, color=c, alpha=a, label=celltype)
 ax.set_yscale("symlog", linthresh=100)
 ax.axhline(0, color="#bbbbbb", lw=0.6)
 ax.set_title("Per-cell-type func score (hepatocyte flat;\nKupffer/NK drop — cell decline masked at bulk level)")
@@ -78,6 +89,7 @@ print("fig2 saved", flush=True)
 
 # ---------------------------------------------------------------- Fig 3: M4 GTEx 13 组织阵列
 g4 = pd.read_csv(os.path.join(ROOT, "results", "m4_gtex", "m4_gtex_scores_per_sample.csv"))
+V4 = pd.read_csv(os.path.join(ROOT, "results", "m4_gtex", "m4_gtex_verdicts.csv")).set_index("organ")
 order = (g4.groupby("organ")["aging_score"].mean().sort_values().index.tolist())
 fig, axes = plt.subplots(3, 5, figsize=(11, 5.2), sharex=True)
 axes = axes.ravel()
@@ -90,7 +102,8 @@ for ax, organ in zip(axes, order):
     slope, inter = np.polyfit(g.age_bin_mid, g.aging_score, 1)
     xs = np.array([24.5, 74.5])
     ax.plot(xs, inter + slope * xs, "--", lw=0.8, color="#c0392b")
-    ax.set_title(organ.replace("_", " "), fontsize=8)
+    dbic = V4.loc[organ, "delta_bic_1brk"]
+    ax.set_title(f"{organ.replace('_', ' ')} (ΔBIC {dbic:g})", fontsize=8)
     ax.set_xticks(MID[::2])
 for ax in axes[10:]:
     ax.set_xlabel("age bin midpoint (years)")
@@ -99,7 +112,8 @@ for ax in (axes[0], axes[5], axes[10]):
 for ax in axes[len(order):]:
     ax.axis("off")
 fig.suptitle("Human adult aging-axis trajectories, 13 GTEx tissues (24.5-74.5 y; "
-             "all near-linear: dBIC_1brk<6 in 13/13; red dashed = linear fit)", fontsize=9)
+             "all near-linear: ΔBIC_1brk<6 in 13/13, panel titles show values; red dashed = linear fit)",
+             fontsize=9)
 fig.tight_layout(rect=[0, 0, 1, 0.94])
 fig.savefig(os.path.join(FIGDIR, "fig3_m4_gtex_13tissue_trajectories.png"))
 plt.close(fig)
