@@ -251,7 +251,20 @@ log("ENCODE4 cortex frozen means:", dict(zip(enc_tp_mean.index[:6], np.round(enc
 import re as _re
 import xml.etree.ElementTree as _ET
 
+def write_blocker(msg, extra=None):
+    log("BLOCKER:", msg)
+    row = {"blocker": msg, "cell_annot_cols": None if cell_annot is None else list(cell_annot.columns),
+           "gc_probe": gc_probe}
+    if extra:
+        row.update(extra)
+    pd.DataFrame([row]).to_csv(f"{OUT}/pansci_blocker.csv", index=False)
+    with open(f"{OUT}/pansci_report.md", "w") as f:
+        f.write("# PanSci joint-curve execution report (prereg sections 2-3)\n\nBranch (d): BLOCKER - %s\n\n"
+                "Per preregistration, no hard retry; reopen conditions unchanged.\n" % msg)
+    sys.exit(0)
+
 def sra_fetch_all():
+    os.makedirs("/tmp/geo", exist_ok=True)
     subprocess.run(["curl", "-sS", "--max-time", "600", "-o", "/tmp/geo/sra_uids.json",
                     "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJNA876264&retmax=500&retmode=json"],
                    check=True, timeout=620)
