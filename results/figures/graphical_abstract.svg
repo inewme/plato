@@ -87,7 +87,7 @@
   <!-- cortex rising -->
   <text x="444" y="516" class="h2" fill="#b23a48">CORTEX (ENCODE4 snRNA)</text>
   <path d="M 460 596 C 520 570, 580 546, 640 520 C 680 502, 720 490, 790 478" stroke="#b23a48" stroke-width="3.5" fill="none"/>
-  <text x="616" y="548" class="body">still rising at 2 mo →</text>
+  <text x="616" y="548" class="body">post-trough rise at 2 mo →</text>
   <text x="616" y="566" class="body">brain = latest tissue ≈ 2 mo</text>
 
   <rect x="444" y="600" width="356" height="28" rx="6" fill="#0e7c7b" opacity="0.12"/>
@@ -105,7 +105,7 @@
 
   <rect x="852" y="230" width="356" height="54" rx="8" fill="#fdf1f2" stroke="#e7c3c8"/>
   <text x="866" y="252" class="key">GATE 2 · structure</text>
-  <text x="866" y="272" class="body">dual breakpoints 0/17 organs; liver single (exploratory)</text>
+  <text x="866" y="272" class="body">dual 0/17 · liver 1-brk (explor.) · MDE ≈4σ (sim)</text>
 
   <rect x="852" y="292" width="356" height="54" rx="8" fill="#fdf1f2" stroke="#e7c3c8"/>
   <text x="866" y="314" class="key">GATE 3 · explanation</text>
