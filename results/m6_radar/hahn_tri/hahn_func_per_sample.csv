@@ -1,0 +1,848 @@
+gsm,title,region,sex,age_months,colname,title_region,title_sex,title_age,score_syn,score_func44,ndet_syn,ndet_func44,ndet_all_genes,region_lc,cortex_subset
+GSM6527049,Corpus callosum Female 12mo 10ID,Corpus callosum,Female,12.0,BulkSeq_cc_10,Corpus callosum,Female,12.0,7314.0625,-4423.98291015625,16,29,17264,corpus callosum,False
+GSM6527050,Corpus callosum Male 26mo 11ID,Corpus callosum,Male,26.0,BulkSeq_cc_11,Corpus callosum,Male,26.0,6980.375,-3993.5869140625,16,23,16666,corpus callosum,False
+GSM6527051,Corpus callosum Male 12mo 12ID,Corpus callosum,Male,12.0,BulkSeq_cc_12,Corpus callosum,Male,12.0,6823.4375,-4133.050048828125,16,20,16213,corpus callosum,False
+GSM6527052,Corpus callosum Female 12mo 13ID,Corpus callosum,Female,12.0,BulkSeq_cc_13,Corpus callosum,Female,12.0,6319.375,-4235.5,16,25,15892,corpus callosum,False
+GSM6527053,Corpus callosum Male 26mo 14ID,Corpus callosum,Male,26.0,BulkSeq_cc_14,Corpus callosum,Male,26.0,6721.4375,-3962.3076171875,16,26,16761,corpus callosum,False
+GSM6527055,Corpus callosum Male 12mo 15ID,Corpus callosum,Male,12.0,BulkSeq_cc_15,Corpus callosum,Male,12.0,7032.6875,-3949.300048828125,16,20,16003,corpus callosum,False
+GSM6527056,Corpus callosum Male 21mo 16ID,Corpus callosum,Male,21.0,BulkSeq_cc_16,Corpus callosum,Male,21.0,6638.375,-3684.4443359375,16,18,15437,corpus callosum,False
+GSM6527057,Corpus callosum Male 3mo 17ID,Corpus callosum,Male,3.0,BulkSeq_cc_17,Corpus callosum,Male,3.0,6330.0625,-3304.83349609375,16,18,15452,corpus callosum,False
+GSM6527058,Corpus callosum Male 15mo 18ID,Corpus callosum,Male,15.0,BulkSeq_cc_18,Corpus callosum,Male,15.0,5984.625,-2595.4375,16,16,15289,corpus callosum,False
+GSM6527059,Corpus callosum Male 18mo 19ID,Corpus callosum,Male,18.0,BulkSeq_cc_19,Corpus callosum,Male,18.0,6605.375,-2868.41162109375,16,17,15049,corpus callosum,False
+GSM6527060,Corpus callosum Male 21mo 20ID,Corpus callosum,Male,21.0,BulkSeq_cc_20,Corpus callosum,Male,21.0,6828.9375,-3824.888671875,16,18,16193,corpus callosum,False
+GSM6527062,Corpus callosum Male 3mo 21ID,Corpus callosum,Male,3.0,BulkSeq_cc_21,Corpus callosum,Male,3.0,6909.5,-4260.25,16,20,16302,corpus callosum,False
+GSM6527063,Corpus callosum Male 15mo 22ID,Corpus callosum,Male,15.0,BulkSeq_cc_22,Corpus callosum,Male,15.0,7022.0,-4344.115478515625,16,26,16852,corpus callosum,False
+GSM6527064,Corpus callosum Male 18mo 23ID,Corpus callosum,Male,18.0,BulkSeq_cc_23,Corpus callosum,Male,18.0,5985.75,-2106.28564453125,16,14,14827,corpus callosum,False
+GSM6527065,Corpus callosum Male 21mo 24ID,Corpus callosum,Male,21.0,BulkSeq_cc_24,Corpus callosum,Male,21.0,6720.0625,-2637.029296875,16,17,16148,corpus callosum,False
+GSM6527066,Corpus callosum Male 3mo 25ID,Corpus callosum,Male,3.0,BulkSeq_cc_25,Corpus callosum,Male,3.0,6605.25,-4189.85009765625,16,20,15504,corpus callosum,False
+GSM6527067,Corpus callosum Male 15mo 26ID,Corpus callosum,Male,15.0,BulkSeq_cc_26,Corpus callosum,Male,15.0,7041.5625,-4036.26171875,16,21,16420,corpus callosum,False
+GSM6527069,Corpus callosum Male 18mo 27ID,Corpus callosum,Male,18.0,BulkSeq_cc_27,Corpus callosum,Male,18.0,6357.3125,-3059.23681640625,16,19,15778,corpus callosum,False
+GSM6527070,Corpus callosum Male 21mo 28ID,Corpus callosum,Male,21.0,BulkSeq_cc_28,Corpus callosum,Male,21.0,6834.9375,-2765.7646484375,16,17,16071,corpus callosum,False
+GSM6527071,Corpus callosum Male 3mo 29ID,Corpus callosum,Male,3.0,BulkSeq_cc_29,Corpus callosum,Male,3.0,6554.0,-2560.83349609375,16,15,15446,corpus callosum,False
+GSM6527072,Corpus callosum Male 12mo 3ID,Corpus callosum,Male,12.0,BulkSeq_cc_3,Corpus callosum,Male,12.0,6248.625,-3164.22216796875,16,18,15453,corpus callosum,False
+GSM6527073,Corpus callosum Male 15mo 30ID,Corpus callosum,Male,15.0,BulkSeq_cc_30,Corpus callosum,Male,15.0,7066.8125,-3149.85009765625,16,20,16713,corpus callosum,False
+GSM6527075,Corpus callosum Male 18mo 31ID,Corpus callosum,Male,18.0,BulkSeq_cc_31,Corpus callosum,Male,18.0,6430.5,-3279.33349609375,16,18,15951,corpus callosum,False
+GSM6527076,Corpus callosum Male 21mo 32ID,Corpus callosum,Male,21.0,BulkSeq_cc_32,Corpus callosum,Male,21.0,7108.4375,-3797.5,16,24,16851,corpus callosum,False
+GSM6527077,Corpus callosum Male 3mo 33ID,Corpus callosum,Male,3.0,BulkSeq_cc_33,Corpus callosum,Male,3.0,6093.6875,-2937.2939453125,16,17,15555,corpus callosum,False
+GSM6527078,Corpus callosum Male 15mo 34ID,Corpus callosum,Male,15.0,BulkSeq_cc_34,Corpus callosum,Male,15.0,6711.625,-3839.89111328125,16,23,16548,corpus callosum,False
+GSM6527080,Corpus callosum Male 18mo 35ID,Corpus callosum,Male,18.0,BulkSeq_cc_35,Corpus callosum,Male,18.0,6215.25,-3772.705810546875,16,17,14887,corpus callosum,False
+GSM6527081,Corpus callosum Male 21mo 36ID,Corpus callosum,Male,21.0,BulkSeq_cc_36,Corpus callosum,Male,21.0,7159.125,-4450.71435546875,16,28,17291,corpus callosum,False
+GSM6527082,Corpus callosum Female 3mo 37ID,Corpus callosum,Female,3.0,BulkSeq_cc_37,Corpus callosum,Female,3.0,7026.625,-3645.97607421875,16,21,16404,corpus callosum,False
+GSM6527083,Corpus callosum Female 15mo 38ID,Corpus callosum,Female,15.0,BulkSeq_cc_38,Corpus callosum,Female,15.0,6437.125,-3326.7333984375,16,15,15503,corpus callosum,False
+GSM6527084,Corpus callosum Female 18mo 39ID,Corpus callosum,Female,18.0,BulkSeq_cc_39,Corpus callosum,Female,18.0,6878.0,-3909.619140625,16,21,16365,corpus callosum,False
+GSM6527086,Corpus callosum Female 12mo 4ID,Corpus callosum,Female,12.0,BulkSeq_cc_4,Corpus callosum,Female,12.0,6810.6875,-4128.300048828125,16,20,15867,corpus callosum,False
+GSM6527087,Corpus callosum Female 21mo 40ID,Corpus callosum,Female,21.0,BulkSeq_cc_40,Corpus callosum,Female,21.0,7199.875,-4049.5,16,24,16677,corpus callosum,False
+GSM6527088,Corpus callosum Female 3mo 41ID,Corpus callosum,Female,3.0,BulkSeq_cc_41,Corpus callosum,Female,3.0,6643.8125,-3777.5478515625,16,21,15802,corpus callosum,False
+GSM6527089,Corpus callosum Female 15mo 42ID,Corpus callosum,Female,15.0,BulkSeq_cc_42,Corpus callosum,Female,15.0,6602.9375,-3122.052734375,16,19,16245,corpus callosum,False
+GSM6527090,Corpus callosum Female 18mo 43ID,Corpus callosum,Female,18.0,BulkSeq_cc_43,Corpus callosum,Female,18.0,6184.0625,-3049.0263671875,16,19,16196,corpus callosum,False
+GSM6527091,Corpus callosum Female 21mo 44ID,Corpus callosum,Female,21.0,BulkSeq_cc_44,Corpus callosum,Female,21.0,6448.75,-2781.64697265625,16,17,15617,corpus callosum,False
+GSM6527093,Corpus callosum Female 3mo 45ID,Corpus callosum,Female,3.0,BulkSeq_cc_45,Corpus callosum,Female,3.0,7138.6875,-3410.0498046875,16,20,16574,corpus callosum,False
+GSM6527094,Corpus callosum Female 15mo 46ID,Corpus callosum,Female,15.0,BulkSeq_cc_46,Corpus callosum,Female,15.0,6373.0,-3670.64697265625,16,17,15343,corpus callosum,False
+GSM6527095,Corpus callosum Female 18mo 47ID,Corpus callosum,Female,18.0,BulkSeq_cc_47,Corpus callosum,Female,18.0,6911.4375,-3085.5498046875,16,20,16444,corpus callosum,False
+GSM6527096,Corpus callosum Female 21mo 48ID,Corpus callosum,Female,21.0,BulkSeq_cc_48,Corpus callosum,Female,21.0,6771.75,-3547.2001953125,16,20,15659,corpus callosum,False
+GSM6527097,Corpus callosum Female 3mo 49ID,Corpus callosum,Female,3.0,BulkSeq_cc_49,Corpus callosum,Female,3.0,6524.125,-1828.71435546875,16,14,15616,corpus callosum,False
+GSM6527098,Corpus callosum Male 26mo 5ID,Corpus callosum,Male,26.0,BulkSeq_cc_5,Corpus callosum,Male,26.0,6921.125,-3775.181640625,16,22,16106,corpus callosum,False
+GSM6527100,Corpus callosum Female 15mo 50ID,Corpus callosum,Female,15.0,BulkSeq_cc_50,Corpus callosum,Female,15.0,6626.625,-3131.552734375,16,19,16212,corpus callosum,False
+GSM6527101,Corpus callosum Female 18mo 51ID,Corpus callosum,Female,18.0,BulkSeq_cc_51,Corpus callosum,Female,18.0,6504.625,-3193.2333984375,16,15,15372,corpus callosum,False
+GSM6527102,Corpus callosum Female 21mo 52ID,Corpus callosum,Female,21.0,BulkSeq_cc_52,Corpus callosum,Female,21.0,6905.625,-3449.4501953125,16,20,16589,corpus callosum,False
+GSM6527103,Corpus callosum Female 3mo 53ID,Corpus callosum,Female,3.0,BulkSeq_cc_53,Corpus callosum,Female,3.0,6573.4375,-3433.44140625,16,17,15756,corpus callosum,False
+GSM6527104,Corpus callosum Female 15mo 54ID,Corpus callosum,Female,15.0,BulkSeq_cc_54,Corpus callosum,Female,15.0,6378.0,-2725.4375,16,16,15320,corpus callosum,False
+GSM6527106,Corpus callosum Female 18mo 55ID,Corpus callosum,Female,18.0,BulkSeq_cc_55,Corpus callosum,Female,18.0,6249.9375,-4030.684326171875,16,19,15975,corpus callosum,False
+GSM6527107,Corpus callosum Female 21mo 56ID,Corpus callosum,Female,21.0,BulkSeq_cc_56,Corpus callosum,Female,21.0,6463.25,-3379.4443359375,16,18,15619,corpus callosum,False
+GSM6527108,Corpus callosum Male 28mo 57ID,Corpus callosum,Male,28.0,BulkSeq_cc_57,Corpus callosum,Male,28.0,6604.875,-2899.22216796875,16,18,15906,corpus callosum,False
+GSM6527109,Corpus callosum Male 28mo 58ID,Corpus callosum,Male,28.0,BulkSeq_cc_58,Corpus callosum,Male,28.0,6581.5625,-3991.22216796875,16,18,15889,corpus callosum,False
+GSM6527110,Corpus callosum Male 28mo 59ID,Corpus callosum,Male,28.0,BulkSeq_cc_59,Corpus callosum,Male,28.0,6321.0625,-2940.7060546875,16,17,15217,corpus callosum,False
+GSM6527112,Corpus callosum Male 12mo 6ID,Corpus callosum,Male,12.0,BulkSeq_cc_6,Corpus callosum,Male,12.0,6958.3125,-4284.4091796875,16,22,16360,corpus callosum,False
+GSM6527113,Corpus callosum Female 12mo 7ID,Corpus callosum,Female,12.0,BulkSeq_cc_7,Corpus callosum,Female,12.0,5840.6875,-2165.9228515625,16,13,14581,corpus callosum,False
+GSM6527114,Corpus callosum Male 26mo 8ID,Corpus callosum,Male,26.0,BulkSeq_cc_8,Corpus callosum,Male,26.0,7252.5625,-3984.81982421875,16,25,16892,corpus callosum,False
+GSM6527115,Corpus callosum Male 12mo 9ID,Corpus callosum,Male,12.0,BulkSeq_cc_9,Corpus callosum,Male,12.0,6913.6875,-4493.28564453125,16,28,16900,corpus callosum,False
+GSM6527116,Cerebellum Female 12mo 1ID,Cerebellum,Female,12.0,BulkSeq_cer_1,Cerebellum,Female,12.0,5387.0625,-3871.5,16,23,15782,cerebellum,False
+GSM6527118,Cerebellum Female 12mo 10ID,Cerebellum,Female,12.0,BulkSeq_cer_10,Cerebellum,Female,12.0,5334.5,-3853.95458984375,16,22,15412,cerebellum,False
+GSM6527119,Cerebellum Male 26mo 11ID,Cerebellum,Male,26.0,BulkSeq_cer_11,Cerebellum,Male,26.0,5176.4375,-2743.9375,16,16,15248,cerebellum,False
+GSM6527120,Cerebellum Male 12mo 12ID,Cerebellum,Male,12.0,BulkSeq_cer_12,Cerebellum,Male,12.0,5663.75,-3524.0712890625,16,21,16024,cerebellum,False
+GSM6527121,Cerebellum Female 12mo 13ID,Cerebellum,Female,12.0,BulkSeq_cer_13,Cerebellum,Female,12.0,5044.0625,-3066.5625,16,16,14752,cerebellum,False
+GSM6527123,Cerebellum Male 26mo 14ID,Cerebellum,Male,26.0,BulkSeq_cer_14,Cerebellum,Male,26.0,5164.25,-2850.83349609375,16,18,15762,cerebellum,False
+GSM6527124,Cerebellum Male 12mo 15ID,Cerebellum,Male,12.0,BulkSeq_cer_15,Cerebellum,Male,12.0,4748.875,-3250.6875,16,16,14565,cerebellum,False
+GSM6527125,Cerebellum Male 21mo 16ID,Cerebellum,Male,21.0,BulkSeq_cer_16,Cerebellum,Male,21.0,4911.5,-3013.67626953125,16,17,15020,cerebellum,False
+GSM6527126,Cerebellum Male 3mo 17ID,Cerebellum,Male,3.0,BulkSeq_cer_17,Cerebellum,Male,3.0,5165.9375,-3141.7646484375,16,17,15167,cerebellum,False
+GSM6527127,Cerebellum Male 15mo 18ID,Cerebellum,Male,15.0,BulkSeq_cer_18,Cerebellum,Male,15.0,5010.5,-3072.2333984375,16,15,14192,cerebellum,False
+GSM6527128,Cerebellum Male 18mo 19ID,Cerebellum,Male,18.0,BulkSeq_cer_19,Cerebellum,Male,18.0,4977.875,-3206.88232421875,16,17,14859,cerebellum,False
+GSM6527129,Cerebellum Male 26mo 2ID,Cerebellum,Male,26.0,BulkSeq_cer_2,Cerebellum,Male,26.0,4798.9375,-3522.176513671875,16,17,14587,cerebellum,False
+GSM6527131,Cerebellum Male 21mo 20ID,Cerebellum,Male,21.0,BulkSeq_cer_20,Cerebellum,Male,21.0,4660.6875,-2554.96142578125,16,13,14068,cerebellum,False
+GSM6527132,Cerebellum Male 3mo 21ID,Cerebellum,Male,3.0,BulkSeq_cer_21,Cerebellum,Male,3.0,5525.375,-3489.4736328125,16,19,15651,cerebellum,False
+GSM6527133,Cerebellum Male 15mo 22ID,Cerebellum,Male,15.0,BulkSeq_cer_22,Cerebellum,Male,15.0,5412.1875,-3571.157958984375,16,19,15317,cerebellum,False
+GSM6527134,Cerebellum Male 18mo 23ID,Cerebellum,Male,18.0,BulkSeq_cer_23,Cerebellum,Male,18.0,4497.3662109375,-888.7001953125,15,10,13306,cerebellum,False
+GSM6527135,Cerebellum Male 21mo 24ID,Cerebellum,Male,21.0,BulkSeq_cer_24,Cerebellum,Male,21.0,5630.4375,-3603.5,16,21,15670,cerebellum,False
+GSM6527136,Cerebellum Male 3mo 25ID,Cerebellum,Male,3.0,BulkSeq_cer_25,Cerebellum,Male,3.0,5761.375,-3616.447265625,16,19,15740,cerebellum,False
+GSM6527138,Cerebellum Male 15mo 26ID,Cerebellum,Male,15.0,BulkSeq_cer_26,Cerebellum,Male,15.0,5681.25,-3688.318359375,16,22,16146,cerebellum,False
+GSM6527139,Cerebellum Male 18mo 27ID,Cerebellum,Male,18.0,BulkSeq_cer_27,Cerebellum,Male,18.0,5653.4375,-3171.0,16,18,15376,cerebellum,False
+GSM6527140,Cerebellum Male 21mo 28ID,Cerebellum,Male,21.0,BulkSeq_cer_28,Cerebellum,Male,21.0,5578.3125,-3695.25,16,20,15625,cerebellum,False
+GSM6527141,Cerebellum Male 3mo 29ID,Cerebellum,Male,3.0,BulkSeq_cer_29,Cerebellum,Male,3.0,5302.125,-3188.470703125,16,17,15121,cerebellum,False
+GSM6527142,Cerebellum Male 12mo 3ID,Cerebellum,Male,12.0,BulkSeq_cer_3,Cerebellum,Male,12.0,4314.43359375,-1963.13623046875,15,11,12868,cerebellum,False
+GSM6527143,Cerebellum Male 15mo 30ID,Cerebellum,Male,15.0,BulkSeq_cer_30,Cerebellum,Male,15.0,5280.75,-3218.888671875,16,18,15304,cerebellum,False
+GSM6527145,Cerebellum Male 18mo 31ID,Cerebellum,Male,18.0,BulkSeq_cer_31,Cerebellum,Male,18.0,4551.3125,-3238.029296875,16,17,14324,cerebellum,False
+GSM6527146,Cerebellum Male 21mo 32ID,Cerebellum,Male,21.0,BulkSeq_cer_32,Cerebellum,Male,21.0,5096.0,-2873.5,16,16,14956,cerebellum,False
+GSM6527147,Cerebellum Male 3mo 33ID,Cerebellum,Male,3.0,BulkSeq_cer_33,Cerebellum,Male,3.0,5445.3125,-3483.0,16,19,15459,cerebellum,False
+GSM6527148,Cerebellum Male 15mo 34ID,Cerebellum,Male,15.0,BulkSeq_cer_34,Cerebellum,Male,15.0,5358.400390625,-2739.85693359375,15,14,14191,cerebellum,False
+GSM6527149,Cerebellum Male 18mo 35ID,Cerebellum,Male,18.0,BulkSeq_cer_35,Cerebellum,Male,18.0,4722.5625,-3186.75,16,16,14549,cerebellum,False
+GSM6527151,Cerebellum Male 21mo 36ID,Cerebellum,Male,21.0,BulkSeq_cer_36,Cerebellum,Male,21.0,4769.625,-3115.82373046875,16,17,14741,cerebellum,False
+GSM6527152,Cerebellum Female 3mo 37ID,Cerebellum,Female,3.0,BulkSeq_cer_37,Cerebellum,Female,3.0,5141.875,-3221.22216796875,16,18,15302,cerebellum,False
+GSM6527153,Cerebellum Female 15mo 38ID,Cerebellum,Female,15.0,BulkSeq_cer_38,Cerebellum,Female,15.0,5241.5,-3405.72216796875,16,18,14953,cerebellum,False
+GSM6527154,Cerebellum Female 18mo 39ID,Cerebellum,Female,18.0,BulkSeq_cer_39,Cerebellum,Female,18.0,5432.0,-3186.4208984375,16,19,15591,cerebellum,False
+GSM6527155,Cerebellum Female 21mo 40ID,Cerebellum,Female,21.0,BulkSeq_cer_40,Cerebellum,Female,21.0,5610.8125,-4111.97607421875,16,21,15654,cerebellum,False
+GSM6527157,Cerebellum Female 3mo 41ID,Cerebellum,Female,3.0,BulkSeq_cer_41,Cerebellum,Female,3.0,5162.0625,-3326.72216796875,16,18,14968,cerebellum,False
+GSM6527158,Cerebellum Female 15mo 42ID,Cerebellum,Female,15.0,BulkSeq_cer_42,Cerebellum,Female,15.0,5106.8125,-3251.5556640625,16,18,14978,cerebellum,False
+GSM6527159,Cerebellum Female 18mo 43ID,Cerebellum,Female,18.0,BulkSeq_cer_43,Cerebellum,Female,18.0,4808.1875,-3157.375,16,16,14653,cerebellum,False
+GSM6527160,Cerebellum Female 21mo 44ID,Cerebellum,Female,21.0,BulkSeq_cer_44,Cerebellum,Female,21.0,5322.1875,-3236.5,16,18,15192,cerebellum,False
+GSM6527161,Cerebellum Female 3mo 45ID,Cerebellum,Female,3.0,BulkSeq_cer_45,Cerebellum,Female,3.0,5464.4375,-3093.6875,16,16,14912,cerebellum,False
+GSM6527163,Cerebellum Female 15mo 46ID,Cerebellum,Female,15.0,BulkSeq_cer_46,Cerebellum,Female,15.0,4786.125,-3044.7666015625,16,15,14314,cerebellum,False
+GSM6527164,Cerebellum Female 18mo 47ID,Cerebellum,Female,18.0,BulkSeq_cer_47,Cerebellum,Female,18.0,4510.1875,-3082.666748046875,16,15,14171,cerebellum,False
+GSM6527165,Cerebellum Female 21mo 48ID,Cerebellum,Female,21.0,BulkSeq_cer_48,Cerebellum,Female,21.0,5431.75,-3412.85009765625,16,20,15651,cerebellum,False
+GSM6527166,Cerebellum Female 3mo 49ID,Cerebellum,Female,3.0,BulkSeq_cer_49,Cerebellum,Female,3.0,5166.7333984375,-2297.36376953125,15,11,13511,cerebellum,False
+GSM6527167,Cerebellum Male 26mo 5ID,Cerebellum,Male,26.0,BulkSeq_cer_5,Cerebellum,Male,26.0,5425.0625,-3576.47607421875,16,21,15693,cerebellum,False
+GSM6527168,Cerebellum Female 15mo 50ID,Cerebellum,Female,15.0,BulkSeq_cer_50,Cerebellum,Female,15.0,5351.875,-2812.05859375,16,17,15419,cerebellum,False
+GSM6527170,Cerebellum Female 18mo 51ID,Cerebellum,Female,18.0,BulkSeq_cer_51,Cerebellum,Female,18.0,4926.5,-3006.125,16,16,14489,cerebellum,False
+GSM6527171,Cerebellum Female 21mo 52ID,Cerebellum,Female,21.0,BulkSeq_cer_52,Cerebellum,Female,21.0,5138.25,-3202.17626953125,16,17,15085,cerebellum,False
+GSM6527172,Cerebellum Female 3mo 53ID,Cerebellum,Female,3.0,BulkSeq_cer_53,Cerebellum,Female,3.0,5510.9375,-3443.39453125,16,19,15632,cerebellum,False
+GSM6527173,Cerebellum Female 15mo 54ID,Cerebellum,Female,15.0,BulkSeq_cer_54,Cerebellum,Female,15.0,5326.6875,-3043.0,16,18,15516,cerebellum,False
+GSM6527174,Cerebellum Female 18mo 55ID,Cerebellum,Female,18.0,BulkSeq_cer_55,Cerebellum,Female,18.0,5459.8125,-2617.44140625,16,17,15634,cerebellum,False
+GSM6527175,Cerebellum Female 21mo 56ID,Cerebellum,Female,21.0,BulkSeq_cer_56,Cerebellum,Female,21.0,5484.25,-2941.9443359375,16,18,15566,cerebellum,False
+GSM6527176,Cerebellum Male 28mo 57ID,Cerebellum,Male,28.0,BulkSeq_cer_57,Cerebellum,Male,28.0,5271.625,-3024.5,16,18,15593,cerebellum,False
+GSM6527177,Cerebellum Male 28mo 58ID,Cerebellum,Male,28.0,BulkSeq_cer_58,Cerebellum,Male,28.0,5548.875,-3405.5498046875,16,20,15771,cerebellum,False
+GSM6527179,Cerebellum Male 28mo 59ID,Cerebellum,Male,28.0,BulkSeq_cer_59,Cerebellum,Male,28.0,5611.0625,-2974.4208984375,16,19,16025,cerebellum,False
+GSM6527180,Cerebellum Male 12mo 6ID,Cerebellum,Male,12.0,BulkSeq_cer_6,Cerebellum,Male,12.0,5841.0625,-3627.5908203125,16,22,16483,cerebellum,False
+GSM6527181,Cerebellum Female 12mo 7ID,Cerebellum,Female,12.0,BulkSeq_cer_7,Cerebellum,Female,12.0,5237.0625,-3729.142822265625,16,21,15309,cerebellum,False
+GSM6527182,Cerebellum Male 26mo 8ID,Cerebellum,Male,26.0,BulkSeq_cer_8,Cerebellum,Male,26.0,4915.8662109375,-1544.0,15,10,13031,cerebellum,False
+GSM6527183,Cerebellum Male 12mo 9ID,Cerebellum,Male,12.0,BulkSeq_cer_9,Cerebellum,Male,12.0,4926.125,-3298.38232421875,16,17,14582,cerebellum,False
+GSM6527184,Motor cortex Female 12mo 1ID,Motor cortex,Female,12.0,BulkSeq_cor_1,Motor cortex,Female,12.0,7288.5,-4309.63037109375,16,23,15994,motor cortex,True
+GSM6527186,Motor cortex Female 12mo 10ID,Motor cortex,Female,12.0,BulkSeq_cor_10,Motor cortex,Female,12.0,7586.625,-4358.5,16,26,16633,motor cortex,True
+GSM6527187,Motor cortex Male 26mo 11ID,Motor cortex,Male,26.0,BulkSeq_cor_11,Motor cortex,Male,26.0,7034.25,-3539.83349609375,16,18,15524,motor cortex,True
+GSM6527188,Motor cortex Male 12mo 12ID,Motor cortex,Male,12.0,BulkSeq_cor_12,Motor cortex,Male,12.0,6817.6875,-3715.058837890625,16,17,15199,motor cortex,True
+GSM6527189,Motor cortex Female 12mo 13ID,Motor cortex,Female,12.0,BulkSeq_cor_13,Motor cortex,Female,12.0,7240.1875,-3498.27783203125,16,18,15860,motor cortex,True
+GSM6527190,Motor cortex Male 26mo 14ID,Motor cortex,Male,26.0,BulkSeq_cor_14,Motor cortex,Male,26.0,7518.1875,-4368.769287109375,16,26,16532,motor cortex,True
+GSM6527191,Motor cortex Male 12mo 15ID,Motor cortex,Male,12.0,BulkSeq_cor_15,Motor cortex,Male,12.0,7278.875,-3846.78564453125,16,21,15924,motor cortex,True
+GSM6527193,Motor cortex Male 21mo 16ID,Motor cortex,Male,21.0,BulkSeq_cor_16,Motor cortex,Male,21.0,7210.4375,-3644.18408203125,16,19,15770,motor cortex,True
+GSM6527194,Motor cortex Male 3mo 17ID,Motor cortex,Male,3.0,BulkSeq_cor_17,Motor cortex,Male,3.0,7543.375,-4715.769287109375,16,26,16641,motor cortex,True
+GSM6527195,Motor cortex Male 15mo 18ID,Motor cortex,Male,15.0,BulkSeq_cor_18,Motor cortex,Male,15.0,7076.25,-4186.52392578125,16,21,15641,motor cortex,True
+GSM6527196,Motor cortex Male 18mo 19ID,Motor cortex,Male,18.0,BulkSeq_cor_19,Motor cortex,Male,18.0,7383.75,-4081.04541015625,16,22,16162,motor cortex,True
+GSM6527197,Motor cortex Male 26mo 2ID,Motor cortex,Male,26.0,BulkSeq_cor_2,Motor cortex,Male,26.0,7358.75,-3649.7998046875,16,20,15992,motor cortex,True
+GSM6527199,Motor cortex Male 21mo 20ID,Motor cortex,Male,21.0,BulkSeq_cor_20,Motor cortex,Male,21.0,7375.125,-4623.426025390625,16,27,16262,motor cortex,True
+GSM6527200,Motor cortex Male 3mo 21ID,Motor cortex,Male,3.0,BulkSeq_cor_21,Motor cortex,Male,3.0,7255.5625,-4351.5908203125,16,22,15943,motor cortex,True
+GSM6527201,Motor cortex Male 15mo 22ID,Motor cortex,Male,15.0,BulkSeq_cor_22,Motor cortex,Male,15.0,6714.875,-3867.72216796875,16,18,14764,motor cortex,True
+GSM6527202,Motor cortex Male 18mo 23ID,Motor cortex,Male,18.0,BulkSeq_cor_23,Motor cortex,Male,18.0,6535.125,-3097.0,16,14,14555,motor cortex,True
+GSM6527203,Motor cortex Male 21mo 24ID,Motor cortex,Male,21.0,BulkSeq_cor_24,Motor cortex,Male,21.0,6892.5625,-3837.166748046875,16,18,15176,motor cortex,True
+GSM6527204,Motor cortex Male 3mo 25ID,Motor cortex,Male,3.0,BulkSeq_cor_25,Motor cortex,Male,3.0,6571.875,-3117.14306640625,16,14,14697,motor cortex,True
+GSM6527206,Motor cortex Male 15mo 26ID,Motor cortex,Male,15.0,BulkSeq_cor_26,Motor cortex,Male,15.0,6398.8125,-3326.428466796875,16,14,14436,motor cortex,True
+GSM6527207,Motor cortex Male 18mo 27ID,Motor cortex,Male,18.0,BulkSeq_cor_27,Motor cortex,Male,18.0,7052.5,-4157.40478515625,16,21,15432,motor cortex,True
+GSM6527208,Motor cortex Male 21mo 28ID,Motor cortex,Male,21.0,BulkSeq_cor_28,Motor cortex,Male,21.0,7289.4375,-3516.16650390625,16,18,16089,motor cortex,True
+GSM6527209,Motor cortex Male 3mo 29ID,Motor cortex,Male,3.0,BulkSeq_cor_29,Motor cortex,Male,3.0,7004.875,-3400.2060546875,16,17,15526,motor cortex,True
+GSM6527210,Motor cortex Male 12mo 3ID,Motor cortex,Male,12.0,BulkSeq_cor_3,Motor cortex,Male,12.0,7033.875,-3438.47607421875,16,21,15633,motor cortex,True
+GSM6527211,Motor cortex Male 15mo 30ID,Motor cortex,Male,15.0,BulkSeq_cor_30,Motor cortex,Male,15.0,6617.4375,-3117.9287109375,16,14,14544,motor cortex,True
+GSM6527212,Motor cortex Male 18mo 31ID,Motor cortex,Male,18.0,BulkSeq_cor_31,Motor cortex,Male,18.0,7018.3125,-4037.25,16,20,15530,motor cortex,True
+GSM6527214,Motor cortex Male 21mo 32ID,Motor cortex,Male,21.0,BulkSeq_cor_32,Motor cortex,Male,21.0,7049.375,-4099.333251953125,16,21,15381,motor cortex,True
+GSM6527215,Motor cortex Male 3mo 33ID,Motor cortex,Male,3.0,BulkSeq_cor_33,Motor cortex,Male,3.0,6790.8125,-3690.705810546875,16,17,14949,motor cortex,True
+GSM6527216,Motor cortex Male 15mo 34ID,Motor cortex,Male,15.0,BulkSeq_cor_34,Motor cortex,Male,15.0,6896.5625,-3600.388916015625,16,18,15293,motor cortex,True
+GSM6527217,Motor cortex Male 18mo 35ID,Motor cortex,Male,18.0,BulkSeq_cor_35,Motor cortex,Male,18.0,7214.25,-3643.13134765625,16,19,15866,motor cortex,True
+GSM6527218,Motor cortex Male 21mo 36ID,Motor cortex,Male,21.0,BulkSeq_cor_36,Motor cortex,Male,21.0,7357.9375,-4112.681884765625,16,22,16139,motor cortex,True
+GSM6527219,Motor cortex Female 3mo 37ID,Motor cortex,Female,3.0,BulkSeq_cor_37,Motor cortex,Female,3.0,7059.5625,-3856.342041015625,16,19,15616,motor cortex,True
+GSM6527221,Motor cortex Female 15mo 38ID,Motor cortex,Female,15.0,BulkSeq_cor_38,Motor cortex,Female,15.0,6973.3125,-3490.88232421875,16,17,15295,motor cortex,True
+GSM6527222,Motor cortex Female 18mo 39ID,Motor cortex,Female,18.0,BulkSeq_cor_39,Motor cortex,Female,18.0,6536.6875,-2963.21435546875,16,14,14466,motor cortex,True
+GSM6527223,Motor cortex Female 12mo 4ID,Motor cortex,Female,12.0,BulkSeq_cor_4,Motor cortex,Female,12.0,7135.3125,-4173.25,16,20,15707,motor cortex,True
+GSM6527224,Motor cortex Female 21mo 40ID,Motor cortex,Female,21.0,BulkSeq_cor_40,Motor cortex,Female,21.0,6981.4375,-3040.9375,16,16,15353,motor cortex,True
+GSM6527225,Motor cortex Female 3mo 41ID,Motor cortex,Female,3.0,BulkSeq_cor_41,Motor cortex,Female,3.0,6491.4375,-3452.428466796875,16,14,14424,motor cortex,True
+GSM6527227,Motor cortex Female 15mo 42ID,Motor cortex,Female,15.0,BulkSeq_cor_42,Motor cortex,Female,15.0,7287.5625,-3843.09521484375,16,21,15973,motor cortex,True
+GSM6527228,Motor cortex Female 18mo 43ID,Motor cortex,Female,18.0,BulkSeq_cor_43,Motor cortex,Female,18.0,7197.4375,-3780.34228515625,16,19,15756,motor cortex,True
+GSM6527229,Motor cortex Female 21mo 44ID,Motor cortex,Female,21.0,BulkSeq_cor_44,Motor cortex,Female,21.0,6964.0,-3955.315673828125,16,19,15197,motor cortex,True
+GSM6527231,Motor cortex Female 3mo 45ID,Motor cortex,Female,3.0,BulkSeq_cor_45,Motor cortex,Female,3.0,7084.75,-3859.73681640625,16,19,15531,motor cortex,True
+GSM6527232,Motor cortex Female 15mo 46ID,Motor cortex,Female,15.0,BulkSeq_cor_46,Motor cortex,Female,15.0,7501.5625,-3961.69580078125,16,23,16351,motor cortex,True
+GSM6527233,Motor cortex Female 18mo 47ID,Motor cortex,Female,18.0,BulkSeq_cor_47,Motor cortex,Female,18.0,7123.1875,-3696.22216796875,16,18,15539,motor cortex,True
+GSM6527234,Motor cortex Female 21mo 48ID,Motor cortex,Female,21.0,BulkSeq_cor_48,Motor cortex,Female,21.0,7773.3125,-4631.892822265625,16,28,16831,motor cortex,True
+GSM6527235,Motor cortex Female 3mo 49ID,Motor cortex,Female,3.0,BulkSeq_cor_49,Motor cortex,Female,3.0,7129.625,-3357.375,16,16,15737,motor cortex,True
+GSM6527236,Motor cortex Male 26mo 5ID,Motor cortex,Male,26.0,BulkSeq_cor_5,Motor cortex,Male,26.0,7262.8125,-4191.45458984375,16,22,15965,motor cortex,True
+GSM6527238,Motor cortex Female 15mo 50ID,Motor cortex,Female,15.0,BulkSeq_cor_50,Motor cortex,Female,15.0,7320.3125,-3680.23681640625,16,19,16044,motor cortex,True
+GSM6527239,Motor cortex Female 18mo 51ID,Motor cortex,Female,18.0,BulkSeq_cor_51,Motor cortex,Female,18.0,7075.5625,-3810.0263671875,16,19,15518,motor cortex,True
+GSM6527240,Motor cortex Female 21mo 52ID,Motor cortex,Female,21.0,BulkSeq_cor_52,Motor cortex,Female,21.0,7274.8125,-3998.181884765625,16,22,16027,motor cortex,True
+GSM6527241,Motor cortex Female 3mo 53ID,Motor cortex,Female,3.0,BulkSeq_cor_53,Motor cortex,Female,3.0,7183.0,-4208.818115234375,16,22,15701,motor cortex,True
+GSM6527242,Motor cortex Female 15mo 54ID,Motor cortex,Female,15.0,BulkSeq_cor_54,Motor cortex,Female,15.0,7503.25,-3746.26171875,16,21,16300,motor cortex,True
+GSM6527243,Motor cortex Female 18mo 55ID,Motor cortex,Female,18.0,BulkSeq_cor_55,Motor cortex,Female,18.0,7155.9375,-4245.166748046875,16,21,15766,motor cortex,True
+GSM6527245,Motor cortex Female 21mo 56ID,Motor cortex,Female,21.0,BulkSeq_cor_56,Motor cortex,Female,21.0,7173.9375,-3785.31591796875,16,19,15799,motor cortex,True
+GSM6527246,Motor cortex Male 28mo 57ID,Motor cortex,Male,28.0,BulkSeq_cor_57,Motor cortex,Male,28.0,7040.4375,-3795.35009765625,16,20,15690,motor cortex,True
+GSM6527247,Motor cortex Male 28mo 58ID,Motor cortex,Male,28.0,BulkSeq_cor_58,Motor cortex,Male,28.0,6930.375,-3833.0,16,20,15487,motor cortex,True
+GSM6527248,Motor cortex Male 28mo 59ID,Motor cortex,Male,28.0,BulkSeq_cor_59,Motor cortex,Male,28.0,7179.625,-4063.6904296875,16,21,15916,motor cortex,True
+GSM6527249,Motor cortex Male 12mo 6ID,Motor cortex,Male,12.0,BulkSeq_cor_6,Motor cortex,Male,12.0,6786.125,-3174.56689453125,16,15,14960,motor cortex,True
+GSM6527250,Motor cortex Female 12mo 7ID,Motor cortex,Female,12.0,BulkSeq_cor_7,Motor cortex,Female,12.0,7024.625,-3483.125,16,16,15424,motor cortex,True
+GSM6527252,Motor cortex Male 26mo 8ID,Motor cortex,Male,26.0,BulkSeq_cor_8,Motor cortex,Male,26.0,7253.375,-3974.39990234375,16,20,15797,motor cortex,True
+GSM6527253,Motor cortex Male 12mo 9ID,Motor cortex,Male,12.0,BulkSeq_cor_9,Motor cortex,Male,12.0,7086.75,-3350.11767578125,16,17,15667,motor cortex,True
+GSM6527254,Caudate putamen Female 12mo 1ID,Caudate putamen,Female,12.0,BulkSeq_cp_1,Caudate putamen,Female,12.0,4984.9375,-3040.0,16,19,15447,caudate putamen,False
+GSM6527255,Caudate putamen Female 12mo 10ID,Caudate putamen,Female,12.0,BulkSeq_cp_10,Caudate putamen,Female,12.0,6385.4375,-3553.2939453125,16,17,15567,caudate putamen,False
+GSM6527256,Caudate putamen Male 26mo 11ID,Caudate putamen,Male,26.0,BulkSeq_cp_11,Caudate putamen,Male,26.0,4710.3125,-1324.91650390625,16,12,14348,caudate putamen,False
+GSM6527258,Caudate putamen Male 12mo 12ID,Caudate putamen,Male,12.0,BulkSeq_cp_12,Caudate putamen,Male,12.0,5837.875,-3631.32373046875,16,17,15664,caudate putamen,False
+GSM6527259,Caudate putamen Female 12mo 13ID,Caudate putamen,Female,12.0,BulkSeq_cp_13,Caudate putamen,Female,12.0,5359.8125,-4015.452392578125,16,21,15568,caudate putamen,False
+GSM6527260,Caudate putamen Male 26mo 14ID,Caudate putamen,Male,26.0,BulkSeq_cp_14,Caudate putamen,Male,26.0,5382.8125,-4294.8095703125,16,21,15821,caudate putamen,False
+GSM6527261,Caudate putamen Male 12mo 15ID,Caudate putamen,Male,12.0,BulkSeq_cp_15,Caudate putamen,Male,12.0,6332.25,-4269.880859375,16,21,16018,caudate putamen,False
+GSM6527262,Caudate putamen Male 21mo 16ID,Caudate putamen,Male,21.0,BulkSeq_cp_16,Caudate putamen,Male,21.0,4929.625,-1443.5712890625,16,7,12591,caudate putamen,False
+GSM6527264,Caudate putamen Male 3mo 17ID,Caudate putamen,Male,3.0,BulkSeq_cp_17,Caudate putamen,Male,3.0,4902.9375,-2213.5712890625,16,14,15025,caudate putamen,False
+GSM6527265,Caudate putamen Male 15mo 18ID,Caudate putamen,Male,15.0,BulkSeq_cp_18,Caudate putamen,Male,15.0,4998.1875,-2906.94140625,16,17,15499,caudate putamen,False
+GSM6527266,Caudate putamen Male 18mo 19ID,Caudate putamen,Male,18.0,BulkSeq_cp_19,Caudate putamen,Male,18.0,6199.125,-4081.16650390625,16,24,16798,caudate putamen,False
+GSM6527267,Caudate putamen Male 26mo 2ID,Caudate putamen,Male,26.0,BulkSeq_cp_2,Caudate putamen,Male,26.0,6445.3125,-3059.5712890625,16,14,15215,caudate putamen,False
+GSM6527268,Caudate putamen Male 21mo 20ID,Caudate putamen,Male,21.0,BulkSeq_cp_20,Caudate putamen,Male,21.0,5581.5625,-3242.86669921875,16,15,16065,caudate putamen,False
+GSM6527270,Caudate putamen Male 3mo 21ID,Caudate putamen,Male,3.0,BulkSeq_cp_21,Caudate putamen,Male,3.0,5404.4375,-3910.323486328125,16,17,15802,caudate putamen,False
+GSM6527271,Caudate putamen Male 15mo 22ID,Caudate putamen,Male,15.0,BulkSeq_cp_22,Caudate putamen,Male,15.0,5967.75,-3766.53857421875,16,26,16929,caudate putamen,False
+GSM6527272,Caudate putamen Male 18mo 23ID,Caudate putamen,Male,18.0,BulkSeq_cp_23,Caudate putamen,Male,18.0,5201.9375,-3196.125,16,16,15763,caudate putamen,False
+GSM6527273,Caudate putamen Male 21mo 24ID,Caudate putamen,Male,21.0,BulkSeq_cp_24,Caudate putamen,Male,21.0,5017.0625,-2864.470703125,16,17,15299,caudate putamen,False
+GSM6527274,Caudate putamen Male 15mo 26ID,Caudate putamen,Male,15.0,BulkSeq_cp_26,Caudate putamen,Male,15.0,5108.125,-3889.611083984375,16,18,15259,caudate putamen,False
+GSM6527275,Caudate putamen Male 18mo 27ID,Caudate putamen,Male,18.0,BulkSeq_cp_27,Caudate putamen,Male,18.0,5888.4375,-3953.25927734375,16,27,16705,caudate putamen,False
+GSM6527277,Caudate putamen Male 21mo 28ID,Caudate putamen,Male,21.0,BulkSeq_cp_28,Caudate putamen,Male,21.0,5043.875,-2790.4375,16,16,15137,caudate putamen,False
+GSM6527278,Caudate putamen Male 3mo 29ID,Caudate putamen,Male,3.0,BulkSeq_cp_29,Caudate putamen,Male,3.0,6741.4375,-3909.9443359375,16,18,15518,caudate putamen,False
+GSM6527279,Caudate putamen Male 12mo 3ID,Caudate putamen,Male,12.0,BulkSeq_cp_3,Caudate putamen,Male,12.0,5734.25,-3224.5,16,12,14368,caudate putamen,False
+GSM6527280,Caudate putamen Male 15mo 30ID,Caudate putamen,Male,15.0,BulkSeq_cp_30,Caudate putamen,Male,15.0,5128.625,-3704.5,16,22,15691,caudate putamen,False
+GSM6527281,Caudate putamen Male 18mo 31ID,Caudate putamen,Male,18.0,BulkSeq_cp_31,Caudate putamen,Male,18.0,5129.75,-3084.14306640625,16,14,14910,caudate putamen,False
+GSM6527282,Caudate putamen Male 21mo 32ID,Caudate putamen,Male,21.0,BulkSeq_cp_32,Caudate putamen,Male,21.0,5469.6337890625,-3057.5,15,17,14722,caudate putamen,False
+GSM6527284,Caudate putamen Male 3mo 33ID,Caudate putamen,Male,3.0,BulkSeq_cp_33,Caudate putamen,Male,3.0,5308.4375,-2423.1875,16,16,15426,caudate putamen,False
+GSM6527285,Caudate putamen Male 15mo 34ID,Caudate putamen,Male,15.0,BulkSeq_cp_34,Caudate putamen,Male,15.0,4813.1875,-3126.9228515625,16,13,14635,caudate putamen,False
+GSM6527286,Caudate putamen Male 18mo 35ID,Caudate putamen,Male,18.0,BulkSeq_cp_35,Caudate putamen,Male,18.0,6772.5625,-4876.46435546875,16,28,16726,caudate putamen,False
+GSM6527287,Caudate putamen Male 21mo 36ID,Caudate putamen,Male,21.0,BulkSeq_cp_36,Caudate putamen,Male,21.0,5797.75,-4544.02001953125,16,25,16642,caudate putamen,False
+GSM6527288,Caudate putamen Female 3mo 37ID,Caudate putamen,Female,3.0,BulkSeq_cp_37,Caudate putamen,Female,3.0,5962.4375,-4208.0869140625,16,23,16611,caudate putamen,False
+GSM6527289,Caudate putamen Female 15mo 38ID,Caudate putamen,Female,15.0,BulkSeq_cp_38,Caudate putamen,Female,15.0,4932.0625,-2704.66650390625,16,12,14377,caudate putamen,False
+GSM6527291,Caudate putamen Female 18mo 39ID,Caudate putamen,Female,18.0,BulkSeq_cp_39,Caudate putamen,Female,18.0,6318.1875,-4766.72216796875,16,27,16890,caudate putamen,False
+GSM6527292,Caudate putamen Female 12mo 4ID,Caudate putamen,Female,12.0,BulkSeq_cp_4,Caudate putamen,Female,12.0,6729.5625,-4313.699951171875,16,20,16061,caudate putamen,False
+GSM6527293,Caudate putamen Female 21mo 40ID,Caudate putamen,Female,21.0,BulkSeq_cp_40,Caudate putamen,Female,21.0,4763.25,-2446.83349609375,16,12,14795,caudate putamen,False
+GSM6527294,Caudate putamen Female 3mo 41ID,Caudate putamen,Female,3.0,BulkSeq_cp_41,Caudate putamen,Female,3.0,5185.5625,-3802.205810546875,16,17,15246,caudate putamen,False
+GSM6527295,Caudate putamen Female 15mo 42ID,Caudate putamen,Female,15.0,BulkSeq_cp_42,Caudate putamen,Female,15.0,4795.875,-2404.60009765625,16,15,14767,caudate putamen,False
+GSM6527296,Caudate putamen Female 18mo 43ID,Caudate putamen,Female,18.0,BulkSeq_cp_43,Caudate putamen,Female,18.0,5725.125,-4022.5,16,26,16849,caudate putamen,False
+GSM6527298,Caudate putamen Female 21mo 44ID,Caudate putamen,Female,21.0,BulkSeq_cp_44,Caudate putamen,Female,21.0,5408.375,-3636.1904296875,16,21,16091,caudate putamen,False
+GSM6527299,Caudate putamen Female 3mo 45ID,Caudate putamen,Female,3.0,BulkSeq_cp_45,Caudate putamen,Female,3.0,5943.6337890625,-3236.888671875,15,18,15526,caudate putamen,False
+GSM6527300,Caudate putamen Female 15mo 46ID,Caudate putamen,Female,15.0,BulkSeq_cp_46,Caudate putamen,Female,15.0,5856.3125,-4244.86962890625,16,23,16709,caudate putamen,False
+GSM6527301,Caudate putamen Female 18mo 47ID,Caudate putamen,Female,18.0,BulkSeq_cp_47,Caudate putamen,Female,18.0,4722.5,-2825.0712890625,16,14,14672,caudate putamen,False
+GSM6527302,Caudate putamen Female 21mo 48ID,Caudate putamen,Female,21.0,BulkSeq_cp_48,Caudate putamen,Female,21.0,5457.4375,-2762.5771484375,16,13,14924,caudate putamen,False
+GSM6527304,Caudate putamen Female 3mo 49ID,Caudate putamen,Female,3.0,BulkSeq_cp_49,Caudate putamen,Female,3.0,5639.875,-3352.0,16,22,16632,caudate putamen,False
+GSM6527305,Caudate putamen Male 26mo 5ID,Caudate putamen,Male,26.0,BulkSeq_cp_5,Caudate putamen,Male,26.0,5197.4375,-3075.83349609375,16,15,15602,caudate putamen,False
+GSM6527306,Caudate putamen Female 15mo 50ID,Caudate putamen,Female,15.0,BulkSeq_cp_50,Caudate putamen,Female,15.0,5304.0,-3913.0556640625,16,18,15713,caudate putamen,False
+GSM6527307,Caudate putamen Female 18mo 51ID,Caudate putamen,Female,18.0,BulkSeq_cp_51,Caudate putamen,Female,18.0,5212.625,-3510.125,16,16,14999,caudate putamen,False
+GSM6527308,Caudate putamen Female 21mo 52ID,Caudate putamen,Female,21.0,BulkSeq_cp_52,Caudate putamen,Female,21.0,5616.375,-2548.58349609375,16,12,14628,caudate putamen,False
+GSM6527310,Caudate putamen Female 3mo 53ID,Caudate putamen,Female,3.0,BulkSeq_cp_53,Caudate putamen,Female,3.0,6395.625,-4298.136474609375,16,22,16625,caudate putamen,False
+GSM6527311,Caudate putamen Female 15mo 54ID,Caudate putamen,Female,15.0,BulkSeq_cp_54,Caudate putamen,Female,15.0,4824.4375,-2500.13330078125,16,15,15013,caudate putamen,False
+GSM6527312,Caudate putamen Female 18mo 55ID,Caudate putamen,Female,18.0,BulkSeq_cp_55,Caudate putamen,Female,18.0,4948.125,-3184.4287109375,16,14,15020,caudate putamen,False
+GSM6527313,Caudate putamen Female 21mo 56ID,Caudate putamen,Female,21.0,BulkSeq_cp_56,Caudate putamen,Female,21.0,4593.4375,-2493.04541015625,16,11,14208,caudate putamen,False
+GSM6527314,Caudate putamen Male 28mo 57ID,Caudate putamen,Male,28.0,BulkSeq_cp_57,Caudate putamen,Male,28.0,5374.2998046875,-2324.10009765625,15,15,14812,caudate putamen,False
+GSM6527316,Caudate putamen Male 28mo 58ID,Caudate putamen,Male,28.0,BulkSeq_cp_58,Caudate putamen,Male,28.0,4950.0,-2208.78564453125,16,14,15283,caudate putamen,False
+GSM6527317,Caudate putamen Male 28mo 59ID,Caudate putamen,Male,28.0,BulkSeq_cp_59,Caudate putamen,Male,28.0,6172.625,-4418.88720703125,16,31,17728,caudate putamen,False
+GSM6527318,Caudate putamen Male 12mo 6ID,Caudate putamen,Male,12.0,BulkSeq_cp_6,Caudate putamen,Male,12.0,4735.9375,-2713.08349609375,16,12,14573,caudate putamen,False
+GSM6527319,Caudate putamen Female 12mo 7ID,Caudate putamen,Female,12.0,BulkSeq_cp_7,Caudate putamen,Female,12.0,5485.375,-3576.66650390625,16,21,15995,caudate putamen,False
+GSM6527320,Caudate putamen Male 26mo 8ID,Caudate putamen,Male,26.0,BulkSeq_cp_8,Caudate putamen,Male,26.0,4919.0,-2902.78564453125,16,14,15065,caudate putamen,False
+GSM6527321,Caudate putamen Male 12mo 9ID,Caudate putamen,Male,12.0,BulkSeq_cp_9,Caudate putamen,Male,12.0,4881.8125,-2902.970703125,16,17,14952,caudate putamen,False
+GSM6527322,Entorhinal cortex Female 12mo 1ID,Entorhinal cortex,Female,12.0,BulkSeq_ent_1,Entorhinal cortex,Female,12.0,7283.9375,-4239.52001953125,16,25,16819,entorhinal cortex,True
+GSM6527324,Entorhinal cortex Female 12mo 10ID,Entorhinal cortex,Female,12.0,BulkSeq_ent_10,Entorhinal cortex,Female,12.0,7908.9375,-4784.40625,16,32,17994,entorhinal cortex,True
+GSM6527325,Entorhinal cortex Male 12mo 12ID,Entorhinal cortex,Male,12.0,BulkSeq_ent_12,Entorhinal cortex,Male,12.0,7807.5625,-4437.5556640625,16,27,17731,entorhinal cortex,True
+GSM6527326,Entorhinal cortex Female 12mo 13ID,Entorhinal cortex,Female,12.0,BulkSeq_ent_13,Entorhinal cortex,Female,12.0,6712.4375,-4083.6904296875,16,21,15578,entorhinal cortex,True
+GSM6527328,Entorhinal cortex Male 26mo 14ID,Entorhinal cortex,Male,26.0,BulkSeq_ent_14,Entorhinal cortex,Male,26.0,6368.125,-3217.111328125,16,18,15394,entorhinal cortex,True
+GSM6527329,Entorhinal cortex Male 12mo 15ID,Entorhinal cortex,Male,12.0,BulkSeq_ent_15,Entorhinal cortex,Male,12.0,5907.8125,-3180.2666015625,16,15,14459,entorhinal cortex,True
+GSM6527330,Entorhinal cortex Male 21mo 16ID,Entorhinal cortex,Male,21.0,BulkSeq_ent_16,Entorhinal cortex,Male,21.0,7946.3125,-4468.14306640625,16,28,17766,entorhinal cortex,True
+GSM6527332,Entorhinal cortex Male 3mo 17ID,Entorhinal cortex,Male,3.0,BulkSeq_ent_17,Entorhinal cortex,Male,3.0,6248.625,-3476.933349609375,16,15,14777,entorhinal cortex,True
+GSM6527333,Entorhinal cortex Male 15mo 18ID,Entorhinal cortex,Male,15.0,BulkSeq_ent_18,Entorhinal cortex,Male,15.0,7336.5,-4234.18017578125,16,25,16846,entorhinal cortex,True
+GSM6527334,Entorhinal cortex Male 18mo 19ID,Entorhinal cortex,Male,18.0,BulkSeq_ent_19,Entorhinal cortex,Male,18.0,7230.4375,-4529.28271484375,16,23,16376,entorhinal cortex,True
+GSM6527335,Entorhinal cortex Male 21mo 20ID,Entorhinal cortex,Male,21.0,BulkSeq_ent_20,Entorhinal cortex,Male,21.0,6652.8125,-3920.0,16,22,16045,entorhinal cortex,True
+GSM6527336,Entorhinal cortex Male 3mo 21ID,Entorhinal cortex,Male,3.0,BulkSeq_ent_21,Entorhinal cortex,Male,3.0,7176.75,-3711.5,16,20,15969,entorhinal cortex,True
+GSM6527338,Entorhinal cortex Male 15mo 22ID,Entorhinal cortex,Male,15.0,BulkSeq_ent_22,Entorhinal cortex,Male,15.0,6782.3125,-3517.470703125,16,17,15591,entorhinal cortex,True
+GSM6527339,Entorhinal cortex Male 18mo 23ID,Entorhinal cortex,Male,18.0,BulkSeq_ent_23,Entorhinal cortex,Male,18.0,5764.125,-2690.58349609375,16,12,14026,entorhinal cortex,True
+GSM6527340,Entorhinal cortex Male 21mo 24ID,Entorhinal cortex,Male,21.0,BulkSeq_ent_24,Entorhinal cortex,Male,21.0,6590.75,-4331.894775390625,16,19,15259,entorhinal cortex,True
+GSM6527341,Entorhinal cortex Male 3mo 25ID,Entorhinal cortex,Male,3.0,BulkSeq_ent_25,Entorhinal cortex,Male,3.0,6277.3125,-3561.0,16,15,14555,entorhinal cortex,True
+GSM6527342,Entorhinal cortex Male 15mo 26ID,Entorhinal cortex,Male,15.0,BulkSeq_ent_26,Entorhinal cortex,Male,15.0,5985.3125,-3065.0,16,12,13843,entorhinal cortex,True
+GSM6527343,Entorhinal cortex Male 21mo 28ID,Entorhinal cortex,Male,21.0,BulkSeq_ent_28,Entorhinal cortex,Male,21.0,6904.6875,-4372.54541015625,16,22,15799,entorhinal cortex,True
+GSM6527345,Entorhinal cortex Male 3mo 29ID,Entorhinal cortex,Male,3.0,BulkSeq_ent_29,Entorhinal cortex,Male,3.0,7271.4375,-4177.681884765625,16,22,16358,entorhinal cortex,True
+GSM6527346,Entorhinal cortex Male 15mo 30ID,Entorhinal cortex,Male,15.0,BulkSeq_ent_30,Entorhinal cortex,Male,15.0,6572.375,-4108.684326171875,16,19,15263,entorhinal cortex,True
+GSM6527347,Entorhinal cortex Male 21mo 32ID,Entorhinal cortex,Male,21.0,BulkSeq_ent_32,Entorhinal cortex,Male,21.0,7543.9375,-5045.933349609375,16,30,16905,entorhinal cortex,True
+GSM6527348,Entorhinal cortex Male 15mo 34ID,Entorhinal cortex,Male,15.0,BulkSeq_ent_34,Entorhinal cortex,Male,15.0,7308.0625,-4150.5,16,22,16604,entorhinal cortex,True
+GSM6527349,Entorhinal cortex Male 18mo 35ID,Entorhinal cortex,Male,18.0,BulkSeq_ent_35,Entorhinal cortex,Male,18.0,6816.75,-3704.5,16,21,15800,entorhinal cortex,True
+GSM6527350,Entorhinal cortex Male 21mo 36ID,Entorhinal cortex,Male,21.0,BulkSeq_ent_36,Entorhinal cortex,Male,21.0,7346.9375,-4529.083251953125,16,24,16768,entorhinal cortex,True
+GSM6527352,Entorhinal cortex Female 3mo 37ID,Entorhinal cortex,Female,3.0,BulkSeq_ent_37,Entorhinal cortex,Female,3.0,6857.25,-4348.5,16,22,15778,entorhinal cortex,True
+GSM6527353,Entorhinal cortex Female 15mo 38ID,Entorhinal cortex,Female,15.0,BulkSeq_ent_38,Entorhinal cortex,Female,15.0,7831.4375,-4808.03125,16,32,17743,entorhinal cortex,True
+GSM6527354,Entorhinal cortex Female 18mo 39ID,Entorhinal cortex,Female,18.0,BulkSeq_ent_39,Entorhinal cortex,Female,18.0,6799.375,-4024.62939453125,16,27,16863,entorhinal cortex,True
+GSM6527355,Entorhinal cortex Female 21mo 40ID,Entorhinal cortex,Female,21.0,BulkSeq_ent_40,Entorhinal cortex,Female,21.0,6394.25,-3182.6875,16,16,14912,entorhinal cortex,True
+GSM6527356,Entorhinal cortex Female 3mo 41ID,Entorhinal cortex,Female,3.0,BulkSeq_ent_41,Entorhinal cortex,Female,3.0,7008.375,-3658.619140625,16,21,16311,entorhinal cortex,True
+GSM6527357,Entorhinal cortex Female 15mo 42ID,Entorhinal cortex,Female,15.0,BulkSeq_ent_42,Entorhinal cortex,Female,15.0,6402.5,-3319.76318359375,16,19,15466,entorhinal cortex,True
+GSM6527359,Entorhinal cortex Female 18mo 43ID,Entorhinal cortex,Female,18.0,BulkSeq_ent_43,Entorhinal cortex,Female,18.0,6939.0,-3630.0263671875,16,19,15976,entorhinal cortex,True
+GSM6527360,Entorhinal cortex Female 21mo 44ID,Entorhinal cortex,Female,21.0,BulkSeq_ent_44,Entorhinal cortex,Female,21.0,7126.8125,-4063.85009765625,16,20,16035,entorhinal cortex,True
+GSM6527361,Entorhinal cortex Female 3mo 45ID,Entorhinal cortex,Female,3.0,BulkSeq_ent_45,Entorhinal cortex,Female,3.0,6712.9375,-3892.947265625,16,19,15413,entorhinal cortex,True
+GSM6527362,Entorhinal cortex Female 15mo 46ID,Entorhinal cortex,Female,15.0,BulkSeq_ent_46,Entorhinal cortex,Female,15.0,6994.375,-4433.40478515625,16,21,15802,entorhinal cortex,True
+GSM6527363,Entorhinal cortex Female 18mo 47ID,Entorhinal cortex,Female,18.0,BulkSeq_ent_47,Entorhinal cortex,Female,18.0,7214.6875,-3680.66650390625,16,21,16159,entorhinal cortex,True
+GSM6527365,Entorhinal cortex Female 21mo 48ID,Entorhinal cortex,Female,21.0,BulkSeq_ent_48,Entorhinal cortex,Female,21.0,6486.0625,-3696.2333984375,16,15,14646,entorhinal cortex,True
+GSM6527366,Entorhinal cortex Female 3mo 49ID,Entorhinal cortex,Female,3.0,BulkSeq_ent_49,Entorhinal cortex,Female,3.0,6323.3125,-3801.033447265625,16,15,14758,entorhinal cortex,True
+GSM6527367,Entorhinal cortex Male 26mo 5ID,Entorhinal cortex,Male,26.0,BulkSeq_ent_5,Entorhinal cortex,Male,26.0,7311.3125,-4154.97998046875,16,25,16846,entorhinal cortex,True
+GSM6527368,Entorhinal cortex Female 15mo 50ID,Entorhinal cortex,Female,15.0,BulkSeq_ent_50,Entorhinal cortex,Female,15.0,7194.4375,-4403.608642578125,16,23,16255,entorhinal cortex,True
+GSM6527369,Entorhinal cortex Female 18mo 51ID,Entorhinal cortex,Female,18.0,BulkSeq_ent_51,Entorhinal cortex,Female,18.0,7090.375,-4069.195556640625,16,23,16282,entorhinal cortex,True
+GSM6527371,Entorhinal cortex Female 21mo 52ID,Entorhinal cortex,Female,21.0,BulkSeq_ent_52,Entorhinal cortex,Female,21.0,5900.875,-3707.15380859375,16,26,17768,entorhinal cortex,True
+GSM6527372,Entorhinal cortex Female 3mo 53ID,Entorhinal cortex,Female,3.0,BulkSeq_ent_53,Entorhinal cortex,Female,3.0,7086.375,-4150.580078125,16,25,16434,entorhinal cortex,True
+GSM6527373,Entorhinal cortex Female 15mo 54ID,Entorhinal cortex,Female,15.0,BulkSeq_ent_54,Entorhinal cortex,Female,15.0,7735.5625,-4663.91357421875,16,29,17618,entorhinal cortex,True
+GSM6527374,Entorhinal cortex Female 18mo 55ID,Entorhinal cortex,Female,18.0,BulkSeq_ent_55,Entorhinal cortex,Female,18.0,6909.5,-4281.139892578125,16,25,16312,entorhinal cortex,True
+GSM6527375,Entorhinal cortex Female 21mo 56ID,Entorhinal cortex,Female,21.0,BulkSeq_ent_56,Entorhinal cortex,Female,21.0,7271.4375,-3991.5478515625,16,21,16470,entorhinal cortex,True
+GSM6527377,Entorhinal cortex Male 28mo 57ID,Entorhinal cortex,Male,28.0,BulkSeq_ent_57,Entorhinal cortex,Male,28.0,6856.8125,-4289.85009765625,16,20,15633,entorhinal cortex,True
+GSM6527378,Entorhinal cortex Male 28mo 58ID,Entorhinal cortex,Male,28.0,BulkSeq_ent_58,Entorhinal cortex,Male,28.0,6919.6875,-4344.636474609375,16,22,15858,entorhinal cortex,True
+GSM6527379,Entorhinal cortex Male 28mo 59ID,Entorhinal cortex,Male,28.0,BulkSeq_ent_59,Entorhinal cortex,Male,28.0,7260.875,-3964.0,16,20,16412,entorhinal cortex,True
+GSM6527380,Entorhinal cortex Female 12mo 7ID,Entorhinal cortex,Female,12.0,BulkSeq_ent_7,Entorhinal cortex,Female,12.0,6936.1875,-4156.708251953125,16,24,16337,entorhinal cortex,True
+GSM6527381,Entorhinal cortex Male 26mo 8ID,Entorhinal cortex,Male,26.0,BulkSeq_ent_8,Entorhinal cortex,Male,26.0,7708.6875,-3950.16650390625,16,24,17337,entorhinal cortex,True
+GSM6527382,Entorhinal cortex Male 12mo 9ID,Entorhinal cortex,Male,12.0,BulkSeq_ent_9,Entorhinal cortex,Male,12.0,7411.3125,-3563.2607421875,16,23,17009,entorhinal cortex,True
+GSM6527384,Hippocampus (posterior) Female 12mo 1ID,Hippocampus (posterior),Female,12.0,BulkSeq_hi2_1,Hippocampus (posterior),Female,12.0,7277.125,-4170.791748046875,16,24,16389,hippocampus (posterior),True
+GSM6527385,Hippocampus (posterior) Female 12mo 10ID,Hippocampus (posterior),Female,12.0,BulkSeq_hi2_10,Hippocampus (posterior),Female,12.0,7265.8125,-4750.53857421875,16,26,16370,hippocampus (posterior),True
+GSM6527386,Hippocampus (posterior) Male 26mo 11ID,Hippocampus (posterior),Male,26.0,BulkSeq_hi2_11,Hippocampus (posterior),Male,26.0,6735.3125,-3950.184326171875,16,19,15440,hippocampus (posterior),True
+GSM6527387,Hippocampus (posterior) Male 12mo 12ID,Hippocampus (posterior),Male,12.0,BulkSeq_hi2_12,Hippocampus (posterior),Male,12.0,7041.0625,-3919.911865234375,16,17,15552,hippocampus (posterior),True
+GSM6527388,Hippocampus (posterior) Female 12mo 13ID,Hippocampus (posterior),Female,12.0,BulkSeq_hi2_13,Hippocampus (posterior),Female,12.0,7179.625,-3193.67626953125,16,17,15924,hippocampus (posterior),True
+GSM6527389,Hippocampus (posterior) Male 26mo 14ID,Hippocampus (posterior),Male,26.0,BulkSeq_hi2_14,Hippocampus (posterior),Male,26.0,7114.9375,-3918.23681640625,16,19,15926,hippocampus (posterior),True
+GSM6527391,Hippocampus (posterior) Male 12mo 15ID,Hippocampus (posterior),Male,12.0,BulkSeq_hi2_15,Hippocampus (posterior),Male,12.0,6502.8125,-3451.300048828125,16,15,14758,hippocampus (posterior),True
+GSM6527392,Hippocampus (posterior) Male 21mo 16ID,Hippocampus (posterior),Male,21.0,BulkSeq_hi2_16,Hippocampus (posterior),Male,21.0,7909.5,-4461.388671875,16,27,17318,hippocampus (posterior),True
+GSM6527393,Hippocampus (posterior) Male 3mo 17ID,Hippocampus (posterior),Male,3.0,BulkSeq_hi2_17,Hippocampus (posterior),Male,3.0,7300.1875,-3994.29150390625,16,24,16436,hippocampus (posterior),True
+GSM6527394,Hippocampus (posterior) Male 15mo 18ID,Hippocampus (posterior),Male,15.0,BulkSeq_hi2_18,Hippocampus (posterior),Male,15.0,7220.625,-3885.25,16,20,16120,hippocampus (posterior),True
+GSM6527395,Hippocampus (posterior) Male 18mo 19ID,Hippocampus (posterior),Male,18.0,BulkSeq_hi2_19,Hippocampus (posterior),Male,18.0,7191.5,-3946.40478515625,16,21,16126,hippocampus (posterior),True
+GSM6527396,Hippocampus (posterior) Male 26mo 2ID,Hippocampus (posterior),Male,26.0,BulkSeq_hi2_2,Hippocampus (posterior),Male,26.0,7126.5,-4303.949951171875,16,20,15733,hippocampus (posterior),True
+GSM6527398,Hippocampus (posterior) Male 21mo 20ID,Hippocampus (posterior),Male,21.0,BulkSeq_hi2_20,Hippocampus (posterior),Male,21.0,7563.75,-4245.80419921875,16,23,16760,hippocampus (posterior),True
+GSM6527399,Hippocampus (posterior) Male 3mo 21ID,Hippocampus (posterior),Male,3.0,BulkSeq_hi2_21,Hippocampus (posterior),Male,3.0,7473.9375,-4688.199951171875,16,25,16627,hippocampus (posterior),True
+GSM6527400,Hippocampus (posterior) Male 15mo 22ID,Hippocampus (posterior),Male,15.0,BulkSeq_hi2_22,Hippocampus (posterior),Male,15.0,7118.8125,-3237.5,16,18,16124,hippocampus (posterior),True
+GSM6527401,Hippocampus (posterior) Male 18mo 23ID,Hippocampus (posterior),Male,18.0,BulkSeq_hi2_23,Hippocampus (posterior),Male,18.0,7217.9375,-3741.72216796875,16,18,16142,hippocampus (posterior),True
+GSM6527402,Hippocampus (posterior) Male 21mo 24ID,Hippocampus (posterior),Male,21.0,BulkSeq_hi2_24,Hippocampus (posterior),Male,21.0,7680.125,-4249.21728515625,16,23,16945,hippocampus (posterior),True
+GSM6527404,Hippocampus (posterior) Male 3mo 25ID,Hippocampus (posterior),Male,3.0,BulkSeq_hi2_25,Hippocampus (posterior),Male,3.0,6796.875,-3190.5,16,14,15185,hippocampus (posterior),True
+GSM6527405,Hippocampus (posterior) Male 15mo 26ID,Hippocampus (posterior),Male,15.0,BulkSeq_hi2_26,Hippocampus (posterior),Male,15.0,7304.9375,-4091.699951171875,16,20,16199,hippocampus (posterior),True
+GSM6527406,Hippocampus (posterior) Male 18mo 27ID,Hippocampus (posterior),Male,18.0,BulkSeq_hi2_27,Hippocampus (posterior),Male,18.0,7059.125,-4220.863525390625,16,22,15840,hippocampus (posterior),True
+GSM6527407,Hippocampus (posterior) Male 21mo 28ID,Hippocampus (posterior),Male,21.0,BulkSeq_hi2_28,Hippocampus (posterior),Male,21.0,6152.625,-2048.2001953125,16,10,14073,hippocampus (posterior),True
+GSM6527408,Hippocampus (posterior) Male 3mo 29ID,Hippocampus (posterior),Male,3.0,BulkSeq_hi2_29,Hippocampus (posterior),Male,3.0,7447.9375,-4455.666748046875,16,24,16565,hippocampus (posterior),True
+GSM6527410,Hippocampus (posterior) Male 12mo 3ID,Hippocampus (posterior),Male,12.0,BulkSeq_hi2_3,Hippocampus (posterior),Male,12.0,6911.5,-3602.5,16,17,15520,hippocampus (posterior),True
+GSM6527411,Hippocampus (posterior) Male 15mo 30ID,Hippocampus (posterior),Male,15.0,BulkSeq_hi2_30,Hippocampus (posterior),Male,15.0,6938.3125,-4487.45654296875,16,23,15604,hippocampus (posterior),True
+GSM6527412,Hippocampus (posterior) Male 18mo 31ID,Hippocampus (posterior),Male,18.0,BulkSeq_hi2_31,Hippocampus (posterior),Male,18.0,7357.75,-4338.95458984375,16,22,16427,hippocampus (posterior),True
+GSM6527413,Hippocampus (posterior) Male 21mo 32ID,Hippocampus (posterior),Male,21.0,BulkSeq_hi2_32,Hippocampus (posterior),Male,21.0,6325.375,-2856.22705078125,16,11,14306,hippocampus (posterior),True
+GSM6527414,Hippocampus (posterior) Male 3mo 33ID,Hippocampus (posterior),Male,3.0,BulkSeq_hi2_33,Hippocampus (posterior),Male,3.0,6798.3125,-3563.111328125,16,18,15353,hippocampus (posterior),True
+GSM6527416,Hippocampus (posterior) Male 15mo 34ID,Hippocampus (posterior),Male,15.0,BulkSeq_hi2_34,Hippocampus (posterior),Male,15.0,6791.1875,-4090.684326171875,16,19,15319,hippocampus (posterior),True
+GSM6527417,Hippocampus (posterior) Male 18mo 35ID,Hippocampus (posterior),Male,18.0,BulkSeq_hi2_35,Hippocampus (posterior),Male,18.0,6512.8125,-3080.9287109375,16,14,14814,hippocampus (posterior),True
+GSM6527418,Hippocampus (posterior) Male 21mo 36ID,Hippocampus (posterior),Male,21.0,BulkSeq_hi2_36,Hippocampus (posterior),Male,21.0,7463.375,-4576.648193359375,16,27,16684,hippocampus (posterior),True
+GSM6527419,Hippocampus (posterior) Female 3mo 37ID,Hippocampus (posterior),Female,3.0,BulkSeq_hi2_37,Hippocampus (posterior),Female,3.0,6814.5,-3824.794189453125,16,17,15300,hippocampus (posterior),True
+GSM6527420,Hippocampus (posterior) Female 15mo 38ID,Hippocampus (posterior),Female,15.0,BulkSeq_hi2_38,Hippocampus (posterior),Female,15.0,7200.0,-4043.9599609375,16,25,16149,hippocampus (posterior),True
+GSM6527421,Hippocampus (posterior) Female 18mo 39ID,Hippocampus (posterior),Female,18.0,BulkSeq_hi2_39,Hippocampus (posterior),Female,18.0,7723.875,-4453.91357421875,16,29,17196,hippocampus (posterior),True
+GSM6527423,Hippocampus (posterior) Female 12mo 4ID,Hippocampus (posterior),Female,12.0,BulkSeq_hi2_4,Hippocampus (posterior),Female,12.0,6615.75,-3306.066650390625,16,15,14789,hippocampus (posterior),True
+GSM6527424,Hippocampus (posterior) Female 21mo 40ID,Hippocampus (posterior),Female,21.0,BulkSeq_hi2_40,Hippocampus (posterior),Female,21.0,7248.875,-4218.083251953125,16,24,16250,hippocampus (posterior),True
+GSM6527425,Hippocampus (posterior) Female 3mo 41ID,Hippocampus (posterior),Female,3.0,BulkSeq_hi2_41,Hippocampus (posterior),Female,3.0,6656.875,-3111.67626953125,16,17,15182,hippocampus (posterior),True
+GSM6527426,Hippocampus (posterior) Female 15mo 42ID,Hippocampus (posterior),Female,15.0,BulkSeq_hi2_42,Hippocampus (posterior),Female,15.0,6923.375,-3906.552734375,16,19,15550,hippocampus (posterior),True
+GSM6527427,Hippocampus (posterior) Female 18mo 43ID,Hippocampus (posterior),Female,18.0,BulkSeq_hi2_43,Hippocampus (posterior),Female,18.0,7385.125,-3804.5,16,20,16528,hippocampus (posterior),True
+GSM6527428,Hippocampus (posterior) Female 21mo 44ID,Hippocampus (posterior),Female,21.0,BulkSeq_hi2_44,Hippocampus (posterior),Female,21.0,7038.375,-3918.89990234375,16,20,15798,hippocampus (posterior),True
+GSM6527430,Hippocampus (posterior) Female 3mo 45ID,Hippocampus (posterior),Female,3.0,BulkSeq_hi2_45,Hippocampus (posterior),Female,3.0,7123.4375,-4099.571533203125,16,21,15961,hippocampus (posterior),True
+GSM6527431,Hippocampus (posterior) Female 15mo 46ID,Hippocampus (posterior),Female,15.0,BulkSeq_hi2_46,Hippocampus (posterior),Female,15.0,6686.9375,-4017.22216796875,16,18,15098,hippocampus (posterior),True
+GSM6527432,Hippocampus (posterior) Female 18mo 47ID,Hippocampus (posterior),Female,18.0,BulkSeq_hi2_47,Hippocampus (posterior),Female,18.0,7415.6875,-4413.4599609375,16,25,16576,hippocampus (posterior),True
+GSM6527433,Hippocampus (posterior) Female 3mo 49ID,Hippocampus (posterior),Female,3.0,BulkSeq_hi2_49,Hippocampus (posterior),Female,3.0,6841.75,-3321.5,16,17,15526,hippocampus (posterior),True
+GSM6527434,Hippocampus (posterior) Male 26mo 5ID,Hippocampus (posterior),Male,26.0,BulkSeq_hi2_5,Hippocampus (posterior),Male,26.0,6774.0625,-3679.447265625,16,19,15592,hippocampus (posterior),True
+GSM6527436,Hippocampus (posterior) Female 15mo 50ID,Hippocampus (posterior),Female,15.0,BulkSeq_hi2_50,Hippocampus (posterior),Female,15.0,6511.5625,-3900.333251953125,16,18,14846,hippocampus (posterior),True
+GSM6527437,Hippocampus (posterior) Female 18mo 51ID,Hippocampus (posterior),Female,18.0,BulkSeq_hi2_51,Hippocampus (posterior),Female,18.0,6484.125,-2542.25,16,12,14923,hippocampus (posterior),True
+GSM6527438,Hippocampus (posterior) Female 21mo 52ID,Hippocampus (posterior),Female,21.0,BulkSeq_hi2_52,Hippocampus (posterior),Female,21.0,7213.75,-4456.4091796875,16,22,16082,hippocampus (posterior),True
+GSM6527439,Hippocampus (posterior) Female 3mo 53ID,Hippocampus (posterior),Female,3.0,BulkSeq_hi2_53,Hippocampus (posterior),Female,3.0,7347.25,-4409.39990234375,16,25,16507,hippocampus (posterior),True
+GSM6527440,Hippocampus (posterior) Female 15mo 54ID,Hippocampus (posterior),Female,15.0,BulkSeq_hi2_54,Hippocampus (posterior),Female,15.0,7054.5,-3969.21435546875,16,21,15904,hippocampus (posterior),True
+GSM6527442,Hippocampus (posterior) Female 18mo 55ID,Hippocampus (posterior),Female,18.0,BulkSeq_hi2_55,Hippocampus (posterior),Female,18.0,7151.3125,-3524.681640625,16,22,16335,hippocampus (posterior),True
+GSM6527443,Hippocampus (posterior) Female 21mo 56ID,Hippocampus (posterior),Female,21.0,BulkSeq_hi2_56,Hippocampus (posterior),Female,21.0,7011.4375,-3923.842041015625,16,19,15711,hippocampus (posterior),True
+GSM6527444,Hippocampus (posterior) Male 28mo 57ID,Hippocampus (posterior),Male,28.0,BulkSeq_hi2_57,Hippocampus (posterior),Male,28.0,7132.9375,-3698.9091796875,16,22,16027,hippocampus (posterior),True
+GSM6527445,Hippocampus (posterior) Male 28mo 58ID,Hippocampus (posterior),Male,28.0,BulkSeq_hi2_58,Hippocampus (posterior),Male,28.0,6923.5,-4062.78955078125,16,19,15517,hippocampus (posterior),True
+GSM6527446,Hippocampus (posterior) Male 28mo 59ID,Hippocampus (posterior),Male,28.0,BulkSeq_hi2_59,Hippocampus (posterior),Male,28.0,7727.875,-3868.375,16,24,17363,hippocampus (posterior),True
+GSM6527448,Hippocampus (posterior) Male 12mo 6ID,Hippocampus (posterior),Male,12.0,BulkSeq_hi2_6,Hippocampus (posterior),Male,12.0,7137.5625,-3841.26318359375,16,19,15857,hippocampus (posterior),True
+GSM6527449,Hippocampus (posterior) Female 12mo 7ID,Hippocampus (posterior),Female,12.0,BulkSeq_hi2_7,Hippocampus (posterior),Female,12.0,6305.6875,-3308.423095703125,16,13,14330,hippocampus (posterior),True
+GSM6527450,Hippocampus (posterior) Male 26mo 8ID,Hippocampus (posterior),Male,26.0,BulkSeq_hi2_8,Hippocampus (posterior),Male,26.0,7224.0625,-4672.6923828125,16,26,16149,hippocampus (posterior),True
+GSM6527451,Hippocampus (posterior) Male 12mo 9ID,Hippocampus (posterior),Male,12.0,BulkSeq_hi2_9,Hippocampus (posterior),Male,12.0,6435.375,-2869.28564453125,16,14,14708,hippocampus (posterior),True
+GSM6527452,Hippocampus (anterior) Female 12mo 1ID,Hippocampus (anterior),Female,12.0,BulkSeq_hi_1,Hippocampus (anterior),Female,12.0,7510.75,-4622.333251953125,16,24,16586,hippocampus (anterior),True
+GSM6527453,Hippocampus (anterior) Female 12mo 10ID,Hippocampus (anterior),Female,12.0,BulkSeq_hi_10,Hippocampus (anterior),Female,12.0,6939.3125,-3498.35302734375,16,17,15661,hippocampus (anterior),True
+GSM6527455,Hippocampus (anterior) Male 26mo 11ID,Hippocampus (anterior),Male,26.0,BulkSeq_hi_11,Hippocampus (anterior),Male,26.0,7436.75,-4142.681884765625,16,22,16455,hippocampus (anterior),True
+GSM6527456,Hippocampus (anterior) Male 12mo 12ID,Hippocampus (anterior),Male,12.0,BulkSeq_hi_12,Hippocampus (anterior),Male,12.0,6097.25,-1870.41650390625,16,12,13921,hippocampus (anterior),True
+GSM6527457,Hippocampus (anterior) Female 12mo 13ID,Hippocampus (anterior),Female,12.0,BulkSeq_hi_13,Hippocampus (anterior),Female,12.0,6522.5625,-3327.571533203125,16,14,14539,hippocampus (anterior),True
+GSM6527458,Hippocampus (anterior) Male 26mo 14ID,Hippocampus (anterior),Male,26.0,BulkSeq_hi_14,Hippocampus (anterior),Male,26.0,6043.625,-3135.576904296875,16,13,13900,hippocampus (anterior),True
+GSM6527459,Hippocampus (anterior) Male 12mo 15ID,Hippocampus (anterior),Male,12.0,BulkSeq_hi_15,Hippocampus (anterior),Male,12.0,7398.75,-4434.5908203125,16,22,16314,hippocampus (anterior),True
+GSM6527460,Hippocampus (anterior) Male 21mo 16ID,Hippocampus (anterior),Male,21.0,BulkSeq_hi_16,Hippocampus (anterior),Male,21.0,7690.125,-4590.592529296875,16,27,17147,hippocampus (anterior),True
+GSM6527462,Hippocampus (anterior) Male 3mo 17ID,Hippocampus (anterior),Male,3.0,BulkSeq_hi_17,Hippocampus (anterior),Male,3.0,7916.875,-4507.46533203125,16,29,17658,hippocampus (anterior),True
+GSM6527463,Hippocampus (anterior) Male 15mo 18ID,Hippocampus (anterior),Male,15.0,BulkSeq_hi_18,Hippocampus (anterior),Male,15.0,8250.875,-4941.5908203125,16,33,18164,hippocampus (anterior),True
+GSM6527464,Hippocampus (anterior) Male 18mo 19ID,Hippocampus (anterior),Male,18.0,BulkSeq_hi_19,Hippocampus (anterior),Male,18.0,7572.0,-4513.333251953125,16,27,17027,hippocampus (anterior),True
+GSM6527465,Hippocampus (anterior) Male 26mo 2ID,Hippocampus (anterior),Male,26.0,BulkSeq_hi_2,Hippocampus (anterior),Male,26.0,7791.5625,-4205.46142578125,16,26,17004,hippocampus (anterior),True
+GSM6527466,Hippocampus (anterior) Male 21mo 20ID,Hippocampus (anterior),Male,21.0,BulkSeq_hi_20,Hippocampus (anterior),Male,21.0,7123.75,-2829.72216796875,16,18,15863,hippocampus (anterior),True
+GSM6527467,Hippocampus (anterior) Male 3mo 21ID,Hippocampus (anterior),Male,3.0,BulkSeq_hi_21,Hippocampus (anterior),Male,3.0,6647.5625,-2887.884765625,16,13,14842,hippocampus (anterior),True
+GSM6527469,Hippocampus (anterior) Male 15mo 22ID,Hippocampus (anterior),Male,15.0,BulkSeq_hi_22,Hippocampus (anterior),Male,15.0,6852.6875,-3828.9443359375,16,18,15329,hippocampus (anterior),True
+GSM6527470,Hippocampus (anterior) Male 18mo 23ID,Hippocampus (anterior),Male,18.0,BulkSeq_hi_23,Hippocampus (anterior),Male,18.0,6587.5625,-3602.0,16,17,15127,hippocampus (anterior),True
+GSM6527471,Hippocampus (anterior) Male 21mo 24ID,Hippocampus (anterior),Male,21.0,BulkSeq_hi_24,Hippocampus (anterior),Male,21.0,6685.8125,-3789.25,16,16,14908,hippocampus (anterior),True
+GSM6527472,Hippocampus (anterior) Male 3mo 25ID,Hippocampus (anterior),Male,3.0,BulkSeq_hi_25,Hippocampus (anterior),Male,3.0,7920.0625,-4468.60009765625,16,25,17557,hippocampus (anterior),True
+GSM6527473,Hippocampus (anterior) Male 15mo 26ID,Hippocampus (anterior),Male,15.0,BulkSeq_hi_26,Hippocampus (anterior),Male,15.0,6987.125,-2724.0,16,16,15620,hippocampus (anterior),True
+GSM6527475,Hippocampus (anterior) Male 18mo 27ID,Hippocampus (anterior),Male,18.0,BulkSeq_hi_27,Hippocampus (anterior),Male,18.0,8149.0625,-4667.4033203125,16,31,18092,hippocampus (anterior),True
+GSM6527476,Hippocampus (anterior) Male 21mo 28ID,Hippocampus (anterior),Male,21.0,BulkSeq_hi_28,Hippocampus (anterior),Male,21.0,6914.0625,-3174.72216796875,16,18,15590,hippocampus (anterior),True
+GSM6527477,Hippocampus (anterior) Male 3mo 29ID,Hippocampus (anterior),Male,3.0,BulkSeq_hi_29,Hippocampus (anterior),Male,3.0,6664.3125,-2708.3076171875,16,13,15053,hippocampus (anterior),True
+GSM6527478,Hippocampus (anterior) Male 15mo 30ID,Hippocampus (anterior),Male,15.0,BulkSeq_hi_30,Hippocampus (anterior),Male,15.0,6191.8125,-2575.4091796875,16,11,14208,hippocampus (anterior),True
+GSM6527479,Hippocampus (anterior) Male 18mo 31ID,Hippocampus (anterior),Male,18.0,BulkSeq_hi_31,Hippocampus (anterior),Male,18.0,7448.0,-3642.23681640625,16,19,16660,hippocampus (anterior),True
+GSM6527481,Hippocampus (anterior) Male 21mo 32ID,Hippocampus (anterior),Male,21.0,BulkSeq_hi_32,Hippocampus (anterior),Male,21.0,8014.75,-4610.77587890625,16,29,17814,hippocampus (anterior),True
+GSM6527482,Hippocampus (anterior) Male 3mo 33ID,Hippocampus (anterior),Male,3.0,BulkSeq_hi_33,Hippocampus (anterior),Male,3.0,8383.875,-4917.62109375,16,33,18472,hippocampus (anterior),True
+GSM6527483,Hippocampus (anterior) Male 15mo 34ID,Hippocampus (anterior),Male,15.0,BulkSeq_hi_34,Hippocampus (anterior),Male,15.0,7372.25,-4829.388916015625,16,27,16536,hippocampus (anterior),True
+GSM6527484,Hippocampus (anterior) Male 18mo 35ID,Hippocampus (anterior),Male,18.0,BulkSeq_hi_35,Hippocampus (anterior),Male,18.0,7830.5,-4769.0,16,30,17481,hippocampus (anterior),True
+GSM6527486,Hippocampus (anterior) Male 21mo 36ID,Hippocampus (anterior),Male,21.0,BulkSeq_hi_36,Hippocampus (anterior),Male,21.0,7034.3125,-3584.36865234375,16,19,15899,hippocampus (anterior),True
+GSM6527487,Hippocampus (anterior) Female 3mo 37ID,Hippocampus (anterior),Female,3.0,BulkSeq_hi_37,Hippocampus (anterior),Female,3.0,6234.0625,-2558.0908203125,16,11,14185,hippocampus (anterior),True
+GSM6527488,Hippocampus (anterior) Female 15mo 38ID,Hippocampus (anterior),Female,15.0,BulkSeq_hi_38,Hippocampus (anterior),Female,15.0,5997.3125,-3401.1923828125,16,13,13642,hippocampus (anterior),True
+GSM6527489,Hippocampus (anterior) Female 18mo 39ID,Hippocampus (anterior),Female,18.0,BulkSeq_hi_39,Hippocampus (anterior),Female,18.0,7194.4375,-4602.5,16,23,16012,hippocampus (anterior),True
+GSM6527490,Hippocampus (anterior) Female 12mo 4ID,Hippocampus (anterior),Female,12.0,BulkSeq_hi_4,Hippocampus (anterior),Female,12.0,6611.4375,-2882.033203125,16,15,14476,hippocampus (anterior),True
+GSM6527491,Hippocampus (anterior) Female 21mo 40ID,Hippocampus (anterior),Female,21.0,BulkSeq_hi_40,Hippocampus (anterior),Female,21.0,7796.875,-4030.0908203125,16,22,17267,hippocampus (anterior),True
+GSM6527493,Hippocampus (anterior) Female 3mo 41ID,Hippocampus (anterior),Female,3.0,BulkSeq_hi_41,Hippocampus (anterior),Female,3.0,6641.4375,-3095.73095703125,16,13,14834,hippocampus (anterior),True
+GSM6527494,Hippocampus (anterior) Female 18mo 43ID,Hippocampus (anterior),Female,18.0,BulkSeq_hi_43,Hippocampus (anterior),Female,18.0,7598.625,-4711.189697265625,16,29,17064,hippocampus (anterior),True
+GSM6527495,Hippocampus (anterior) Female 21mo 44ID,Hippocampus (anterior),Female,21.0,BulkSeq_hi_44,Hippocampus (anterior),Female,21.0,6614.8125,-3034.5,16,14,14940,hippocampus (anterior),True
+GSM6527496,Hippocampus (anterior) Female 3mo 45ID,Hippocampus (anterior),Female,3.0,BulkSeq_hi_45,Hippocampus (anterior),Female,3.0,6861.5,-3738.470703125,16,17,15441,hippocampus (anterior),True
+GSM6527497,Hippocampus (anterior) Female 15mo 46ID,Hippocampus (anterior),Female,15.0,BulkSeq_hi_46,Hippocampus (anterior),Female,15.0,7031.625,-3318.7939453125,16,17,15888,hippocampus (anterior),True
+GSM6527498,Hippocampus (anterior) Female 18mo 47ID,Hippocampus (anterior),Female,18.0,BulkSeq_hi_47,Hippocampus (anterior),Female,18.0,5971.875,-3398.666748046875,16,12,13946,hippocampus (anterior),True
+GSM6527500,Hippocampus (anterior) Female 21mo 48ID,Hippocampus (anterior),Female,21.0,BulkSeq_hi_48,Hippocampus (anterior),Female,21.0,6499.5625,-3532.875,16,16,14952,hippocampus (anterior),True
+GSM6527501,Hippocampus (anterior) Female 3mo 49ID,Hippocampus (anterior),Female,3.0,BulkSeq_hi_49,Hippocampus (anterior),Female,3.0,7887.9375,-4772.071533203125,16,28,17581,hippocampus (anterior),True
+GSM6527502,Hippocampus (anterior) Male 26mo 5ID,Hippocampus (anterior),Male,26.0,BulkSeq_hi_5,Hippocampus (anterior),Male,26.0,7204.1875,-2899.73681640625,16,19,16113,hippocampus (anterior),True
+GSM6527503,Hippocampus (anterior) Female 15mo 50ID,Hippocampus (anterior),Female,15.0,BulkSeq_hi_50,Hippocampus (anterior),Female,15.0,7344.1875,-4424.615478515625,16,26,16649,hippocampus (anterior),True
+GSM6527504,Hippocampus (anterior) Female 18mo 51ID,Hippocampus (anterior),Female,18.0,BulkSeq_hi_51,Hippocampus (anterior),Female,18.0,7256.125,-4346.478271484375,16,23,16327,hippocampus (anterior),True
+GSM6527505,Hippocampus (anterior) Female 21mo 52ID,Hippocampus (anterior),Female,21.0,BulkSeq_hi_52,Hippocampus (anterior),Female,21.0,7004.375,-3651.31591796875,16,19,15749,hippocampus (anterior),True
+GSM6527507,Hippocampus (anterior) Female 3mo 53ID,Hippocampus (anterior),Female,3.0,BulkSeq_hi_53,Hippocampus (anterior),Female,3.0,6809.375,-3552.125,16,16,15444,hippocampus (anterior),True
+GSM6527508,Hippocampus (anterior) Female 15mo 54ID,Hippocampus (anterior),Female,15.0,BulkSeq_hi_54,Hippocampus (anterior),Female,15.0,5920.6875,-3046.923095703125,16,13,13989,hippocampus (anterior),True
+GSM6527509,Hippocampus (anterior) Female 18mo 55ID,Hippocampus (anterior),Female,18.0,BulkSeq_hi_55,Hippocampus (anterior),Female,18.0,6370.8125,-2781.9228515625,16,13,14607,hippocampus (anterior),True
+GSM6527510,Hippocampus (anterior) Female 21mo 56ID,Hippocampus (anterior),Female,21.0,BulkSeq_hi_56,Hippocampus (anterior),Female,21.0,7740.1875,-4504.79638671875,16,27,17182,hippocampus (anterior),True
+GSM6527511,Hippocampus (anterior) Male 28mo 57ID,Hippocampus (anterior),Male,28.0,BulkSeq_hi_57,Hippocampus (anterior),Male,28.0,7677.5625,-4344.85205078125,16,27,17295,hippocampus (anterior),True
+GSM6527513,Hippocampus (anterior) Male 28mo 58ID,Hippocampus (anterior),Male,28.0,BulkSeq_hi_58,Hippocampus (anterior),Male,28.0,8065.9375,-4444.14306640625,16,28,17779,hippocampus (anterior),True
+GSM6527514,Hippocampus (anterior) Male 28mo 59ID,Hippocampus (anterior),Male,28.0,BulkSeq_hi_59,Hippocampus (anterior),Male,28.0,7518.375,-4800.758544921875,16,29,16887,hippocampus (anterior),True
+GSM6527515,Hippocampus (anterior) Male 12mo 6ID,Hippocampus (anterior),Male,12.0,BulkSeq_hi_6,Hippocampus (anterior),Male,12.0,6960.125,-3012.875,16,16,15442,hippocampus (anterior),True
+GSM6527516,Hippocampus (anterior) Female 12mo 7ID,Hippocampus (anterior),Female,12.0,BulkSeq_hi_7,Hippocampus (anterior),Female,12.0,7057.5,-3899.34228515625,16,19,16034,hippocampus (anterior),True
+GSM6527517,Hippocampus (anterior) Male 26mo 8ID,Hippocampus (anterior),Male,26.0,BulkSeq_hi_8,Hippocampus (anterior),Male,26.0,7057.1875,-3903.7001953125,16,20,16111,hippocampus (anterior),True
+GSM6527519,Hippocampus (anterior) Male 12mo 9ID,Hippocampus (anterior),Male,12.0,BulkSeq_hi_9,Hippocampus (anterior),Male,12.0,7261.6875,-3581.7939453125,16,17,16014,hippocampus (anterior),True
+GSM6527520,Hypothalamus Female 12mo 1ID,Hypothalamus,Female,12.0,BulkSeq_hy_1,Hypothalamus,Female,12.0,5835.25,-4032.66015625,16,25,17182,hypothalamus,False
+GSM6527521,Hypothalamus Female 12mo 10ID,Hypothalamus,Female,12.0,BulkSeq_hy_10,Hypothalamus,Female,12.0,6164.875,-3728.384765625,16,26,17175,hypothalamus,False
+GSM6527522,Hypothalamus Male 26mo 11ID,Hypothalamus,Male,26.0,BulkSeq_hy_11,Hypothalamus,Male,26.0,6268.3125,-4186.12060546875,16,29,17818,hypothalamus,False
+GSM6527523,Hypothalamus Male 12mo 12ID,Hypothalamus,Male,12.0,BulkSeq_hy_12,Hypothalamus,Male,12.0,6471.400390625,-3909.5771484375,15,26,16829,hypothalamus,False
+GSM6527524,Hypothalamus Male 26mo 14ID,Hypothalamus,Male,26.0,BulkSeq_hy_14,Hypothalamus,Male,26.0,6062.375,-4093.462890625,16,27,17270,hypothalamus,False
+GSM6527525,Hypothalamus Male 12mo 15ID,Hypothalamus,Male,12.0,BulkSeq_hy_15,Hypothalamus,Male,12.0,5551.2666015625,-1904.33349609375,15,12,14461,hypothalamus,False
+GSM6527527,Hypothalamus Male 21mo 16ID,Hypothalamus,Male,21.0,BulkSeq_hy_16,Hypothalamus,Male,21.0,5648.966796875,-3754.449951171875,15,20,15144,hypothalamus,False
+GSM6527528,Hypothalamus Male 3mo 17ID,Hypothalamus,Male,3.0,BulkSeq_hy_17,Hypothalamus,Male,3.0,5471.6875,-3648.4345703125,16,23,16493,hypothalamus,False
+GSM6527529,Hypothalamus Male 15mo 18ID,Hypothalamus,Male,15.0,BulkSeq_hy_18,Hypothalamus,Male,15.0,5759.5625,-4524.63330078125,16,30,17067,hypothalamus,False
+GSM6527530,Hypothalamus Male 18mo 19ID,Hypothalamus,Male,18.0,BulkSeq_hy_19,Hypothalamus,Male,18.0,5628.625,-3974.68505859375,16,27,16816,hypothalamus,False
+GSM6527531,Hypothalamus Male 26mo 2ID,Hypothalamus,Male,26.0,BulkSeq_hy_2,Hypothalamus,Male,26.0,5999.9375,-3832.83349609375,16,27,17252,hypothalamus,False
+GSM6527532,Hypothalamus Male 21mo 20ID,Hypothalamus,Male,21.0,BulkSeq_hy_20,Hypothalamus,Male,21.0,5436.400390625,-2446.9287109375,15,14,14817,hypothalamus,False
+GSM6527534,Hypothalamus Male 3mo 21ID,Hypothalamus,Male,3.0,BulkSeq_hy_21,Hypothalamus,Male,3.0,5531.5,-3415.86376953125,16,22,16129,hypothalamus,False
+GSM6527535,Hypothalamus Male 15mo 22ID,Hypothalamus,Male,15.0,BulkSeq_hy_22,Hypothalamus,Male,15.0,5273.25,-3696.22705078125,16,22,16221,hypothalamus,False
+GSM6527536,Hypothalamus Male 18mo 23ID,Hypothalamus,Male,18.0,BulkSeq_hy_23,Hypothalamus,Male,18.0,6779.1669921875,-3957.0,15,26,17034,hypothalamus,False
+GSM6527537,Hypothalamus Male 21mo 24ID,Hypothalamus,Male,21.0,BulkSeq_hy_24,Hypothalamus,Male,21.0,5544.375,-3154.6904296875,16,21,16474,hypothalamus,False
+GSM6527538,Hypothalamus Male 3mo 25ID,Hypothalamus,Male,3.0,BulkSeq_hy_25,Hypothalamus,Male,3.0,5354.9375,-3136.888671875,16,18,15573,hypothalamus,False
+GSM6527539,Hypothalamus Male 15mo 26ID,Hypothalamus,Male,15.0,BulkSeq_hy_26,Hypothalamus,Male,15.0,5597.625,-3666.58349609375,16,24,17048,hypothalamus,False
+GSM6527541,Hypothalamus Male 18mo 27ID,Hypothalamus,Male,18.0,BulkSeq_hy_27,Hypothalamus,Male,18.0,6101.8330078125,-3552.36376953125,15,22,15932,hypothalamus,False
+GSM6527542,Hypothalamus Male 21mo 28ID,Hypothalamus,Male,21.0,BulkSeq_hy_28,Hypothalamus,Male,21.0,5670.56640625,-3298.66650390625,15,18,15128,hypothalamus,False
+GSM6527543,Hypothalamus Male 12mo 3ID,Hypothalamus,Male,12.0,BulkSeq_hy_3,Hypothalamus,Male,12.0,5905.4375,-4250.77783203125,16,27,17081,hypothalamus,False
+GSM6527544,Hypothalamus Male 15mo 30ID,Hypothalamus,Male,15.0,BulkSeq_hy_30,Hypothalamus,Male,15.0,4603.1875,-2279.6923828125,16,13,14237,hypothalamus,False
+GSM6527545,Hypothalamus Male 18mo 31ID,Hypothalamus,Male,18.0,BulkSeq_hy_31,Hypothalamus,Male,18.0,5840.900390625,-3381.5,15,20,15308,hypothalamus,False
+GSM6527547,Hypothalamus Male 21mo 32ID,Hypothalamus,Male,21.0,BulkSeq_hy_32,Hypothalamus,Male,21.0,5509.93359375,-2951.388671875,15,18,15069,hypothalamus,False
+GSM6527548,Hypothalamus Male 3mo 33ID,Hypothalamus,Male,3.0,BulkSeq_hy_33,Hypothalamus,Male,3.0,6014.2998046875,-3923.363525390625,15,22,15586,hypothalamus,False
+GSM6527549,Hypothalamus Male 15mo 34ID,Hypothalamus,Male,15.0,BulkSeq_hy_34,Hypothalamus,Male,15.0,4927.93359375,-2230.75,15,12,13607,hypothalamus,False
+GSM6527550,Hypothalamus Male 18mo 35ID,Hypothalamus,Male,18.0,BulkSeq_hy_35,Hypothalamus,Male,18.0,5018.375,-2800.39990234375,16,15,15039,hypothalamus,False
+GSM6527551,Hypothalamus Male 21mo 36ID,Hypothalamus,Male,21.0,BulkSeq_hy_36,Hypothalamus,Male,21.0,5246.8125,-3460.09521484375,16,21,16177,hypothalamus,False
+GSM6527553,Hypothalamus Female 3mo 37ID,Hypothalamus,Female,3.0,BulkSeq_hy_37,Hypothalamus,Female,3.0,4921.5,-3379.0,16,18,15018,hypothalamus,False
+GSM6527554,Hypothalamus Female 15mo 38ID,Hypothalamus,Female,15.0,BulkSeq_hy_38,Hypothalamus,Female,15.0,5683.375,-4192.60693359375,16,28,16924,hypothalamus,False
+GSM6527555,Hypothalamus Female 18mo 39ID,Hypothalamus,Female,18.0,BulkSeq_hy_39,Hypothalamus,Female,18.0,5941.375,-3441.875,16,24,16905,hypothalamus,False
+GSM6527556,Hypothalamus Female 12mo 4ID,Hypothalamus,Female,12.0,BulkSeq_hy_4,Hypothalamus,Female,12.0,5771.6875,-3911.96142578125,16,26,16756,hypothalamus,False
+GSM6527557,Hypothalamus Female 21mo 40ID,Hypothalamus,Female,21.0,BulkSeq_hy_40,Hypothalamus,Female,21.0,5843.1875,-3748.76904296875,16,26,16972,hypothalamus,False
+GSM6527558,Hypothalamus Female 3mo 41ID,Hypothalamus,Female,3.0,BulkSeq_hy_41,Hypothalamus,Female,3.0,5254.375,-3215.7353515625,16,17,15076,hypothalamus,False
+GSM6527560,Hypothalamus Female 15mo 42ID,Hypothalamus,Female,15.0,BulkSeq_hy_42,Hypothalamus,Female,15.0,5899.4375,-3432.884765625,16,26,17415,hypothalamus,False
+GSM6527561,Hypothalamus Female 18mo 43ID,Hypothalamus,Female,18.0,BulkSeq_hy_43,Hypothalamus,Female,18.0,5548.75,-3434.26171875,16,21,16162,hypothalamus,False
+GSM6527562,Hypothalamus Female 21mo 44ID,Hypothalamus,Female,21.0,BulkSeq_hy_44,Hypothalamus,Female,21.0,5267.6875,-3728.125,16,24,16206,hypothalamus,False
+GSM6527563,Hypothalamus Female 3mo 45ID,Hypothalamus,Female,3.0,BulkSeq_hy_45,Hypothalamus,Female,3.0,5532.875,-2781.0,16,18,15894,hypothalamus,False
+GSM6527564,Hypothalamus Female 15mo 46ID,Hypothalamus,Female,15.0,BulkSeq_hy_46,Hypothalamus,Female,15.0,5933.25,-4270.70361328125,16,27,17251,hypothalamus,False
+GSM6527565,Hypothalamus Female 18mo 47ID,Hypothalamus,Female,18.0,BulkSeq_hy_47,Hypothalamus,Female,18.0,5416.25,-3260.4091796875,16,22,16024,hypothalamus,False
+GSM6527567,Hypothalamus Female 21mo 48ID,Hypothalamus,Female,21.0,BulkSeq_hy_48,Hypothalamus,Female,21.0,5180.9375,-2951.0263671875,16,19,16024,hypothalamus,False
+GSM6527568,Hypothalamus Female 3mo 49ID,Hypothalamus,Female,3.0,BulkSeq_hy_49,Hypothalamus,Female,3.0,4890.125,-2247.0712890625,16,14,14705,hypothalamus,False
+GSM6527569,Hypothalamus Female 15mo 50ID,Hypothalamus,Female,15.0,BulkSeq_hy_50,Hypothalamus,Female,15.0,5183.8125,-2301.41162109375,16,17,15849,hypothalamus,False
+GSM6527570,Hypothalamus Female 18mo 51ID,Hypothalamus,Female,18.0,BulkSeq_hy_51,Hypothalamus,Female,18.0,4920.3125,-2070.0,16,14,14068,hypothalamus,False
+GSM6527571,Hypothalamus Female 21mo 52ID,Hypothalamus,Female,21.0,BulkSeq_hy_52,Hypothalamus,Female,21.0,5868.75,-3964.111328125,16,27,17489,hypothalamus,False
+GSM6527572,Hypothalamus Female 3mo 53ID,Hypothalamus,Female,3.0,BulkSeq_hy_53,Hypothalamus,Female,3.0,5852.8125,-3118.0,16,20,16517,hypothalamus,False
+GSM6527574,Hypothalamus Female 15mo 54ID,Hypothalamus,Female,15.0,BulkSeq_hy_54,Hypothalamus,Female,15.0,6819.033203125,-4037.68505859375,15,27,17366,hypothalamus,False
+GSM6527575,Hypothalamus Female 18mo 55ID,Hypothalamus,Female,18.0,BulkSeq_hy_55,Hypothalamus,Female,18.0,5689.875,-3524.45849609375,16,24,16125,hypothalamus,False
+GSM6527576,Hypothalamus Female 21mo 56ID,Hypothalamus,Female,21.0,BulkSeq_hy_56,Hypothalamus,Female,21.0,5694.56640625,-3642.85009765625,15,20,15364,hypothalamus,False
+GSM6527577,Hypothalamus Male 28mo 57ID,Hypothalamus,Male,28.0,BulkSeq_hy_57,Hypothalamus,Male,28.0,5585.0,-3953.8798828125,16,25,16871,hypothalamus,False
+GSM6527578,Hypothalamus Male 28mo 58ID,Hypothalamus,Male,28.0,BulkSeq_hy_58,Hypothalamus,Male,28.0,5300.75,-3554.77294921875,16,22,16247,hypothalamus,False
+GSM6527580,Hypothalamus Male 12mo 6ID,Hypothalamus,Male,12.0,BulkSeq_hy_6,Hypothalamus,Male,12.0,6454.1875,-4678.0,16,36,18290,hypothalamus,False
+GSM6527581,Hypothalamus Female 12mo 7ID,Hypothalamus,Female,12.0,BulkSeq_hy_7,Hypothalamus,Female,12.0,5733.25,-4085.65380859375,16,26,16526,hypothalamus,False
+GSM6527582,Hypothalamus Male 26mo 8ID,Hypothalamus,Male,26.0,BulkSeq_hy_8,Hypothalamus,Male,26.0,6621.7333984375,-3707.45849609375,15,24,16797,hypothalamus,False
+GSM6527583,Hypothalamus Male 12mo 9ID,Hypothalamus,Male,12.0,BulkSeq_hy_9,Hypothalamus,Male,12.0,5103.5625,-3557.368408203125,16,19,15279,hypothalamus,False
+GSM6527584,Medulla Female 12mo 1ID,Medulla,Female,12.0,BulkSeq_med_1,Medulla,Female,12.0,4659.3125,-3162.2001953125,16,20,15263,medulla,False
+GSM6527586,Medulla Female 12mo 10ID,Medulla,Female,12.0,BulkSeq_med_10,Medulla,Female,12.0,4825.625,-1723.32373046875,16,17,15608,medulla,False
+GSM6527587,Medulla Male 26mo 11ID,Medulla,Male,26.0,BulkSeq_med_11,Medulla,Male,26.0,4826.8125,-3111.91650390625,16,24,16654,medulla,False
+GSM6527588,Medulla Male 12mo 12ID,Medulla,Male,12.0,BulkSeq_med_12,Medulla,Male,12.0,4738.6875,-2906.318359375,16,22,16377,medulla,False
+GSM6527589,Medulla Female 12mo 13ID,Medulla,Female,12.0,BulkSeq_med_13,Medulla,Female,12.0,4523.1875,-2800.10546875,16,19,15443,medulla,False
+GSM6527590,Medulla Male 26mo 14ID,Medulla,Male,26.0,BulkSeq_med_14,Medulla,Male,26.0,3909.4375,-2518.029296875,16,17,15390,medulla,False
+GSM6527592,Medulla Male 12mo 15ID,Medulla,Male,12.0,BulkSeq_med_15,Medulla,Male,12.0,4639.125,-2319.4736328125,16,19,15805,medulla,False
+GSM6527593,Medulla Male 21mo 16ID,Medulla,Male,21.0,BulkSeq_med_16,Medulla,Male,21.0,3493.5,-1291.6923828125,16,13,14371,medulla,False
+GSM6527594,Medulla Male 3mo 17ID,Medulla,Male,3.0,BulkSeq_med_17,Medulla,Male,3.0,4979.8125,-3159.2998046875,16,20,15780,medulla,False
+GSM6527595,Medulla Male 15mo 18ID,Medulla,Male,15.0,BulkSeq_med_18,Medulla,Male,15.0,4056.875,-2734.13134765625,16,19,15800,medulla,False
+GSM6527596,Medulla Male 18mo 19ID,Medulla,Male,18.0,BulkSeq_med_19,Medulla,Male,18.0,4063.6875,-2300.447265625,16,19,15452,medulla,False
+GSM6527597,Medulla Male 26mo 2ID,Medulla,Male,26.0,BulkSeq_med_2,Medulla,Male,26.0,4510.375,-2683.447265625,16,19,15794,medulla,False
+GSM6527599,Medulla Male 21mo 20ID,Medulla,Male,21.0,BulkSeq_med_20,Medulla,Male,21.0,4441.75,-2667.09521484375,16,21,16493,medulla,False
+GSM6527600,Medulla Male 3mo 21ID,Medulla,Male,3.0,BulkSeq_med_21,Medulla,Male,3.0,3529.875,-1728.14306640625,16,14,13667,medulla,False
+GSM6527601,Medulla Male 15mo 22ID,Medulla,Male,15.0,BulkSeq_med_22,Medulla,Male,15.0,3907.0,-2628.0556640625,16,18,15613,medulla,False
+GSM6527602,Medulla Male 18mo 23ID,Medulla,Male,18.0,BulkSeq_med_23,Medulla,Male,18.0,4296.3125,-2401.5556640625,16,18,15365,medulla,False
+GSM6527603,Medulla Male 21mo 24ID,Medulla,Male,21.0,BulkSeq_med_24,Medulla,Male,21.0,3899.625,-2660.85009765625,16,20,16082,medulla,False
+GSM6527604,Medulla Male 3mo 25ID,Medulla,Male,3.0,BulkSeq_med_25,Medulla,Male,3.0,4174.25,-1497.43310546875,16,15,15708,medulla,False
+GSM6527606,Medulla Male 15mo 26ID,Medulla,Male,15.0,BulkSeq_med_26,Medulla,Male,15.0,5280.0625,-3119.0478515625,16,21,16241,medulla,False
+GSM6527607,Medulla Male 18mo 27ID,Medulla,Male,18.0,BulkSeq_med_27,Medulla,Male,18.0,4483.125,-2947.64990234375,16,20,16164,medulla,False
+GSM6527608,Medulla Male 21mo 28ID,Medulla,Male,21.0,BulkSeq_med_28,Medulla,Male,21.0,3296.3125,-2264.83349609375,16,15,14432,medulla,False
+GSM6527609,Medulla Male 3mo 29ID,Medulla,Male,3.0,BulkSeq_med_29,Medulla,Male,3.0,4093.875,-2475.68408203125,16,19,16103,medulla,False
+GSM6527610,Medulla Male 12mo 3ID,Medulla,Male,12.0,BulkSeq_med_3,Medulla,Male,12.0,4985.0,-3178.318359375,16,22,16474,medulla,False
+GSM6527611,Medulla Male 15mo 30ID,Medulla,Male,15.0,BulkSeq_med_30,Medulla,Male,15.0,3449.6875,-921.16650390625,16,12,14205,medulla,False
+GSM6527613,Medulla Male 18mo 31ID,Medulla,Male,18.0,BulkSeq_med_31,Medulla,Male,18.0,4144.75,-3406.0,16,22,15519,medulla,False
+GSM6527614,Medulla Male 21mo 32ID,Medulla,Male,21.0,BulkSeq_med_32,Medulla,Male,21.0,3987.6875,-3277.5712890625,16,21,15873,medulla,False
+GSM6527615,Medulla Male 3mo 33ID,Medulla,Male,3.0,BulkSeq_med_33,Medulla,Male,3.0,5203.625,-3302.5654296875,16,23,16889,medulla,False
+GSM6527616,Medulla Male 15mo 34ID,Medulla,Male,15.0,BulkSeq_med_34,Medulla,Male,15.0,4047.75,-2521.39453125,16,19,15550,medulla,False
+GSM6527617,Medulla Male 18mo 35ID,Medulla,Male,18.0,BulkSeq_med_35,Medulla,Male,18.0,4126.6875,-3250.7392578125,16,23,16349,medulla,False
+GSM6527619,Medulla Male 21mo 36ID,Medulla,Male,21.0,BulkSeq_med_36,Medulla,Male,21.0,3708.125,-2597.4208984375,16,19,15203,medulla,False
+GSM6527620,Medulla Female 3mo 37ID,Medulla,Female,3.0,BulkSeq_med_37,Medulla,Female,3.0,4235.6875,-1540.3076171875,16,13,14555,medulla,False
+GSM6527621,Medulla Female 15mo 38ID,Medulla,Female,15.0,BulkSeq_med_38,Medulla,Female,15.0,4486.3125,-3169.21435546875,16,21,15950,medulla,False
+GSM6527622,Medulla Female 18mo 39ID,Medulla,Female,18.0,BulkSeq_med_39,Medulla,Female,18.0,4206.375,-2266.10546875,16,19,16165,medulla,False
+GSM6527623,Medulla Female 21mo 40ID,Medulla,Female,21.0,BulkSeq_med_40,Medulla,Female,21.0,4830.125,-3557.673828125,16,23,16282,medulla,False
+GSM6527625,Medulla Female 3mo 41ID,Medulla,Female,3.0,BulkSeq_med_41,Medulla,Female,3.0,4514.0625,-2459.7646484375,16,17,15479,medulla,False
+GSM6527626,Medulla Female 15mo 42ID,Medulla,Female,15.0,BulkSeq_med_42,Medulla,Female,15.0,4683.0625,-2198.9375,16,16,15401,medulla,False
+GSM6527627,Medulla Female 18mo 43ID,Medulla,Female,18.0,BulkSeq_med_43,Medulla,Female,18.0,3740.5625,-1594.5,16,13,13892,medulla,False
+GSM6527628,Medulla Female 21mo 44ID,Medulla,Female,21.0,BulkSeq_med_44,Medulla,Female,21.0,4138.25,-3056.1904296875,16,21,16211,medulla,False
+GSM6527629,Medulla Female 3mo 45ID,Medulla,Female,3.0,BulkSeq_med_45,Medulla,Female,3.0,4237.25,-3001.25,16,20,15819,medulla,False
+GSM6527631,Medulla Female 15mo 46ID,Medulla,Female,15.0,BulkSeq_med_46,Medulla,Female,15.0,3835.25,-2841.10009765625,16,20,15721,medulla,False
+GSM6527632,Medulla Female 18mo 47ID,Medulla,Female,18.0,BulkSeq_med_47,Medulla,Female,18.0,4627.125,-2674.388671875,16,18,15792,medulla,False
+GSM6527633,Medulla Female 21mo 48ID,Medulla,Female,21.0,BulkSeq_med_48,Medulla,Female,21.0,3956.0625,-3601.45458984375,16,22,16069,medulla,False
+GSM6527634,Medulla Female 3mo 49ID,Medulla,Female,3.0,BulkSeq_med_49,Medulla,Female,3.0,4176.25,-3349.72705078125,16,22,15994,medulla,False
+GSM6527635,Medulla Male 26mo 5ID,Medulla,Male,26.0,BulkSeq_med_5,Medulla,Male,26.0,4296.0,-2709.0498046875,16,20,16129,medulla,False
+GSM6527636,Medulla Female 15mo 50ID,Medulla,Female,15.0,BulkSeq_med_50,Medulla,Female,15.0,3603.1875,-3000.0791015625,16,19,15050,medulla,False
+GSM6527638,Medulla Female 18mo 51ID,Medulla,Female,18.0,BulkSeq_med_51,Medulla,Female,18.0,4253.8125,-2575.947265625,16,19,15997,medulla,False
+GSM6527639,Medulla Female 21mo 52ID,Medulla,Female,21.0,BulkSeq_med_52,Medulla,Female,21.0,3844.375,-2937.39990234375,16,20,15893,medulla,False
+GSM6527640,Medulla Female 3mo 53ID,Medulla,Female,3.0,BulkSeq_med_53,Medulla,Female,3.0,4125.125,-2665.14990234375,16,20,16007,medulla,False
+GSM6527641,Medulla Female 15mo 54ID,Medulla,Female,15.0,BulkSeq_med_54,Medulla,Female,15.0,4495.875,-3634.45849609375,16,24,16205,medulla,False
+GSM6527642,Medulla Female 18mo 55ID,Medulla,Female,18.0,BulkSeq_med_55,Medulla,Female,18.0,3998.75,-2963.7001953125,16,20,15811,medulla,False
+GSM6527643,Medulla Female 21mo 56ID,Medulla,Female,21.0,BulkSeq_med_56,Medulla,Female,21.0,3910.5625,-2954.5,16,20,15785,medulla,False
+GSM6527645,Medulla Male 28mo 57ID,Medulla,Male,28.0,BulkSeq_med_57,Medulla,Male,28.0,3526.125,-2749.0,16,18,15297,medulla,False
+GSM6527646,Medulla Male 28mo 58ID,Medulla,Male,28.0,BulkSeq_med_58,Medulla,Male,28.0,4029.625,-2120.0,16,17,15979,medulla,False
+GSM6527647,Medulla Male 28mo 59ID,Medulla,Male,28.0,BulkSeq_med_59,Medulla,Male,28.0,3543.875,-2010.83349609375,16,15,15194,medulla,False
+GSM6527648,Medulla Male 12mo 6ID,Medulla,Male,12.0,BulkSeq_med_6,Medulla,Male,12.0,5168.875,-2852.0,16,19,15869,medulla,False
+GSM6527649,Medulla Female 12mo 7ID,Medulla,Female,12.0,BulkSeq_med_7,Medulla,Female,12.0,4483.0625,-2596.75,16,20,16095,medulla,False
+GSM6527650,Medulla Male 26mo 8ID,Medulla,Male,26.0,BulkSeq_med_8,Medulla,Male,26.0,4890.0625,-3171.0712890625,16,21,16142,medulla,False
+GSM6527652,Medulla Male 12mo 9ID,Medulla,Male,12.0,BulkSeq_med_9,Medulla,Male,12.0,4805.5625,-2473.33349609375,16,18,16098,medulla,False
+GSM6527653,Olfactory bulb Female 12mo 1ID,Olfactory bulb,Female,12.0,BulkSeq_olf_1,Olfactory bulb,Female,12.0,7089.25,-3012.375,16,24,16947,olfactory bulb,False
+GSM6527654,Olfactory bulb Female 12mo 10ID,Olfactory bulb,Female,12.0,BulkSeq_olf_10,Olfactory bulb,Female,12.0,6593.0625,-3824.0,16,20,15615,olfactory bulb,False
+GSM6527655,Olfactory bulb Male 26mo 11ID,Olfactory bulb,Male,26.0,BulkSeq_olf_11,Olfactory bulb,Male,26.0,6877.9375,-3064.60009765625,16,20,16459,olfactory bulb,False
+GSM6527656,Olfactory bulb Male 12mo 12ID,Olfactory bulb,Male,12.0,BulkSeq_olf_12,Olfactory bulb,Male,12.0,6607.5625,-3531.65771484375,16,19,15790,olfactory bulb,False
+GSM6527658,Olfactory bulb Female 12mo 13ID,Olfactory bulb,Female,12.0,BulkSeq_olf_13,Olfactory bulb,Female,12.0,5820.625,-2958.375,16,16,14414,olfactory bulb,False
+GSM6527659,Olfactory bulb Male 26mo 14ID,Olfactory bulb,Male,26.0,BulkSeq_olf_14,Olfactory bulb,Male,26.0,6628.6875,-3316.7998046875,16,20,15982,olfactory bulb,False
+GSM6527660,Olfactory bulb Male 12mo 15ID,Olfactory bulb,Male,12.0,BulkSeq_olf_15,Olfactory bulb,Male,12.0,6745.125,-3690.2001953125,16,20,16098,olfactory bulb,False
+GSM6527661,Olfactory bulb Male 21mo 16ID,Olfactory bulb,Male,21.0,BulkSeq_olf_16,Olfactory bulb,Male,21.0,6819.5,-3533.5498046875,16,20,15842,olfactory bulb,False
+GSM6527662,Olfactory bulb Male 3mo 17ID,Olfactory bulb,Male,3.0,BulkSeq_olf_17,Olfactory bulb,Male,3.0,6451.9375,-3675.684326171875,16,19,15373,olfactory bulb,False
+GSM6527664,Olfactory bulb Male 15mo 18ID,Olfactory bulb,Male,15.0,BulkSeq_olf_18,Olfactory bulb,Male,15.0,6383.625,-3579.2001953125,16,20,15512,olfactory bulb,False
+GSM6527665,Olfactory bulb Male 18mo 19ID,Olfactory bulb,Male,18.0,BulkSeq_olf_19,Olfactory bulb,Male,18.0,6553.1875,-3643.83349609375,16,21,15760,olfactory bulb,False
+GSM6527666,Olfactory bulb Male 26mo 2ID,Olfactory bulb,Male,26.0,BulkSeq_olf_2,Olfactory bulb,Male,26.0,6139.6875,-3008.466796875,16,15,14905,olfactory bulb,False
+GSM6527667,Olfactory bulb Male 21mo 20ID,Olfactory bulb,Male,21.0,BulkSeq_olf_20,Olfactory bulb,Male,21.0,5177.4375,-2713.75,16,12,13286,olfactory bulb,False
+GSM6527668,Olfactory bulb Male 3mo 21ID,Olfactory bulb,Male,3.0,BulkSeq_olf_21,Olfactory bulb,Male,3.0,6436.9375,-3712.10009765625,16,20,15619,olfactory bulb,False
+GSM6527670,Olfactory bulb Male 15mo 22ID,Olfactory bulb,Male,15.0,BulkSeq_olf_22,Olfactory bulb,Male,15.0,6669.0625,-3089.0791015625,16,19,15982,olfactory bulb,False
+GSM6527671,Olfactory bulb Male 18mo 23ID,Olfactory bulb,Male,18.0,BulkSeq_olf_23,Olfactory bulb,Male,18.0,6934.6875,-3365.89990234375,16,20,16538,olfactory bulb,False
+GSM6527672,Olfactory bulb Male 21mo 24ID,Olfactory bulb,Male,21.0,BulkSeq_olf_24,Olfactory bulb,Male,21.0,6559.875,-3758.33349609375,16,21,15779,olfactory bulb,False
+GSM6527673,Olfactory bulb Male 3mo 25ID,Olfactory bulb,Male,3.0,BulkSeq_olf_25,Olfactory bulb,Male,3.0,6420.1875,-3573.323486328125,16,17,15056,olfactory bulb,False
+GSM6527674,Olfactory bulb Male 15mo 26ID,Olfactory bulb,Male,15.0,BulkSeq_olf_26,Olfactory bulb,Male,15.0,6041.5625,-3322.75,16,16,14303,olfactory bulb,False
+GSM6527675,Olfactory bulb Male 18mo 27ID,Olfactory bulb,Male,18.0,BulkSeq_olf_27,Olfactory bulb,Male,18.0,6733.75,-3617.0712890625,16,21,15920,olfactory bulb,False
+GSM6527677,Olfactory bulb Male 21mo 28ID,Olfactory bulb,Male,21.0,BulkSeq_olf_28,Olfactory bulb,Male,21.0,6583.0625,-3610.76318359375,16,19,15738,olfactory bulb,False
+GSM6527678,Olfactory bulb Male 3mo 29ID,Olfactory bulb,Male,3.0,BulkSeq_olf_29,Olfactory bulb,Male,3.0,6814.25,-4304.419921875,16,25,16252,olfactory bulb,False
+GSM6527679,Olfactory bulb Male 12mo 3ID,Olfactory bulb,Male,12.0,BulkSeq_olf_3,Olfactory bulb,Male,12.0,6509.6875,-3645.9501953125,16,20,15658,olfactory bulb,False
+GSM6527680,Olfactory bulb Male 15mo 30ID,Olfactory bulb,Male,15.0,BulkSeq_olf_30,Olfactory bulb,Male,15.0,6666.625,-3472.947265625,16,19,15947,olfactory bulb,False
+GSM6527681,Olfactory bulb Male 18mo 31ID,Olfactory bulb,Male,18.0,BulkSeq_olf_31,Olfactory bulb,Male,18.0,6692.375,-3491.0498046875,16,20,16054,olfactory bulb,False
+GSM6527682,Olfactory bulb Male 3mo 33ID,Olfactory bulb,Male,3.0,BulkSeq_olf_33,Olfactory bulb,Male,3.0,6493.625,-4328.181884765625,16,22,15533,olfactory bulb,False
+GSM6527683,Olfactory bulb Male 15mo 34ID,Olfactory bulb,Male,15.0,BulkSeq_olf_34,Olfactory bulb,Male,15.0,6218.375,-3371.83349609375,16,18,15069,olfactory bulb,False
+GSM6527685,Olfactory bulb Male 18mo 35ID,Olfactory bulb,Male,18.0,BulkSeq_olf_35,Olfactory bulb,Male,18.0,6924.0625,-3588.63623046875,16,22,16460,olfactory bulb,False
+GSM6527686,Olfactory bulb Male 21mo 36ID,Olfactory bulb,Male,21.0,BulkSeq_olf_36,Olfactory bulb,Male,21.0,6242.125,-3781.868408203125,16,19,15180,olfactory bulb,False
+GSM6527687,Olfactory bulb Female 3mo 37ID,Olfactory bulb,Female,3.0,BulkSeq_olf_37,Olfactory bulb,Female,3.0,6052.3125,-3670.25,16,16,14634,olfactory bulb,False
+GSM6527688,Olfactory bulb Female 15mo 38ID,Olfactory bulb,Female,15.0,BulkSeq_olf_38,Olfactory bulb,Female,15.0,6852.75,-4273.4443359375,16,27,16315,olfactory bulb,False
+GSM6527689,Olfactory bulb Female 18mo 39ID,Olfactory bulb,Female,18.0,BulkSeq_olf_39,Olfactory bulb,Female,18.0,6762.375,-4168.326171875,16,23,16124,olfactory bulb,False
+GSM6527690,Olfactory bulb Female 12mo 4ID,Olfactory bulb,Female,12.0,BulkSeq_olf_4,Olfactory bulb,Female,12.0,6766.9375,-3567.83349609375,16,21,16066,olfactory bulb,False
+GSM6527692,Olfactory bulb Female 21mo 40ID,Olfactory bulb,Female,21.0,BulkSeq_olf_40,Olfactory bulb,Female,21.0,6563.4375,-3510.5,16,20,15776,olfactory bulb,False
+GSM6527693,Olfactory bulb Female 3mo 41ID,Olfactory bulb,Female,3.0,BulkSeq_olf_41,Olfactory bulb,Female,3.0,6778.1875,-3674.86376953125,16,22,16186,olfactory bulb,False
+GSM6527694,Olfactory bulb Female 15mo 42ID,Olfactory bulb,Female,15.0,BulkSeq_olf_42,Olfactory bulb,Female,15.0,6925.125,-3317.0,16,20,16479,olfactory bulb,False
+GSM6527695,Olfactory bulb Female 18mo 43ID,Olfactory bulb,Female,18.0,BulkSeq_olf_43,Olfactory bulb,Female,18.0,5635.125,-2309.3076171875,16,13,13843,olfactory bulb,False
+GSM6527696,Olfactory bulb Female 21mo 44ID,Olfactory bulb,Female,21.0,BulkSeq_olf_44,Olfactory bulb,Female,21.0,5823.5,-2664.615234375,16,13,13985,olfactory bulb,False
+GSM6527698,Olfactory bulb Female 3mo 45ID,Olfactory bulb,Female,3.0,BulkSeq_olf_45,Olfactory bulb,Female,3.0,6617.875,-3606.66650390625,16,21,15685,olfactory bulb,False
+GSM6527699,Olfactory bulb Female 15mo 46ID,Olfactory bulb,Female,15.0,BulkSeq_olf_46,Olfactory bulb,Female,15.0,6645.0625,-3794.619140625,16,21,15855,olfactory bulb,False
+GSM6527700,Olfactory bulb Female 18mo 47ID,Olfactory bulb,Female,18.0,BulkSeq_olf_47,Olfactory bulb,Female,18.0,7128.6875,-3353.4130859375,16,23,16926,olfactory bulb,False
+GSM6527701,Olfactory bulb Female 21mo 48ID,Olfactory bulb,Female,21.0,BulkSeq_olf_48,Olfactory bulb,Female,21.0,6240.4375,-3023.2998046875,16,15,15150,olfactory bulb,False
+GSM6527702,Olfactory bulb Female 3mo 49ID,Olfactory bulb,Female,3.0,BulkSeq_olf_49,Olfactory bulb,Female,3.0,7115.0,-2556.2607421875,16,23,17053,olfactory bulb,False
+GSM6527704,Olfactory bulb Male 26mo 5ID,Olfactory bulb,Male,26.0,BulkSeq_olf_5,Olfactory bulb,Male,26.0,6608.5625,-3533.23681640625,16,19,15806,olfactory bulb,False
+GSM6527705,Olfactory bulb Female 15mo 50ID,Olfactory bulb,Female,15.0,BulkSeq_olf_50,Olfactory bulb,Female,15.0,6863.3125,-3825.27294921875,16,22,16260,olfactory bulb,False
+GSM6527706,Olfactory bulb Female 18mo 51ID,Olfactory bulb,Female,18.0,BulkSeq_olf_51,Olfactory bulb,Female,18.0,6518.125,-3863.40478515625,16,21,15578,olfactory bulb,False
+GSM6527707,Olfactory bulb Female 21mo 52ID,Olfactory bulb,Female,21.0,BulkSeq_olf_52,Olfactory bulb,Female,21.0,6721.0,-3531.63623046875,16,22,16133,olfactory bulb,False
+GSM6527708,Olfactory bulb Female 3mo 53ID,Olfactory bulb,Female,3.0,BulkSeq_olf_53,Olfactory bulb,Female,3.0,6521.4375,-3497.119140625,16,21,15744,olfactory bulb,False
+GSM6527710,Olfactory bulb Female 15mo 54ID,Olfactory bulb,Female,15.0,BulkSeq_olf_54,Olfactory bulb,Female,15.0,6080.3125,-2929.5,16,14,14643,olfactory bulb,False
+GSM6527711,Olfactory bulb Female 18mo 55ID,Olfactory bulb,Female,18.0,BulkSeq_olf_55,Olfactory bulb,Female,18.0,6795.4375,-3757.71435546875,16,21,16161,olfactory bulb,False
+GSM6527712,Olfactory bulb Female 21mo 56ID,Olfactory bulb,Female,21.0,BulkSeq_olf_56,Olfactory bulb,Female,21.0,6659.125,-3671.75,16,20,15937,olfactory bulb,False
+GSM6527713,Olfactory bulb Male 28mo 57ID,Olfactory bulb,Male,28.0,BulkSeq_olf_57,Olfactory bulb,Male,28.0,6297.1875,-3078.4443359375,16,18,15371,olfactory bulb,False
+GSM6527714,Olfactory bulb Male 28mo 58ID,Olfactory bulb,Male,28.0,BulkSeq_olf_58,Olfactory bulb,Male,28.0,6812.375,-3479.04541015625,16,22,16258,olfactory bulb,False
+GSM6527715,Olfactory bulb Male 28mo 59ID,Olfactory bulb,Male,28.0,BulkSeq_olf_59,Olfactory bulb,Male,28.0,5577.25,-2977.5,16,14,13960,olfactory bulb,False
+GSM6527717,Olfactory bulb Male 12mo 6ID,Olfactory bulb,Male,12.0,BulkSeq_olf_6,Olfactory bulb,Male,12.0,6636.125,-3654.10009765625,16,20,15732,olfactory bulb,False
+GSM6527718,Olfactory bulb Female 12mo 7ID,Olfactory bulb,Female,12.0,BulkSeq_olf_7,Olfactory bulb,Female,12.0,6784.4375,-3292.35009765625,16,20,15975,olfactory bulb,False
+GSM6527719,Olfactory bulb Male 26mo 8ID,Olfactory bulb,Male,26.0,BulkSeq_olf_8,Olfactory bulb,Male,26.0,6565.75,-3587.7001953125,16,20,15704,olfactory bulb,False
+GSM6527720,Olfactory bulb Male 12mo 9ID,Olfactory bulb,Male,12.0,BulkSeq_olf_9,Olfactory bulb,Male,12.0,7255.9375,-3795.45849609375,16,24,16884,olfactory bulb,False
+GSM6527721,Choroid Plexus Female 12mo 10ID,Choroid Plexus,Female,12.0,BulkSeq_plx_10,Choroid Plexus,Female,12.0,6666.25,-3071.388671875,16,18,15395,choroid plexus,False
+GSM6527722,Choroid Plexus Male 26mo 11ID,Choroid Plexus,Male,26.0,BulkSeq_plx_11,Choroid Plexus,Male,26.0,7361.6875,-3196.16650390625,16,21,16650,choroid plexus,False
+GSM6527724,Choroid Plexus Male 12mo 12ID,Choroid Plexus,Male,12.0,BulkSeq_plx_12,Choroid Plexus,Male,12.0,7284.875,-2949.5791015625,16,19,16351,choroid plexus,False
+GSM6527725,Choroid Plexus Female 12mo 13ID,Choroid Plexus,Female,12.0,BulkSeq_plx_13,Choroid Plexus,Female,12.0,6740.5625,-2658.55859375,16,17,15768,choroid plexus,False
+GSM6527726,Choroid Plexus Male 26mo 14ID,Choroid Plexus,Male,26.0,BulkSeq_plx_14,Choroid Plexus,Male,26.0,6318.1875,-2717.28955078125,16,19,15934,choroid plexus,False
+GSM6527727,Choroid Plexus Male 12mo 15ID,Choroid Plexus,Male,12.0,BulkSeq_plx_15,Choroid Plexus,Male,12.0,6127.9375,-2809.0625,16,16,14127,choroid plexus,False
+GSM6527728,Choroid Plexus Male 21mo 16ID,Choroid Plexus,Male,21.0,BulkSeq_plx_16,Choroid Plexus,Male,21.0,7014.5625,-3588.80419921875,16,23,16332,choroid plexus,False
+GSM6527729,Choroid Plexus Male 3mo 17ID,Choroid Plexus,Male,3.0,BulkSeq_plx_17,Choroid Plexus,Male,3.0,7195.8125,-3785.52197265625,16,23,16227,choroid plexus,False
+GSM6527731,Choroid Plexus Male 15mo 18ID,Choroid Plexus,Male,15.0,BulkSeq_plx_18,Choroid Plexus,Male,15.0,6337.125,-1791.4228515625,16,13,14766,choroid plexus,False
+GSM6527732,Choroid Plexus Male 18mo 19ID,Choroid Plexus,Male,18.0,BulkSeq_plx_19,Choroid Plexus,Male,18.0,6483.5625,-3165.5,16,20,15741,choroid plexus,False
+GSM6527733,Choroid Plexus Male 26mo 2ID,Choroid Plexus,Male,26.0,BulkSeq_plx_2,Choroid Plexus,Male,26.0,7122.5625,-3555.4287109375,16,21,16013,choroid plexus,False
+GSM6527734,Choroid Plexus Male 21mo 20ID,Choroid Plexus,Male,21.0,BulkSeq_plx_20,Choroid Plexus,Male,21.0,6590.125,-2524.0625,16,16,15651,choroid plexus,False
+GSM6527735,Choroid Plexus Male 3mo 21ID,Choroid Plexus,Male,3.0,BulkSeq_plx_21,Choroid Plexus,Male,3.0,7397.0,-3193.7001953125,16,20,16516,choroid plexus,False
+GSM6527737,Choroid Plexus Male 15mo 22ID,Choroid Plexus,Male,15.0,BulkSeq_plx_22,Choroid Plexus,Male,15.0,6767.0625,-3021.75,16,20,15819,choroid plexus,False
+GSM6527738,Choroid Plexus Male 18mo 23ID,Choroid Plexus,Male,18.0,BulkSeq_plx_23,Choroid Plexus,Male,18.0,6688.5625,-3197.85009765625,16,20,15900,choroid plexus,False
+GSM6527739,Choroid Plexus Male 21mo 24ID,Choroid Plexus,Male,21.0,BulkSeq_plx_24,Choroid Plexus,Male,21.0,6298.4375,-2898.64306640625,16,21,16244,choroid plexus,False
+GSM6527740,Choroid Plexus Male 3mo 25ID,Choroid Plexus,Male,3.0,BulkSeq_plx_25,Choroid Plexus,Male,3.0,5980.4375,-3435.5,16,21,15966,choroid plexus,False
+GSM6527741,Choroid Plexus Male 15mo 26ID,Choroid Plexus,Male,15.0,BulkSeq_plx_26,Choroid Plexus,Male,15.0,6309.6875,-2892.7939453125,16,17,15450,choroid plexus,False
+GSM6527743,Choroid Plexus Male 18mo 27ID,Choroid Plexus,Male,18.0,BulkSeq_plx_27,Choroid Plexus,Male,18.0,7015.0625,-3459.85009765625,16,20,15977,choroid plexus,False
+GSM6527744,Choroid Plexus Male 21mo 28ID,Choroid Plexus,Male,21.0,BulkSeq_plx_28,Choroid Plexus,Male,21.0,6566.6875,-2908.4443359375,16,18,15520,choroid plexus,False
+GSM6527745,Choroid Plexus Male 3mo 29ID,Choroid Plexus,Male,3.0,BulkSeq_plx_29,Choroid Plexus,Male,3.0,6959.0,-3355.3095703125,16,21,16508,choroid plexus,False
+GSM6527746,Choroid Plexus Male 12mo 3ID,Choroid Plexus,Male,12.0,BulkSeq_plx_3,Choroid Plexus,Male,12.0,7133.5625,-3659.880859375,16,21,15966,choroid plexus,False
+GSM6527747,Choroid Plexus Male 15mo 30ID,Choroid Plexus,Male,15.0,BulkSeq_plx_30,Choroid Plexus,Male,15.0,7365.375,-2777.052734375,16,19,16625,choroid plexus,False
+GSM6527749,Choroid Plexus Male 18mo 31ID,Choroid Plexus,Male,18.0,BulkSeq_plx_31,Choroid Plexus,Male,18.0,6468.4375,-2682.611328125,16,18,15698,choroid plexus,False
+GSM6527750,Choroid Plexus Male 21mo 32ID,Choroid Plexus,Male,21.0,BulkSeq_plx_32,Choroid Plexus,Male,21.0,6802.0,-3861.740234375,16,25,16420,choroid plexus,False
+GSM6527751,Choroid Plexus Male 3mo 33ID,Choroid Plexus,Male,3.0,BulkSeq_plx_33,Choroid Plexus,Male,3.0,6788.0,-3585.684326171875,16,19,15169,choroid plexus,False
+GSM6527752,Choroid Plexus Male 15mo 34ID,Choroid Plexus,Male,15.0,BulkSeq_plx_34,Choroid Plexus,Male,15.0,6835.25,-2625.029296875,16,17,15988,choroid plexus,False
+GSM6527753,Choroid Plexus Male 18mo 35ID,Choroid Plexus,Male,18.0,BulkSeq_plx_35,Choroid Plexus,Male,18.0,6431.875,-2333.64306640625,16,14,14758,choroid plexus,False
+GSM6527754,Choroid Plexus Male 21mo 36ID,Choroid Plexus,Male,21.0,BulkSeq_plx_36,Choroid Plexus,Male,21.0,5845.8125,-1660.6923828125,16,13,14533,choroid plexus,False
+GSM6527756,Choroid Plexus Female 3mo 37ID,Choroid Plexus,Female,3.0,BulkSeq_plx_37,Choroid Plexus,Female,3.0,6359.8125,-2852.0263671875,16,19,16358,choroid plexus,False
+GSM6527757,Choroid Plexus Female 15mo 38ID,Choroid Plexus,Female,15.0,BulkSeq_plx_38,Choroid Plexus,Female,15.0,6743.6875,-3253.4287109375,16,21,16419,choroid plexus,False
+GSM6527758,Choroid Plexus Female 18mo 39ID,Choroid Plexus,Female,18.0,BulkSeq_plx_39,Choroid Plexus,Female,18.0,7244.5,-2851.28955078125,16,19,16506,choroid plexus,False
+GSM6527759,Choroid Plexus Female 12mo 4ID,Choroid Plexus,Female,12.0,BulkSeq_plx_4,Choroid Plexus,Female,12.0,7247.4375,-3800.5654296875,16,23,16327,choroid plexus,False
+GSM6527760,Choroid Plexus Female 21mo 40ID,Choroid Plexus,Female,21.0,BulkSeq_plx_40,Choroid Plexus,Female,21.0,5913.1875,-1203.0,16,11,14131,choroid plexus,False
+GSM6527761,Choroid Plexus Female 3mo 41ID,Choroid Plexus,Female,3.0,BulkSeq_plx_41,Choroid Plexus,Female,3.0,7277.375,-3888.36376953125,16,22,16203,choroid plexus,False
+GSM6527763,Choroid Plexus Female 15mo 42ID,Choroid Plexus,Female,15.0,BulkSeq_plx_42,Choroid Plexus,Female,15.0,6781.5,-2547.41162109375,16,17,15793,choroid plexus,False
+GSM6527764,Choroid Plexus Female 18mo 43ID,Choroid Plexus,Female,18.0,BulkSeq_plx_43,Choroid Plexus,Female,18.0,6422.625,-2794.5,16,16,14803,choroid plexus,False
+GSM6527765,Choroid Plexus Female 21mo 44ID,Choroid Plexus,Female,21.0,BulkSeq_plx_44,Choroid Plexus,Female,21.0,7063.9375,-3587.52197265625,16,23,16759,choroid plexus,False
+GSM6527766,Choroid Plexus Female 3mo 45ID,Choroid Plexus,Female,3.0,BulkSeq_plx_45,Choroid Plexus,Female,3.0,6890.5,-2260.7998046875,16,15,15721,choroid plexus,False
+GSM6527767,Choroid Plexus Female 15mo 46ID,Choroid Plexus,Female,15.0,BulkSeq_plx_46,Choroid Plexus,Female,15.0,7042.3125,-3060.76171875,16,21,16733,choroid plexus,False
+GSM6527768,Choroid Plexus Female 18mo 47ID,Choroid Plexus,Female,18.0,BulkSeq_plx_47,Choroid Plexus,Female,18.0,6978.25,-3802.962890625,16,27,17387,choroid plexus,False
+GSM6527770,Choroid Plexus Female 21mo 48ID,Choroid Plexus,Female,21.0,BulkSeq_plx_48,Choroid Plexus,Female,21.0,6190.1875,-2691.27783203125,16,18,16189,choroid plexus,False
+GSM6527771,Choroid Plexus Female 3mo 49ID,Choroid Plexus,Female,3.0,BulkSeq_plx_49,Choroid Plexus,Female,3.0,6944.625,-2810.611328125,16,18,15995,choroid plexus,False
+GSM6527772,Choroid Plexus Male 26mo 5ID,Choroid Plexus,Male,26.0,BulkSeq_plx_5,Choroid Plexus,Male,26.0,7185.9375,-3139.0498046875,16,20,16207,choroid plexus,False
+GSM6527773,Choroid Plexus Female 15mo 50ID,Choroid Plexus,Female,15.0,BulkSeq_plx_50,Choroid Plexus,Female,15.0,6871.3125,-3602.4091796875,16,22,16208,choroid plexus,False
+GSM6527774,Choroid Plexus Female 18mo 51ID,Choroid Plexus,Female,18.0,BulkSeq_plx_51,Choroid Plexus,Female,18.0,6657.4375,-2770.3125,16,16,15334,choroid plexus,False
+GSM6527776,Choroid Plexus Female 21mo 52ID,Choroid Plexus,Female,21.0,BulkSeq_plx_52,Choroid Plexus,Female,21.0,5925.625,-2408.8125,16,16,15272,choroid plexus,False
+GSM6527777,Choroid Plexus Female 3mo 53ID,Choroid Plexus,Female,3.0,BulkSeq_plx_53,Choroid Plexus,Female,3.0,7373.125,-3610.72705078125,16,22,16615,choroid plexus,False
+GSM6527778,Choroid Plexus Female 15mo 54ID,Choroid Plexus,Female,15.0,BulkSeq_plx_54,Choroid Plexus,Female,15.0,7386.5,-3481.54541015625,16,22,16730,choroid plexus,False
+GSM6527779,Choroid Plexus Female 18mo 55ID,Choroid Plexus,Female,18.0,BulkSeq_plx_55,Choroid Plexus,Female,18.0,6007.3125,-2909.65771484375,16,19,15776,choroid plexus,False
+GSM6527780,Choroid Plexus Female 21mo 56ID,Choroid Plexus,Female,21.0,BulkSeq_plx_56,Choroid Plexus,Female,21.0,6865.0625,-3621.28271484375,16,23,16260,choroid plexus,False
+GSM6527782,Choroid Plexus Male 28mo 57ID,Choroid Plexus,Male,28.0,BulkSeq_plx_57,Choroid Plexus,Male,28.0,6417.625,-2827.875,16,16,14888,choroid plexus,False
+GSM6527783,Choroid Plexus Male 28mo 58ID,Choroid Plexus,Male,28.0,BulkSeq_plx_58,Choroid Plexus,Male,28.0,6893.0625,-2971.14990234375,16,20,16293,choroid plexus,False
+GSM6527784,Choroid Plexus Male 28mo 59ID,Choroid Plexus,Male,28.0,BulkSeq_plx_59,Choroid Plexus,Male,28.0,6855.75,-2780.84228515625,16,19,16219,choroid plexus,False
+GSM6527785,Choroid Plexus Female 12mo 7ID,Choroid Plexus,Female,12.0,BulkSeq_plx_7,Choroid Plexus,Female,12.0,7143.375,-3313.5712890625,16,21,16335,choroid plexus,False
+GSM6527786,Choroid Plexus Male 26mo 8ID,Choroid Plexus,Male,26.0,BulkSeq_plx_8,Choroid Plexus,Male,26.0,5001.1875,-1977.33349609375,16,15,14757,choroid plexus,False
+GSM6527788,Choroid Plexus Male 12mo 9ID,Choroid Plexus,Male,12.0,BulkSeq_plx_9,Choroid Plexus,Male,12.0,7126.5625,-3253.0,16,20,16104,choroid plexus,False
+GSM6527789,Pons Female 12mo 1ID,Pons,Female,12.0,BulkSeq_pon_1,Pons,Female,12.0,4628.1875,-2589.81591796875,16,19,15220,pons,False
+GSM6527790,Pons Female 12mo 10ID,Pons,Female,12.0,BulkSeq_pon_10,Pons,Female,12.0,4700.1875,-1646.0,16,14,15033,pons,False
+GSM6527791,Pons Male 26mo 11ID,Pons,Male,26.0,BulkSeq_pon_11,Pons,Male,26.0,4894.6875,-2655.27783203125,16,18,15735,pons,False
+GSM6527792,Pons Male 12mo 12ID,Pons,Male,12.0,BulkSeq_pon_12,Pons,Male,12.0,5565.875,-4127.884521484375,16,26,16209,pons,False
+GSM6527793,Pons Male 12mo 15ID,Pons,Male,12.0,BulkSeq_pon_15,Pons,Male,12.0,4527.3125,-3069.111328125,16,18,14787,pons,False
+GSM6527795,Pons Male 21mo 16ID,Pons,Male,21.0,BulkSeq_pon_16,Pons,Male,21.0,5310.4375,-3250.85009765625,16,20,16024,pons,False
+GSM6527796,Pons Male 3mo 17ID,Pons,Male,3.0,BulkSeq_pon_17,Pons,Male,3.0,5237.125,-2556.58837890625,16,17,15871,pons,False
+GSM6527797,Pons Male 15mo 18ID,Pons,Male,15.0,BulkSeq_pon_18,Pons,Male,15.0,4996.0,-2943.0,16,18,15466,pons,False
+GSM6527798,Pons Male 18mo 19ID,Pons,Male,18.0,BulkSeq_pon_19,Pons,Male,18.0,4603.875,-2503.84228515625,16,19,16169,pons,False
+GSM6527799,Pons Male 26mo 2ID,Pons,Male,26.0,BulkSeq_pon_2,Pons,Male,26.0,4647.25,-2399.88232421875,16,17,15191,pons,False
+GSM6527800,Pons Male 21mo 20ID,Pons,Male,21.0,BulkSeq_pon_20,Pons,Male,21.0,4956.1875,-2216.6875,16,16,15423,pons,False
+GSM6527802,Pons Male 3mo 21ID,Pons,Male,3.0,BulkSeq_pon_21,Pons,Male,3.0,5117.4375,-2919.14990234375,16,20,15895,pons,False
+GSM6527803,Pons Male 15mo 22ID,Pons,Male,15.0,BulkSeq_pon_22,Pons,Male,15.0,5421.4375,-3994.96142578125,16,26,16287,pons,False
+GSM6527804,Pons Male 18mo 23ID,Pons,Male,18.0,BulkSeq_pon_23,Pons,Male,18.0,5487.0,-3176.78564453125,16,21,16274,pons,False
+GSM6527805,Pons Male 21mo 24ID,Pons,Male,21.0,BulkSeq_pon_24,Pons,Male,21.0,5159.5,-3319.9521484375,16,21,15871,pons,False
+GSM6527806,Pons Male 3mo 25ID,Pons,Male,3.0,BulkSeq_pon_25,Pons,Male,3.0,5582.1875,-3087.0,16,21,16439,pons,False
+GSM6527807,Pons Male 15mo 26ID,Pons,Male,15.0,BulkSeq_pon_26,Pons,Male,15.0,5953.4375,-3713.580078125,16,25,16706,pons,False
+GSM6527809,Pons Male 21mo 28ID,Pons,Male,21.0,BulkSeq_pon_28,Pons,Male,21.0,4131.0625,-1581.9228515625,16,13,14229,pons,False
+GSM6527810,Pons Male 3mo 29ID,Pons,Male,3.0,BulkSeq_pon_29,Pons,Male,3.0,5629.8125,-3470.0478515625,16,21,15757,pons,False
+GSM6527811,Pons Male 12mo 3ID,Pons,Male,12.0,BulkSeq_pon_3,Pons,Male,12.0,4211.1875,-2262.7001953125,16,15,14612,pons,False
+GSM6527812,Pons Male 15mo 30ID,Pons,Male,15.0,BulkSeq_pon_30,Pons,Male,15.0,5382.75,-3304.0908203125,16,22,16518,pons,False
+GSM6527813,Pons Male 18mo 31ID,Pons,Male,18.0,BulkSeq_pon_31,Pons,Male,18.0,4551.75,-2134.2666015625,16,15,14921,pons,False
+GSM6527815,Pons Male 21mo 32ID,Pons,Male,21.0,BulkSeq_pon_32,Pons,Male,21.0,5129.75,-2988.818359375,16,22,16419,pons,False
+GSM6527816,Pons Male 15mo 34ID,Pons,Male,15.0,BulkSeq_pon_34,Pons,Male,15.0,5690.75,-3897.22021484375,16,25,16518,pons,False
+GSM6527817,Pons Male 18mo 35ID,Pons,Male,18.0,BulkSeq_pon_35,Pons,Male,18.0,4212.25,-1627.4228515625,16,13,14238,pons,False
+GSM6527818,Pons Male 21mo 36ID,Pons,Male,21.0,BulkSeq_pon_36,Pons,Male,21.0,5355.625,-3081.31591796875,16,19,15657,pons,False
+GSM6527819,Pons Female 3mo 37ID,Pons,Female,3.0,BulkSeq_pon_37,Pons,Female,3.0,5053.875,-3139.14990234375,16,20,15873,pons,False
+GSM6527821,Pons Female 15mo 38ID,Pons,Female,15.0,BulkSeq_pon_38,Pons,Female,15.0,5245.75,-3097.2001953125,16,20,15559,pons,False
+GSM6527822,Pons Female 18mo 39ID,Pons,Female,18.0,BulkSeq_pon_39,Pons,Female,18.0,5574.8125,-2986.2001953125,16,20,16239,pons,False
+GSM6527823,Pons Female 21mo 40ID,Pons,Female,21.0,BulkSeq_pon_40,Pons,Female,21.0,5511.125,-2820.9208984375,16,19,16298,pons,False
+GSM6527824,Pons Female 3mo 41ID,Pons,Female,3.0,BulkSeq_pon_41,Pons,Female,3.0,5274.0625,-2906.21044921875,16,19,16169,pons,False
+GSM6527825,Pons Female 15mo 42ID,Pons,Female,15.0,BulkSeq_pon_42,Pons,Female,15.0,4933.3125,-2664.17626953125,16,17,15381,pons,False
+GSM6527826,Pons Female 18mo 43ID,Pons,Female,18.0,BulkSeq_pon_43,Pons,Female,18.0,3816.75,-740.04541015625,16,11,13644,pons,False
+GSM6527827,Pons Female 21mo 44ID,Pons,Female,21.0,BulkSeq_pon_44,Pons,Female,21.0,5181.6875,-2964.72705078125,16,22,16891,pons,False
+GSM6527828,Pons Female 3mo 45ID,Pons,Female,3.0,BulkSeq_pon_45,Pons,Female,3.0,5407.4375,-3021.68408203125,16,19,15965,pons,False
+GSM6527829,Pons Female 18mo 47ID,Pons,Female,18.0,BulkSeq_pon_47,Pons,Female,18.0,5076.6875,-2995.947265625,16,19,14985,pons,False
+GSM6527830,Pons Female 21mo 48ID,Pons,Female,21.0,BulkSeq_pon_48,Pons,Female,21.0,5019.1875,-2421.2060546875,16,17,15332,pons,False
+GSM6527831,Pons Female 3mo 49ID,Pons,Female,3.0,BulkSeq_pon_49,Pons,Female,3.0,5795.25,-3731.125,16,24,16674,pons,False
+GSM6527832,Pons Male 26mo 5ID,Pons,Male,26.0,BulkSeq_pon_5,Pons,Male,26.0,4132.25,-1807.8076171875,16,13,14198,pons,False
+GSM6527833,Pons Female 15mo 50ID,Pons,Female,15.0,BulkSeq_pon_50,Pons,Female,15.0,4231.5,-2315.36669921875,16,15,14010,pons,False
+GSM6527834,Pons Female 18mo 51ID,Pons,Female,18.0,BulkSeq_pon_51,Pons,Female,18.0,4444.25,-2096.9287109375,16,14,14900,pons,False
+GSM6527835,Pons Female 21mo 52ID,Pons,Female,21.0,BulkSeq_pon_52,Pons,Female,21.0,5175.3125,-3946.87060546875,16,27,16966,pons,False
+GSM6527836,Pons Female 3mo 53ID,Pons,Female,3.0,BulkSeq_pon_53,Pons,Female,3.0,4477.5,-2134.14306640625,16,14,14337,pons,False
+GSM6527837,Pons Female 15mo 54ID,Pons,Female,15.0,BulkSeq_pon_54,Pons,Female,15.0,4947.0,-3370.54541015625,16,22,15675,pons,False
+GSM6527838,Pons Female 18mo 55ID,Pons,Female,18.0,BulkSeq_pon_55,Pons,Female,18.0,5278.875,-2928.552734375,16,19,16226,pons,False
+GSM6527839,Pons Female 21mo 56ID,Pons,Female,21.0,BulkSeq_pon_56,Pons,Female,21.0,5009.5,-2414.625,16,16,15104,pons,False
+GSM6527840,Pons Male 28mo 57ID,Pons,Male,28.0,BulkSeq_pon_57,Pons,Male,28.0,5122.875,-3621.02001953125,16,25,16710,pons,False
+GSM6527841,Pons Male 28mo 58ID,Pons,Male,28.0,BulkSeq_pon_58,Pons,Male,28.0,5369.625,-3460.2607421875,16,23,16077,pons,False
+GSM6527842,Pons Male 28mo 59ID,Pons,Male,28.0,BulkSeq_pon_59,Pons,Male,28.0,4245.5,-2229.14306640625,16,14,14200,pons,False
+GSM6527843,Pons Female 12mo 7ID,Pons,Female,12.0,BulkSeq_pon_7,Pons,Female,12.0,5269.25,-3108.60009765625,16,20,15610,pons,False
+GSM6527844,Pons Male 26mo 8ID,Pons,Male,26.0,BulkSeq_pon_8,Pons,Male,26.0,4508.9375,-2540.875,16,16,14930,pons,False
+GSM6527845,Subventricular zone Female 12mo 1ID,Subventricular zone,Female,12.0,BulkSeq_svz_1,Subventricular zone,Female,12.0,4497.75,-1068.39990234375,16,10,13271,subventricular zone,False
+GSM6527846,Subventricular zone Female 12mo 10ID,Subventricular zone,Female,12.0,BulkSeq_svz_10,Subventricular zone,Female,12.0,6163.875,-4536.625,16,24,16075,subventricular zone,False
+GSM6527847,Subventricular zone Male 26mo 11ID,Subventricular zone,Male,26.0,BulkSeq_svz_11,Subventricular zone,Male,26.0,5076.5625,-2808.91162109375,16,17,15704,subventricular zone,False
+GSM6527848,Subventricular zone Male 12mo 12ID,Subventricular zone,Male,12.0,BulkSeq_svz_12,Subventricular zone,Male,12.0,6422.8125,-4127.818359375,16,22,16941,subventricular zone,False
+GSM6527849,Subventricular zone Female 12mo 13ID,Subventricular zone,Female,12.0,BulkSeq_svz_13,Subventricular zone,Female,12.0,5291.6875,-2981.27783203125,16,18,15488,subventricular zone,False
+GSM6527850,Subventricular zone Male 26mo 14ID,Subventricular zone,Male,26.0,BulkSeq_svz_14,Subventricular zone,Male,26.0,3770.125,-851.388671875,16,9,13200,subventricular zone,False
+GSM6527851,Subventricular zone Male 12mo 15ID,Subventricular zone,Male,12.0,BulkSeq_svz_15,Subventricular zone,Male,12.0,5689.625,-4343.64990234375,16,20,15206,subventricular zone,False
+GSM6527852,Subventricular zone Male 21mo 16ID,Subventricular zone,Male,21.0,BulkSeq_svz_16,Subventricular zone,Male,21.0,6749.6875,-4375.93994140625,16,25,17208,subventricular zone,False
+GSM6527853,Subventricular zone Male 3mo 17ID,Subventricular zone,Male,3.0,BulkSeq_svz_17,Subventricular zone,Male,3.0,6742.0,-3893.03857421875,16,26,17432,subventricular zone,False
+GSM6527854,Subventricular zone Male 15mo 18ID,Subventricular zone,Male,15.0,BulkSeq_svz_18,Subventricular zone,Male,15.0,6004.3125,-3733.45849609375,16,24,16794,subventricular zone,False
+GSM6527855,Subventricular zone Male 21mo 20ID,Subventricular zone,Male,21.0,BulkSeq_svz_20,Subventricular zone,Male,21.0,6731.125,-4505.78564453125,16,28,17711,subventricular zone,False
+GSM6527856,Subventricular zone Male 3mo 21ID,Subventricular zone,Male,3.0,BulkSeq_svz_21,Subventricular zone,Male,3.0,6072.8125,-3250.83349609375,16,18,15318,subventricular zone,False
+GSM6527857,Subventricular zone Male 15mo 22ID,Subventricular zone,Male,15.0,BulkSeq_svz_22,Subventricular zone,Male,15.0,7235.6875,-4652.6943359375,16,36,18349,subventricular zone,False
+GSM6527858,Subventricular zone Male 18mo 23ID,Subventricular zone,Male,18.0,BulkSeq_svz_23,Subventricular zone,Male,18.0,4946.0,-2222.5,16,13,14610,subventricular zone,False
+GSM6527859,Subventricular zone Male 21mo 24ID,Subventricular zone,Male,21.0,BulkSeq_svz_24,Subventricular zone,Male,21.0,5313.375,-3749.95654296875,16,23,15659,subventricular zone,False
+GSM6527860,Subventricular zone Male 3mo 25ID,Subventricular zone,Male,3.0,BulkSeq_svz_25,Subventricular zone,Male,3.0,7498.0,-4562.0322265625,16,31,18095,subventricular zone,False
+GSM6527861,Subventricular zone Male 15mo 26ID,Subventricular zone,Male,15.0,BulkSeq_svz_26,Subventricular zone,Male,15.0,5998.25,-3834.54541015625,16,22,16333,subventricular zone,False
+GSM6527862,Subventricular zone Male 18mo 27ID,Subventricular zone,Male,18.0,BulkSeq_svz_27,Subventricular zone,Male,18.0,5860.4375,-3725.740234375,16,25,17126,subventricular zone,False
+GSM6527863,Subventricular zone Male 21mo 28ID,Subventricular zone,Male,21.0,BulkSeq_svz_28,Subventricular zone,Male,21.0,6260.4375,-4631.65625,16,32,17706,subventricular zone,False
+GSM6527864,Subventricular zone Male 3mo 29ID,Subventricular zone,Male,3.0,BulkSeq_svz_29,Subventricular zone,Male,3.0,6395.9375,-3239.66650390625,16,15,15209,subventricular zone,False
+GSM6527865,Subventricular zone Male 12mo 3ID,Subventricular zone,Male,12.0,BulkSeq_svz_3,Subventricular zone,Male,12.0,5528.375,-3756.5654296875,16,23,16303,subventricular zone,False
+GSM6527866,Subventricular zone Male 15mo 30ID,Subventricular zone,Male,15.0,BulkSeq_svz_30,Subventricular zone,Male,15.0,5790.8125,-3913.41650390625,16,24,16582,subventricular zone,False
+GSM6527867,Subventricular zone Male 18mo 31ID,Subventricular zone,Male,18.0,BulkSeq_svz_31,Subventricular zone,Male,18.0,5742.5,-3912.0,16,22,16252,subventricular zone,False
+GSM6527868,Subventricular zone Male 21mo 32ID,Subventricular zone,Male,21.0,BulkSeq_svz_32,Subventricular zone,Male,21.0,6149.0625,-4575.03125,16,32,17287,subventricular zone,False
+GSM6527869,Subventricular zone Male 3mo 33ID,Subventricular zone,Male,3.0,BulkSeq_svz_33,Subventricular zone,Male,3.0,6674.9375,-3970.21435546875,16,28,17234,subventricular zone,False
+GSM6527870,Subventricular zone Male 15mo 34ID,Subventricular zone,Male,15.0,BulkSeq_svz_34,Subventricular zone,Male,15.0,6756.0,-4261.2333984375,16,30,17936,subventricular zone,False
+GSM6527871,Subventricular zone Male 18mo 35ID,Subventricular zone,Male,18.0,BulkSeq_svz_35,Subventricular zone,Male,18.0,6700.5,-4727.428466796875,16,28,17481,subventricular zone,False
+GSM6527872,Subventricular zone Male 21mo 36ID,Subventricular zone,Male,21.0,BulkSeq_svz_36,Subventricular zone,Male,21.0,6625.0,-3606.95654296875,16,23,16813,subventricular zone,False
+GSM6527873,Subventricular zone Female 3mo 37ID,Subventricular zone,Female,3.0,BulkSeq_svz_37,Subventricular zone,Female,3.0,6264.6875,-4117.84765625,16,23,16940,subventricular zone,False
+GSM6527874,Subventricular zone Female 15mo 38ID,Subventricular zone,Female,15.0,BulkSeq_svz_38,Subventricular zone,Female,15.0,6262.4375,-3684.4443359375,16,18,15774,subventricular zone,False
+GSM6527875,Subventricular zone Female 18mo 39ID,Subventricular zone,Female,18.0,BulkSeq_svz_39,Subventricular zone,Female,18.0,6203.25,-3405.375,16,16,15175,subventricular zone,False
+GSM6527876,Subventricular zone Female 21mo 40ID,Subventricular zone,Female,21.0,BulkSeq_svz_40,Subventricular zone,Female,21.0,6183.25,-4007.20849609375,16,24,16705,subventricular zone,False
+GSM6527877,Subventricular zone Female 3mo 41ID,Subventricular zone,Female,3.0,BulkSeq_svz_41,Subventricular zone,Female,3.0,6410.375,-2732.875,16,16,16054,subventricular zone,False
+GSM6527878,Subventricular zone Female 15mo 42ID,Subventricular zone,Female,15.0,BulkSeq_svz_42,Subventricular zone,Female,15.0,4765.8125,-2074.9287109375,16,14,14368,subventricular zone,False
+GSM6527879,Subventricular zone Female 18mo 43ID,Subventricular zone,Female,18.0,BulkSeq_svz_43,Subventricular zone,Female,18.0,4673.0,-3402.842041015625,16,19,14759,subventricular zone,False
+GSM6527880,Subventricular zone Female 21mo 44ID,Subventricular zone,Female,21.0,BulkSeq_svz_44,Subventricular zone,Female,21.0,6963.875,-4265.83349609375,16,27,17224,subventricular zone,False
+GSM6527881,Subventricular zone Female 3mo 45ID,Subventricular zone,Female,3.0,BulkSeq_svz_45,Subventricular zone,Female,3.0,5877.625,-3456.77294921875,16,22,16516,subventricular zone,False
+GSM6527882,Subventricular zone Female 15mo 46ID,Subventricular zone,Female,15.0,BulkSeq_svz_46,Subventricular zone,Female,15.0,6371.9375,-4170.4091796875,16,22,16176,subventricular zone,False
+GSM6527883,Subventricular zone Female 18mo 47ID,Subventricular zone,Female,18.0,BulkSeq_svz_47,Subventricular zone,Female,18.0,5252.5625,-3163.81591796875,16,19,15472,subventricular zone,False
+GSM6527884,Subventricular zone Female 3mo 49ID,Subventricular zone,Female,3.0,BulkSeq_svz_49,Subventricular zone,Female,3.0,7022.1875,-4574.1513671875,16,33,18169,subventricular zone,False
+GSM6527885,Subventricular zone Male 26mo 5ID,Subventricular zone,Male,26.0,BulkSeq_svz_5,Subventricular zone,Male,26.0,5424.0625,-3492.9521484375,16,21,16007,subventricular zone,False
+GSM6527886,Subventricular zone Female 15mo 50ID,Subventricular zone,Female,15.0,BulkSeq_svz_50,Subventricular zone,Female,15.0,7169.4375,-4665.466796875,16,30,17582,subventricular zone,False
+GSM6527887,Subventricular zone Female 18mo 51ID,Subventricular zone,Female,18.0,BulkSeq_svz_51,Subventricular zone,Female,18.0,7234.875,-4973.28125,16,32,17476,subventricular zone,False
+GSM6527888,Subventricular zone Female 21mo 52ID,Subventricular zone,Female,21.0,BulkSeq_svz_52,Subventricular zone,Female,21.0,6921.3125,-4505.72216796875,16,27,17360,subventricular zone,False
+GSM6527889,Subventricular zone Female 3mo 53ID,Subventricular zone,Female,3.0,BulkSeq_svz_53,Subventricular zone,Female,3.0,6330.75,-3851.388916015625,16,18,15665,subventricular zone,False
+GSM6527890,Subventricular zone Female 15mo 54ID,Subventricular zone,Female,15.0,BulkSeq_svz_54,Subventricular zone,Female,15.0,5308.5,-3022.5,16,18,15578,subventricular zone,False
+GSM6527891,Subventricular zone Female 18mo 55ID,Subventricular zone,Female,18.0,BulkSeq_svz_55,Subventricular zone,Female,18.0,6173.4375,-4268.318115234375,16,22,16288,subventricular zone,False
+GSM6527892,Subventricular zone Female 21mo 56ID,Subventricular zone,Female,21.0,BulkSeq_svz_56,Subventricular zone,Female,21.0,6019.625,-3211.625,16,16,15227,subventricular zone,False
+GSM6527893,Subventricular zone Male 28mo 57ID,Subventricular zone,Male,28.0,BulkSeq_svz_57,Subventricular zone,Male,28.0,6709.8125,-4459.64697265625,16,34,18406,subventricular zone,False
+GSM6527894,Subventricular zone Male 28mo 58ID,Subventricular zone,Male,28.0,BulkSeq_svz_58,Subventricular zone,Male,28.0,6159.6875,-4472.103515625,16,29,17255,subventricular zone,False
+GSM6527895,Subventricular zone Male 28mo 59ID,Subventricular zone,Male,28.0,BulkSeq_svz_59,Subventricular zone,Male,28.0,5889.9375,-4204.037109375,16,27,17115,subventricular zone,False
+GSM6527896,Subventricular zone Male 12mo 6ID,Subventricular zone,Male,12.0,BulkSeq_svz_6,Subventricular zone,Male,12.0,5770.5,-4051.880859375,16,21,16198,subventricular zone,False
+GSM6527897,Subventricular zone Female 12mo 7ID,Subventricular zone,Female,12.0,BulkSeq_svz_7,Subventricular zone,Female,12.0,5866.125,-3788.173828125,16,23,16369,subventricular zone,False
+GSM6527898,Subventricular zone Male 26mo 8ID,Subventricular zone,Male,26.0,BulkSeq_svz_8,Subventricular zone,Male,26.0,6143.8125,-4415.7412109375,16,29,17138,subventricular zone,False
+GSM6527899,Subventricular zone Male 12mo 9ID,Subventricular zone,Male,12.0,BulkSeq_svz_9,Subventricular zone,Male,12.0,5450.0625,-3933.83349609375,16,24,16222,subventricular zone,False
+GSM6527900,Thalamus Female 12mo 1ID,Thalamus,Female,12.0,BulkSeq_th_1,Thalamus,Female,12.0,5374.6875,-3246.970703125,16,17,15404,thalamus,False
+GSM6527901,Thalamus Female 12mo 10ID,Thalamus,Female,12.0,BulkSeq_th_10,Thalamus,Female,12.0,5069.625,-2428.0771484375,16,13,14273,thalamus,False
+GSM6527902,Thalamus Male 26mo 11ID,Thalamus,Male,26.0,BulkSeq_th_11,Thalamus,Male,26.0,5270.5,-3588.318359375,16,22,16232,thalamus,False
+GSM6527903,Thalamus Male 12mo 12ID,Thalamus,Male,12.0,BulkSeq_th_12,Thalamus,Male,12.0,4948.375,-3449.4443359375,16,18,15399,thalamus,False
+GSM6527904,Thalamus Female 12mo 13ID,Thalamus,Female,12.0,BulkSeq_th_13,Thalamus,Female,12.0,5188.4375,-2363.0,16,13,13895,thalamus,False
+GSM6527905,Thalamus Male 26mo 14ID,Thalamus,Male,26.0,BulkSeq_th_14,Thalamus,Male,26.0,4632.9375,-2611.5,16,16,14819,thalamus,False
+GSM6527906,Thalamus Male 12mo 15ID,Thalamus,Male,12.0,BulkSeq_th_15,Thalamus,Male,12.0,6466.8125,-3674.5498046875,16,20,16295,thalamus,False
+GSM6527907,Thalamus Male 21mo 16ID,Thalamus,Male,21.0,BulkSeq_th_16,Thalamus,Male,21.0,6095.75,-3686.08349609375,16,24,16280,thalamus,False
+GSM6527908,Thalamus Male 3mo 17ID,Thalamus,Male,3.0,BulkSeq_th_17,Thalamus,Male,3.0,3939.125,-1135.125,16,8,12482,thalamus,False
+GSM6527909,Thalamus Male 15mo 18ID,Thalamus,Male,15.0,BulkSeq_th_18,Thalamus,Male,15.0,6146.5625,-3850.92578125,16,27,17243,thalamus,False
+GSM6527910,Thalamus Male 18mo 19ID,Thalamus,Male,18.0,BulkSeq_th_19,Thalamus,Male,18.0,5710.0,-3350.60009765625,16,20,16000,thalamus,False
+GSM6527911,Thalamus Male 26mo 2ID,Thalamus,Male,26.0,BulkSeq_th_2,Thalamus,Male,26.0,6109.875,-3533.16650390625,16,18,15706,thalamus,False
+GSM6527912,Thalamus Male 21mo 20ID,Thalamus,Male,21.0,BulkSeq_th_20,Thalamus,Male,21.0,5313.0,-2953.8125,16,16,15144,thalamus,False
+GSM6527913,Thalamus Male 3mo 21ID,Thalamus,Male,3.0,BulkSeq_th_21,Thalamus,Male,3.0,5468.6875,-2500.470703125,16,17,15621,thalamus,False
+GSM6527914,Thalamus Male 15mo 22ID,Thalamus,Male,15.0,BulkSeq_th_22,Thalamus,Male,15.0,5126.6875,-2974.0,16,16,15159,thalamus,False
+GSM6527915,Thalamus Male 18mo 23ID,Thalamus,Male,18.0,BulkSeq_th_23,Thalamus,Male,18.0,4463.875,-2380.75,16,12,13760,thalamus,False
+GSM6527916,Thalamus Male 21mo 24ID,Thalamus,Male,21.0,BulkSeq_th_24,Thalamus,Male,21.0,5875.8125,-4551.28564453125,16,28,16956,thalamus,False
+GSM6527917,Thalamus Male 3mo 25ID,Thalamus,Male,3.0,BulkSeq_th_25,Thalamus,Male,3.0,6583.3125,-3911.62939453125,16,27,17053,thalamus,False
+GSM6527918,Thalamus Male 15mo 26ID,Thalamus,Male,15.0,BulkSeq_th_26,Thalamus,Male,15.0,6364.0,-4017.62939453125,16,27,16873,thalamus,False
+GSM6527919,Thalamus Male 18mo 27ID,Thalamus,Male,18.0,BulkSeq_th_27,Thalamus,Male,18.0,6061.125,-3255.7998046875,16,20,16009,thalamus,False
+GSM6527920,Thalamus Male 21mo 28ID,Thalamus,Male,21.0,BulkSeq_th_28,Thalamus,Male,21.0,5258.8125,-2916.4443359375,16,18,15531,thalamus,False
+GSM6527921,Thalamus Male 3mo 29ID,Thalamus,Male,3.0,BulkSeq_th_29,Thalamus,Male,3.0,6205.9375,-3568.173828125,16,23,16273,thalamus,False
+GSM6527922,Thalamus Male 12mo 3ID,Thalamus,Male,12.0,BulkSeq_th_3,Thalamus,Male,12.0,6297.1875,-2863.5,16,18,16039,thalamus,False
+GSM6527923,Thalamus Male 15mo 30ID,Thalamus,Male,15.0,BulkSeq_th_30,Thalamus,Male,15.0,5669.1875,-3475.5,16,23,16178,thalamus,False
+GSM6527924,Thalamus Male 18mo 31ID,Thalamus,Male,18.0,BulkSeq_th_31,Thalamus,Male,18.0,5131.125,-3125.33349609375,16,18,16008,thalamus,False
+GSM6527925,Thalamus Male 21mo 32ID,Thalamus,Male,21.0,BulkSeq_th_32,Thalamus,Male,21.0,5967.125,-4234.46533203125,16,29,16944,thalamus,False
+GSM6527926,Thalamus Male 3mo 33ID,Thalamus,Male,3.0,BulkSeq_th_33,Thalamus,Male,3.0,6248.6875,-4303.5,16,29,17680,thalamus,False
+GSM6527927,Thalamus Male 15mo 34ID,Thalamus,Male,15.0,BulkSeq_th_34,Thalamus,Male,15.0,5995.875,-4290.2998046875,16,25,16806,thalamus,False
+GSM6527928,Thalamus Male 18mo 35ID,Thalamus,Male,18.0,BulkSeq_th_35,Thalamus,Male,18.0,6343.375,-3924.34619140625,16,26,16544,thalamus,False
+GSM6527929,Thalamus Male 21mo 36ID,Thalamus,Male,21.0,BulkSeq_th_36,Thalamus,Male,21.0,5241.625,-3773.2998046875,16,20,15777,thalamus,False
+GSM6527930,Thalamus Female 3mo 37ID,Thalamus,Female,3.0,BulkSeq_th_37,Thalamus,Female,3.0,5882.9375,-3425.4091796875,16,22,16138,thalamus,False
+GSM6527931,Thalamus Female 15mo 38ID,Thalamus,Female,15.0,BulkSeq_th_38,Thalamus,Female,15.0,5799.5625,-3785.5,16,19,15616,thalamus,False
+GSM6527932,Thalamus Female 18mo 39ID,Thalamus,Female,18.0,BulkSeq_th_39,Thalamus,Female,18.0,5208.125,-1955.41650390625,16,12,14638,thalamus,False
+GSM6527933,Thalamus Female 12mo 4ID,Thalamus,Female,12.0,BulkSeq_th_4,Thalamus,Female,12.0,5680.0625,-3170.94140625,16,17,15053,thalamus,False
+GSM6527934,Thalamus Female 21mo 40ID,Thalamus,Female,21.0,BulkSeq_th_40,Thalamus,Female,21.0,6125.6875,-4308.37060546875,16,27,16887,thalamus,False
+GSM6527935,Thalamus Female 3mo 41ID,Thalamus,Female,3.0,BulkSeq_th_41,Thalamus,Female,3.0,6567.0625,-4120.759765625,16,25,17089,thalamus,False
+GSM6527936,Thalamus Female 15mo 42ID,Thalamus,Female,15.0,BulkSeq_th_42,Thalamus,Female,15.0,5314.75,-4068.21728515625,16,23,16103,thalamus,False
+GSM6527937,Thalamus Female 18mo 43ID,Thalamus,Female,18.0,BulkSeq_th_43,Thalamus,Female,18.0,5846.25,-3063.89990234375,16,20,16226,thalamus,False
+GSM6527938,Thalamus Female 21mo 44ID,Thalamus,Female,21.0,BulkSeq_th_44,Thalamus,Female,21.0,5109.0,-2941.4501953125,16,20,15832,thalamus,False
+GSM6527939,Thalamus Female 3mo 45ID,Thalamus,Female,3.0,BulkSeq_th_45,Thalamus,Female,3.0,5522.4375,-3391.0478515625,16,21,16161,thalamus,False
+GSM6527940,Thalamus Female 15mo 46ID,Thalamus,Female,15.0,BulkSeq_th_46,Thalamus,Female,15.0,5930.8125,-2840.052734375,16,19,15909,thalamus,False
+GSM6527941,Thalamus Female 18mo 47ID,Thalamus,Female,18.0,BulkSeq_th_47,Thalamus,Female,18.0,5674.3125,-4259.928466796875,16,28,16246,thalamus,False
+GSM6527942,Thalamus Female 21mo 48ID,Thalamus,Female,21.0,BulkSeq_th_48,Thalamus,Female,21.0,4753.375,-3285.2998046875,16,20,15398,thalamus,False
+GSM6527943,Thalamus Female 3mo 49ID,Thalamus,Female,3.0,BulkSeq_th_49,Thalamus,Female,3.0,5837.125,-4389.5712890625,16,28,17207,thalamus,False
+GSM6527944,Thalamus Male 26mo 5ID,Thalamus,Male,26.0,BulkSeq_th_5,Thalamus,Male,26.0,5144.1875,-2460.0,16,16,15395,thalamus,False
+GSM6527945,Thalamus Female 15mo 50ID,Thalamus,Female,15.0,BulkSeq_th_50,Thalamus,Female,15.0,5878.1875,-4013.10888671875,16,23,16596,thalamus,False
+GSM6527946,Thalamus Female 18mo 51ID,Thalamus,Female,18.0,BulkSeq_th_51,Thalamus,Female,18.0,5477.25,-3476.75,16,20,16183,thalamus,False
+GSM6527947,Thalamus Female 21mo 52ID,Thalamus,Female,21.0,BulkSeq_th_52,Thalamus,Female,21.0,5993.5625,-3787.13623046875,16,22,16164,thalamus,False
+GSM6527948,Thalamus Female 3mo 53ID,Thalamus,Female,3.0,BulkSeq_th_53,Thalamus,Female,3.0,6392.375,-4320.0927734375,16,27,17452,thalamus,False
+GSM6527949,Thalamus Female 15mo 54ID,Thalamus,Female,15.0,BulkSeq_th_54,Thalamus,Female,15.0,4495.1875,-2710.4287109375,16,14,14439,thalamus,False
+GSM6527950,Thalamus Female 18mo 55ID,Thalamus,Female,18.0,BulkSeq_th_55,Thalamus,Female,18.0,5412.875,-4104.152099609375,16,23,15814,thalamus,False
+GSM6527951,Thalamus Female 21mo 56ID,Thalamus,Female,21.0,BulkSeq_th_56,Thalamus,Female,21.0,5920.6875,-3775.0478515625,16,21,16039,thalamus,False
+GSM6527952,Thalamus Male 28mo 57ID,Thalamus,Male,28.0,BulkSeq_th_57,Thalamus,Male,28.0,5329.5,-3549.880859375,16,21,16270,thalamus,False
+GSM6527953,Thalamus Male 28mo 58ID,Thalamus,Male,28.0,BulkSeq_th_58,Thalamus,Male,28.0,5844.0,-4746.62060546875,16,29,17155,thalamus,False
+GSM6527954,Thalamus Male 28mo 59ID,Thalamus,Male,28.0,BulkSeq_th_59,Thalamus,Male,28.0,5056.4375,-3237.0,16,20,15291,thalamus,False
+GSM6527955,Thalamus Male 12mo 6ID,Thalamus,Male,12.0,BulkSeq_th_6,Thalamus,Male,12.0,6471.625,-4258.923095703125,16,26,16516,thalamus,False
+GSM6527956,Thalamus Female 12mo 7ID,Thalamus,Female,12.0,BulkSeq_th_7,Thalamus,Female,12.0,4978.75,-3432.0,16,18,15487,thalamus,False
+GSM6527957,Thalamus Male 26mo 8ID,Thalamus,Male,26.0,BulkSeq_th_8,Thalamus,Male,26.0,4882.0625,-3431.76318359375,16,19,15320,thalamus,False
+GSM6527958,Thalamus Male 12mo 9ID,Thalamus,Male,12.0,BulkSeq_th_9,Thalamus,Male,12.0,5977.0,-3909.0,16,20,15396,thalamus,False
+GSM6527959,Visual Cortex Female 12mo 1ID,Visual Cortex,Female,12.0,BulkSeq_vis_1,Visual Cortex,Female,12.0,7232.6875,-3726.9501953125,16,20,15717,visual cortex,True
+GSM6527960,Visual Cortex Female 12mo 10ID,Visual Cortex,Female,12.0,BulkSeq_vis_10,Visual Cortex,Female,12.0,6706.375,-2658.4228515625,16,13,14624,visual cortex,True
+GSM6527961,Visual Cortex Male 26mo 11ID,Visual Cortex,Male,26.0,BulkSeq_vis_11,Visual Cortex,Male,26.0,7401.875,-4599.21435546875,16,28,16270,visual cortex,True
+GSM6527962,Visual Cortex Female 12mo 13ID,Visual Cortex,Female,12.0,BulkSeq_vis_13,Visual Cortex,Female,12.0,6910.125,-3579.029296875,16,17,15016,visual cortex,True
+GSM6527963,Visual Cortex Male 26mo 14ID,Visual Cortex,Male,26.0,BulkSeq_vis_14,Visual Cortex,Male,26.0,6933.25,-3604.666748046875,16,18,15236,visual cortex,True
+GSM6527964,Visual Cortex Male 12mo 15ID,Visual Cortex,Male,12.0,BulkSeq_vis_15,Visual Cortex,Male,12.0,7835.375,-4280.15380859375,16,26,16941,visual cortex,True
+GSM6527965,Visual Cortex Male 21mo 16ID,Visual Cortex,Male,21.0,BulkSeq_vis_16,Visual Cortex,Male,21.0,6891.125,-3954.394775390625,16,19,15192,visual cortex,True
+GSM6527966,Visual Cortex Male 3mo 17ID,Visual Cortex,Male,3.0,BulkSeq_vis_17,Visual Cortex,Male,3.0,7945.0,-4681.482666015625,16,29,17249,visual cortex,True
+GSM6527967,Visual Cortex Male 15mo 18ID,Visual Cortex,Male,15.0,BulkSeq_vis_18,Visual Cortex,Male,15.0,7462.9375,-3506.5,16,20,16189,visual cortex,True
+GSM6527968,Visual Cortex Male 18mo 19ID,Visual Cortex,Male,18.0,BulkSeq_vis_19,Visual Cortex,Male,18.0,6965.5625,-3922.64990234375,16,20,15257,visual cortex,True
+GSM6527969,Visual Cortex Male 26mo 2ID,Visual Cortex,Male,26.0,BulkSeq_vis_2,Visual Cortex,Male,26.0,7744.5625,-4173.60009765625,16,25,16715,visual cortex,True
+GSM6527970,Visual Cortex Male 21mo 20ID,Visual Cortex,Male,21.0,BulkSeq_vis_20,Visual Cortex,Male,21.0,7352.125,-4025.5,16,21,15954,visual cortex,True
+GSM6527971,Visual Cortex Male 3mo 21ID,Visual Cortex,Male,3.0,BulkSeq_vis_21,Visual Cortex,Male,3.0,6695.6875,-3126.0712890625,16,14,14558,visual cortex,True
+GSM6527972,Visual Cortex Male 15mo 22ID,Visual Cortex,Male,15.0,BulkSeq_vis_22,Visual Cortex,Male,15.0,6643.1875,-3254.933349609375,16,15,14557,visual cortex,True
+GSM6527973,Visual Cortex Male 18mo 23ID,Visual Cortex,Male,18.0,BulkSeq_vis_23,Visual Cortex,Male,18.0,7802.875,-4169.46142578125,16,26,16857,visual cortex,True
+GSM6527974,Visual Cortex Male 21mo 24ID,Visual Cortex,Male,21.0,BulkSeq_vis_24,Visual Cortex,Male,21.0,7876.25,-4331.83349609375,16,27,17058,visual cortex,True
+GSM6527975,Visual Cortex Male 3mo 25ID,Visual Cortex,Male,3.0,BulkSeq_vis_25,Visual Cortex,Male,3.0,7245.125,-3809.184326171875,16,19,15748,visual cortex,True
+GSM6527976,Visual Cortex Male 15mo 26ID,Visual Cortex,Male,15.0,BulkSeq_vis_26,Visual Cortex,Male,15.0,7855.625,-4448.103515625,16,29,16891,visual cortex,True
+GSM6527977,Visual Cortex Male 18mo 27ID,Visual Cortex,Male,18.0,BulkSeq_vis_27,Visual Cortex,Male,18.0,8056.1875,-4523.603515625,16,29,17300,visual cortex,True
+GSM6527978,Visual Cortex Male 21mo 28ID,Visual Cortex,Male,21.0,BulkSeq_vis_28,Visual Cortex,Male,21.0,7385.8125,-3883.02392578125,16,21,15980,visual cortex,True
+GSM6527979,Visual Cortex Male 3mo 29ID,Visual Cortex,Male,3.0,BulkSeq_vis_29,Visual Cortex,Male,3.0,6308.125,-2451.5,16,10,13759,visual cortex,True
+GSM6527980,Visual Cortex Male 12mo 3ID,Visual Cortex,Male,12.0,BulkSeq_vis_3,Visual Cortex,Male,12.0,6543.625,-2716.115234375,16,13,14556,visual cortex,True
+GSM6527981,Visual Cortex Male 15mo 30ID,Visual Cortex,Male,15.0,BulkSeq_vis_30,Visual Cortex,Male,15.0,7357.5625,-4442.416748046875,16,24,15876,visual cortex,True
+GSM6527982,Visual Cortex Male 18mo 31ID,Visual Cortex,Male,18.0,BulkSeq_vis_31,Visual Cortex,Male,18.0,7646.625,-4312.333251953125,16,24,16462,visual cortex,True
+GSM6527983,Visual Cortex Male 21mo 32ID,Visual Cortex,Male,21.0,BulkSeq_vis_32,Visual Cortex,Male,21.0,7980.6875,-4776.09375,16,32,17333,visual cortex,True
+GSM6527984,Visual Cortex Male 3mo 33ID,Visual Cortex,Male,3.0,BulkSeq_vis_33,Visual Cortex,Male,3.0,8162.125,-4546.86669921875,16,30,17494,visual cortex,True
+GSM6527985,Visual Cortex Male 15mo 34ID,Visual Cortex,Male,15.0,BulkSeq_vis_34,Visual Cortex,Male,15.0,7439.5,-4230.4130859375,16,23,16104,visual cortex,True
+GSM6527986,Visual Cortex Male 18mo 35ID,Visual Cortex,Male,18.0,BulkSeq_vis_35,Visual Cortex,Male,18.0,7129.9375,-3869.89990234375,16,20,15538,visual cortex,True
+GSM6527987,Visual Cortex Male 21mo 36ID,Visual Cortex,Male,21.0,BulkSeq_vis_36,Visual Cortex,Male,21.0,7587.125,-4617.907470703125,16,27,16396,visual cortex,True
+GSM6527988,Visual Cortex Female 3mo 37ID,Visual Cortex,Female,3.0,BulkSeq_vis_37,Visual Cortex,Female,3.0,7267.8125,-3713.72216796875,16,18,15805,visual cortex,True
+GSM6527989,Visual Cortex Female 15mo 38ID,Visual Cortex,Female,15.0,BulkSeq_vis_38,Visual Cortex,Female,15.0,7498.5,-4145.0,16,24,16301,visual cortex,True
+GSM6527990,Visual Cortex Female 18mo 39ID,Visual Cortex,Female,18.0,BulkSeq_vis_39,Visual Cortex,Female,18.0,7829.75,-4236.3076171875,16,26,17037,visual cortex,True
+GSM6527991,Visual Cortex Female 12mo 4ID,Visual Cortex,Female,12.0,BulkSeq_vis_4,Visual Cortex,Female,12.0,6250.25,-1699.9091796875,16,11,13987,visual cortex,True
+GSM6527992,Visual Cortex Female 21mo 40ID,Visual Cortex,Female,21.0,BulkSeq_vis_40,Visual Cortex,Female,21.0,7998.0,-4374.0712890625,16,28,17218,visual cortex,True
+GSM6527993,Visual Cortex Female 3mo 41ID,Visual Cortex,Female,3.0,BulkSeq_vis_41,Visual Cortex,Female,3.0,8094.5625,-4623.370849609375,16,31,17344,visual cortex,True
+GSM6527994,Visual Cortex Female 15mo 42ID,Visual Cortex,Female,15.0,BulkSeq_vis_42,Visual Cortex,Female,15.0,8128.5625,-4535.93310546875,16,30,17517,visual cortex,True
+GSM6527995,Visual Cortex Female 18mo 43ID,Visual Cortex,Female,18.0,BulkSeq_vis_43,Visual Cortex,Female,18.0,7777.5,-4922.300048828125,16,30,16697,visual cortex,True
+GSM6527996,Visual Cortex Female 21mo 44ID,Visual Cortex,Female,21.0,BulkSeq_vis_44,Visual Cortex,Female,21.0,7630.375,-4562.730712890625,16,26,16521,visual cortex,True
+GSM6527997,Visual Cortex Female 3mo 45ID,Visual Cortex,Female,3.0,BulkSeq_vis_45,Visual Cortex,Female,3.0,7815.3125,-4374.708251953125,16,24,16663,visual cortex,True
+GSM6527998,Visual Cortex Female 15mo 46ID,Visual Cortex,Female,15.0,BulkSeq_vis_46,Visual Cortex,Female,15.0,6839.0,-3217.75,16,16,15197,visual cortex,True
+GSM6527999,Visual Cortex Female 18mo 47ID,Visual Cortex,Female,18.0,BulkSeq_vis_47,Visual Cortex,Female,18.0,7068.0625,-3939.447265625,16,19,15460,visual cortex,True
+GSM6528000,Visual Cortex Female 21mo 48ID,Visual Cortex,Female,21.0,BulkSeq_vis_48,Visual Cortex,Female,21.0,7097.625,-4090.631591796875,16,19,15551,visual cortex,True
+GSM6528001,Visual Cortex Female 3mo 49ID,Visual Cortex,Female,3.0,BulkSeq_vis_49,Visual Cortex,Female,3.0,7614.875,-3871.0908203125,16,22,16421,visual cortex,True
+GSM6528002,Visual Cortex Female 15mo 50ID,Visual Cortex,Female,15.0,BulkSeq_vis_50,Visual Cortex,Female,15.0,7684.875,-3908.19580078125,16,23,16666,visual cortex,True
+GSM6528003,Visual Cortex Female 18mo 51ID,Visual Cortex,Female,18.0,BulkSeq_vis_51,Visual Cortex,Female,18.0,7359.8125,-4330.636474609375,16,22,15904,visual cortex,True
+GSM6528004,Visual Cortex Female 21mo 52ID,Visual Cortex,Female,21.0,BulkSeq_vis_52,Visual Cortex,Female,21.0,8145.8125,-4733.661376953125,16,31,17326,visual cortex,True
+GSM6528005,Visual Cortex Female 3mo 53ID,Visual Cortex,Female,3.0,BulkSeq_vis_53,Visual Cortex,Female,3.0,7380.4375,-3982.04541015625,16,22,16127,visual cortex,True
+GSM6528006,Visual Cortex Female 15mo 54ID,Visual Cortex,Female,15.0,BulkSeq_vis_54,Visual Cortex,Female,15.0,7195.0,-3975.761962890625,16,21,15691,visual cortex,True
+GSM6528007,Visual Cortex Female 18mo 55ID,Visual Cortex,Female,18.0,BulkSeq_vis_55,Visual Cortex,Female,18.0,7590.4375,-4459.333251953125,16,24,16420,visual cortex,True
+GSM6528008,Visual Cortex Female 21mo 56ID,Visual Cortex,Female,21.0,BulkSeq_vis_56,Visual Cortex,Female,21.0,7227.6875,-3738.28955078125,16,19,15674,visual cortex,True
+GSM6528009,Visual Cortex Male 28mo 57ID,Visual Cortex,Male,28.0,BulkSeq_vis_57,Visual Cortex,Male,28.0,7454.125,-3954.76171875,16,21,16435,visual cortex,True
+GSM6528010,Visual Cortex Male 28mo 58ID,Visual Cortex,Male,28.0,BulkSeq_vis_58,Visual Cortex,Male,28.0,6928.0625,-4056.71435546875,16,21,15257,visual cortex,True
+GSM6528011,Visual Cortex Male 28mo 59ID,Visual Cortex,Male,28.0,BulkSeq_vis_59,Visual Cortex,Male,28.0,7908.75,-4762.0,16,28,17290,visual cortex,True
+GSM6528012,Visual Cortex Male 12mo 6ID,Visual Cortex,Male,12.0,BulkSeq_vis_6,Visual Cortex,Male,12.0,7415.875,-4397.875,16,24,16169,visual cortex,True
+GSM6528013,Visual Cortex Female 12mo 7ID,Visual Cortex,Female,12.0,BulkSeq_vis_7,Visual Cortex,Female,12.0,7419.6875,-3771.5,16,21,15950,visual cortex,True
+GSM6528014,Visual Cortex Male 26mo 8ID,Visual Cortex,Male,26.0,BulkSeq_vis_8,Visual Cortex,Male,26.0,7937.25,-4547.982666015625,16,29,17188,visual cortex,True

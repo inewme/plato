@@ -1,0 +1,2 @@
+enc4_cortex_sn_2mo,hahn_bulk_cortex_3mo_mean,hahn_bulk_cortex_3mo_sd,hahn_n,hahn_3mo_male_mean,hahn_3mo_male_n,hahn_3mo_female_mean,hahn_3mo_female_n,tms_facs_brain_3mo,verdict
+468.5,7105.6,535.4,49,7160.3,24,7053.1,25,851.1,"outside_all_bands: Hahn@3mo=7105.6 outside [450,900] -> cross-modal offset dominates; triangle unsolved (recorded honestly)"

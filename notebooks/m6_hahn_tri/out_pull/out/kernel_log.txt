@@ -1,0 +1,61 @@
+[03:48:54] == prereg ==
+[03:48:54] triangulation bands: Hahn@3mo cortex in [450,550]->TMS_FACS_specific; [700,900]->real_rise; (550,700)->cross_modal_triangle_unsolved; else->outside_bands_cross_modal_dominates
+[03:48:54] primary panel = synaptic 16 (same as joint-curve anchors 469/851); FUNCTIONAL_MARKERS 44 = applicability check only
+[03:48:55] counts table downloaded: 20190291 bytes
+[03:49:30] GSM SOFT fetched: 2222255 chars
+[03:49:31] parsed 847 GSM records
+[03:49:31] GSM parse: colname missing=0; age missing=0; sex missing=0; region missing=0
+[03:49:31] title vs characteristics cross-check consistent: 847/847
+[03:49:33] counts table: 21076 genes x 847 sample columns
+[03:49:33] colname duplicates in meta: 0; matched to counts columns: 847/847
+[03:49:33] gene symbol duplicates in counts index: 0
+[03:49:33] matrix (genes x samples): (21076, 847); library size median: 6.72M raw counts
+[03:49:36] panel gene coverage in counts: synaptic 16/16; functional_markers 42/44
+[03:49:36] ndet synaptic per sample: min=15 median=16.0 max=16 (NaN-forced samples: 0)
+[03:49:36] ndet functional44 per sample: min=7 median=20.0 max=36 (NaN-forced samples: 0)
+[03:49:36] == all 15 regions ==
+[03:49:36] region
+Caudate putamen            58
+Cerebellum                 58
+Choroid Plexus             57
+Corpus callosum            57
+Entorhinal cortex          51
+Hippocampus (anterior)     57
+Hippocampus (posterior)    58
+Hypothalamus               55
+Medulla                    58
+Motor cortex               59
+Olfactory bulb             58
+Pons                       51
+Subventricular zone        55
+Thalamus                   59
+Visual Cortex              56
+[03:49:36] cortex subset regions: ['Entorhinal cortex', 'Hippocampus (anterior)', 'Hippocampus (posterior)', 'Motor cortex', 'Visual Cortex']
+[03:49:36] cortex samples: 281/847
+[03:49:36] per-sample table written
+[03:49:36] Hahn@3mo cortex synaptic: mean=7105.6 sd=535.4 n=49 (M n=24 mean=7160.3; F n=25 mean=7053.1)
+[03:49:36] anchors: ENC4 sn cortex@2mo=469; TMS FACS brain@3mo=851
+[03:49:36] TRIANGULATION VERDICT: outside_all_bands: Hahn@3mo=7105.6 outside [450,900] -> cross-modal offset dominates; triangle unsolved (recorded honestly)
+[03:49:36] == per-region @3mo (synaptic panel) ==
+[03:49:36]                  region  n        mean         sd
+      Entorhinal cortex  9 6773.597222 402.904413
+ Hippocampus (anterior) 10 7196.700000 746.209282
+Hippocampus (posterior) 10 7060.106250 311.661275
+           Motor cortex 10 7011.487500 317.276756
+          Visual Cortex 10 7452.906250 603.787234
+[03:49:36] functional44 @3mo cortex: mean=-3833.3 sd=608.3 n=49 ndet min=7 -> liver-functional construct in brain is a rank-position artifact (low-expression liver genes rank near bottom of 21076 genes); NOT a brain maturity measure (recorded honestly)
+[03:49:38] cortex trajectory direction: spearman(age, syn) rho=0.145 p=1.51e-02 (aging decline expected)
+[03:49:38] cortex_all_sexes: linear BIC=3494.14; 1-break BIC=3496.68; delta_bic=-2.55
+[03:49:38] cortex_all_sexes: no breakpoint supported (trajectory stays monotonic/linear)
+[03:49:38] cortex_male_only: linear BIC=1989.87; 1-break BIC=1991.90; delta_bic=-2.03
+[03:49:38] cortex_male_only: no breakpoint supported (trajectory stays monotonic/linear)
+[03:49:38] == cortex per-age (all sexes, syn panel) ==
+[03:49:38]  age_months  n        mean         sd
+        3.0 49 7105.599490 535.448150
+       12.0 44 7013.464489 450.571843
+       15.0 49 7066.048469 518.096936
+       18.0 48 7161.708333 491.598277
+       21.0 54 7211.216435 508.170542
+       26.0 22 7197.301136 449.862589
+       28.0 15 7301.662500 398.509419
+[03:49:38] TMS facs 18->24mo relative change: -8.7% | Hahn cortex 18->28mo: 2.0% (mutual corroboration context)

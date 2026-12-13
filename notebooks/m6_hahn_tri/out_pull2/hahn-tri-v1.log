@@ -1,0 +1,84 @@
+[{"stream_name":"stdout","time":4.038197637,"data":"[03:54:23] == prereg ==\n"}
+,{"stream_name":"stdout","time":4.038427015,"data":"[03:54:23] triangulation bands: Hahn@3mo cortex in [450,550]-\u003eTMS_FACS_specific; [700,900]-\u003ereal_rise; (550,700)-\u003ecross_modal_triangle_unsolved; else-\u003eoutside_bands_cross_modal_dominates\n"}
+,{"stream_name":"stdout","time":4.038443012,"data":"[03:54:23] primary panel = synaptic 16 (same as joint-curve anchors 469/851); FUNCTIONAL_MARKERS 44 = applicability check only\n"}
+,{"stream_name":"stdout","time":5.418628558,"data":"[03:54:25] counts table downloaded: 20190291 bytes\n"}
+,{"stream_name":"stdout","time":35.602945623,"data":"[03:54:55] GSM SOFT fetched: 2222255 chars\n"}
+,{"stream_name":"stdout","time":35.626791951,"data":"[03:54:55] parsed 847 GSM records\n"}
+,{"stream_name":"stdout","time":35.663496127,"data":"[03:54:55] GSM parse: colname missing=0; age missing=0; sex missing=0; region missing=0\n"}
+,{"stream_name":"stdout","time":35.667117379,"data":"[03:54:55] title vs characteristics cross-check consistent: 847/847\n"}
+,{"stream_name":"stdout","time":37.76783005,"data":"[03:54:57] counts table: 21076 genes x 847 sample columns\n"}
+,{"stream_name":"stdout","time":37.778427158,"data":"[03:54:57] colname duplicates in meta: 0; matched to counts columns: 847/847\n"}
+,{"stream_name":"stdout","time":37.784460915,"data":"[03:54:57] gene symbol duplicates in counts index: 0\n"}
+,{"stream_name":"stdout","time":37.933488064,"data":"[03:54:57] matrix (genes x samples): (21076, 847); library size median: 6.72M raw counts\n"}
+,{"stream_name":"stdout","time":41.517667994,"data":"[03:55:01] panel gene coverage in counts: synaptic 16/16; functional_markers 42/44\n"}
+,{"stream_name":"stdout","time":41.518221532,"data":"[03:55:01] ndet synaptic per sample: min=15 median=16.0 max=16 (NaN-forced samples: 0)\n"}
+,{"stream_name":"stdout","time":41.519289172,"data":"[03:55:01] ndet functional44 per sample: min=7 median=20.0 max=36 (NaN-forced samples: 0)\n"}
+,{"stream_name":"stdout","time":41.536117148,"data":"[03:55:01] == all 15 regions ==\n"}
+,{"stream_name":"stdout","time":41.544852662,"data":"[03:55:01] region\n"}
+,{"stream_name":"stdout","time":41.544887074,"data":"Caudate putamen            58\n"}
+,{"stream_name":"stdout","time":41.544894061,"data":"Cerebellum                 58\n"}
+,{"stream_name":"stdout","time":41.544899472,"data":"Choroid Plexus             57\n"}
+,{"stream_name":"stdout","time":41.544912252,"data":"Corpus callosum            57\n"}
+,{"stream_name":"stdout","time":41.544916013,"data":"Entorhinal cortex          51\n"}
+,{"stream_name":"stdout","time":41.544919449,"data":"Hippocampus (anterior)     57\n"}
+,{"stream_name":"stdout","time":41.5449229,"data":"Hippocampus (posterior)    58\n"}
+,{"stream_name":"stdout","time":41.544926561,"data":"Hypothalamus               55\n"}
+,{"stream_name":"stdout","time":41.544930071,"data":"Medulla                    58\n"}
+,{"stream_name":"stdout","time":41.544933349,"data":"Motor cortex               59\n"}
+,{"stream_name":"stdout","time":41.544936706,"data":"Olfactory bulb             58\n"}
+,{"stream_name":"stdout","time":41.544940033,"data":"Pons                       51\n"}
+,{"stream_name":"stdout","time":41.544943378,"data":"Subventricular zone        55\n"}
+,{"stream_name":"stdout","time":41.544946657,"data":"Thalamus                   59\n"}
+,{"stream_name":"stdout","time":41.544950105,"data":"Visual Cortex              56\n"}
+,{"stream_name":"stdout","time":41.545812435,"data":"[03:55:01] cortex subset regions: ['Entorhinal cortex', 'Hippocampus (anterior)', 'Hippocampus (posterior)', 'Motor cortex', 'Visual Cortex']\n"}
+,{"stream_name":"stdout","time":41.545901058,"data":"[03:55:01] cortex samples: 281/847\n"}
+,{"stream_name":"stdout","time":41.56496159,"data":"[03:55:01] per-sample table written\n"}
+,{"stream_name":"stdout","time":41.572520334000004,"data":"[03:55:01] Hahn@3mo cortex synaptic: mean=7105.6 sd=535.4 n=49 (M n=24 mean=7160.3; F n=25 mean=7053.1)\n"}
+,{"stream_name":"stdout","time":41.572553898,"data":"[03:55:01] anchors: ENC4 sn cortex@2mo=469; TMS FACS brain@3mo=851\n"}
+,{"stream_name":"stdout","time":41.57256159,"data":"[03:55:01] TRIANGULATION VERDICT: outside_all_bands: Hahn@3mo=7105.6 outside [450,900] -\u003e cross-modal offset dominates; triangle unsolved (recorded honestly)\n"}
+,{"stream_name":"stdout","time":41.591249288,"data":"[03:55:01] == per-region @3mo (synaptic panel) ==\n"}
+,{"stream_name":"stdout","time":41.598057903,"data":"[03:55:01]                  region  n        mean         sd\n"}
+,{"stream_name":"stdout","time":41.598090374,"data":"      Entorhinal cortex  9 6773.597222 402.904413\n"}
+,{"stream_name":"stdout","time":41.598096482,"data":" Hippocampus (anterior) 10 7196.700000 746.209282\n"}
+,{"stream_name":"stdout","time":41.598100929,"data":"Hippocampus (posterior) 10 7060.106250 311.661275\n"}
+,{"stream_name":"stdout","time":41.598105096,"data":"           Motor cortex 10 7011.487500 317.276756\n"}
+,{"stream_name":"stdout","time":41.598109098,"data":"          Visual Cortex 10 7452.906250 603.787234\n"}
+,{"stream_name":"stdout","time":41.612770164,"data":"[03:55:01] functional44 @3mo cortex: mean=-3833.3 sd=608.3 n=49 ndet min=7 -\u003e liver-functional construct in brain is a rank-position artifact (low-expression liver genes rank near bottom of 21076 genes); NOT a brain maturity measure (recorded honestly)\n"}
+,{"stream_name":"stdout","time":43.625263047,"data":"[03:55:03] cortex trajectory direction: spearman(age, syn) rho=0.145 p=1.51e-02 (aging decline expected)\n"}
+,{"stream_name":"stdout","time":43.658536887,"data":"[03:55:03] cortex_all_sexes: linear BIC=3494.14; 1-break BIC=3496.68; delta_bic=-2.55\n"}
+,{"stream_name":"stdout","time":43.658573441,"data":"[03:55:03] cortex_all_sexes: no breakpoint supported (trajectory stays monotonic/linear)\n"}
+,{"stream_name":"stdout","time":43.671027452,"data":"[03:55:03] cortex_male_only: linear BIC=1989.87; 1-break BIC=1991.90; delta_bic=-2.03\n"}
+,{"stream_name":"stdout","time":43.671062154,"data":"[03:55:03] cortex_male_only: no breakpoint supported (trajectory stays monotonic/linear)\n"}
+,{"stream_name":"stdout","time":43.678438996,"data":"[03:55:03] == cortex per-age (all sexes, syn panel) ==\n"}
+,{"stream_name":"stdout","time":43.680439188,"data":"[03:55:03]  age_months  n        mean         sd\n"}
+,{"stream_name":"stdout","time":43.68047058,"data":"        3.0 49 7105.599490 535.448150\n"}
+,{"stream_name":"stdout","time":43.680477418,"data":"       12.0 44 7013.464489 450.571843\n"}
+,{"stream_name":"stdout","time":43.680482713,"data":"       15.0 49 7066.048469 518.096936\n"}
+,{"stream_name":"stdout","time":43.680488865,"data":"       18.0 48 7161.708333 491.598277\n"}
+,{"stream_name":"stdout","time":43.680494026,"data":"       21.0 54 7211.216435 508.170542\n"}
+,{"stream_name":"stdout","time":43.680498459,"data":"       26.0 22 7197.301136 449.862589\n"}
+,{"stream_name":"stdout","time":43.680502888,"data":"       28.0 15 7301.662500 398.509419\n"}
+,{"stream_name":"stdout","time":43.682282425,"data":"[03:55:03] TMS facs 18-\u003e24mo relative change: -8.7% | Hahn cortex 18-\u003e28mo: 2.0% (mutual corroboration context)\n"}
+,{"stream_name":"stderr","time":44.707847985,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":44.708800687,"data":"  File \"/kaggle/src/script.py\", line 327, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":44.70885847,"data":"    ax.errorbar(tp_mean.age_months, tp_mean.mean, yerr=tp_mean.sd, fmt=\"o-\", capsize=3,\n"}
+,{"stream_name":"stderr","time":44.708865937,"data":"    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":44.708870761,"data":"                color=\"C0\", label=\"Hahn cortex all sexes (mean +/- SD)\")\n"}
+,{"stream_name":"stderr","time":44.708951692,"data":"                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":44.708959393,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/_api/deprecation.py\", line 453, in wrapper\n"}
+,{"stream_name":"stderr","time":44.70896435,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":44.708968813,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/__init__.py\", line 1521, in inner\n"}
+,{"stream_name":"stderr","time":44.708973398,"data":"    return func(\n"}
+,{"stream_name":"stderr","time":44.708977714,"data":"        ax,\n"}
+,{"stream_name":"stderr","time":44.708982101,"data":"        *map(cbook.sanitize_sequence, args),\n"}
+,{"stream_name":"stderr","time":44.708986604,"data":"        **{k: cbook.sanitize_sequence(v) for k, v in kwargs.items()})\n"}
+,{"stream_name":"stderr","time":44.708990645,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/axes/_axes.py\", line 3687, in errorbar\n"}
+,{"stream_name":"stderr","time":44.708995084,"data":"    raise ValueError(\"'x' and 'y' must have the same size\")\n"}
+,{"stream_name":"stderr","time":44.708999714,"data":"ValueError: 'x' and 'y' must have the same size\n"}
+,{"stream_name":"stderr","time":48.228328239,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":48.228387031,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":48.628283952,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":48.628316599,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":50.92991109,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":52.525955152,"data":"[NbConvertApp] Writing 372151 bytes to __results__.html\n"}
+]

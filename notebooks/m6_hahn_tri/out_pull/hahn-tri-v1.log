@@ -1,0 +1,110 @@
+[{"stream_name":"stdout","time":3.978101129,"data":"[03:48:54] == prereg ==\n"}
+,{"stream_name":"stdout","time":3.978184434,"data":"[03:48:54] triangulation bands: Hahn@3mo cortex in [450,550]-\u003eTMS_FACS_specific; [700,900]-\u003ereal_rise; (550,700)-\u003ecross_modal_triangle_unsolved; else-\u003eoutside_bands_cross_modal_dominates\n"}
+,{"stream_name":"stdout","time":3.978195067,"data":"[03:48:54] primary panel = synaptic 16 (same as joint-curve anchors 469/851); FUNCTIONAL_MARKERS 44 = applicability check only\n"}
+,{"stream_name":"stdout","time":5.290389866,"data":"[03:48:55] counts table downloaded: 20190291 bytes\n"}
+,{"stream_name":"stdout","time":40.686690605,"data":"[03:49:30] GSM SOFT fetched: 2222255 chars\n"}
+,{"stream_name":"stdout","time":40.71104213,"data":"[03:49:31] parsed 847 GSM records\n"}
+,{"stream_name":"stdout","time":40.743800599,"data":"[03:49:31] GSM parse: colname missing=0; age missing=0; sex missing=0; region missing=0\n"}
+,{"stream_name":"stdout","time":40.747883061,"data":"[03:49:31] title vs characteristics cross-check consistent: 847/847\n"}
+,{"stream_name":"stdout","time":42.870582316,"data":"[03:49:33] counts table: 21076 genes x 847 sample columns\n"}
+,{"stream_name":"stdout","time":42.881137645,"data":"[03:49:33] colname duplicates in meta: 0; matched to counts columns: 847/847\n"}
+,{"stream_name":"stdout","time":42.88723517,"data":"[03:49:33] gene symbol duplicates in counts index: 0\n"}
+,{"stream_name":"stdout","time":43.026505014,"data":"[03:49:33] matrix (genes x samples): (21076, 847); library size median: 6.72M raw counts\n"}
+,{"stream_name":"stdout","time":46.547842937,"data":"[03:49:36] panel gene coverage in counts: synaptic 16/16; functional_markers 42/44\n"}
+,{"stream_name":"stdout","time":46.548230675,"data":"[03:49:36] ndet synaptic per sample: min=15 median=16.0 max=16 (NaN-forced samples: 0)\n"}
+,{"stream_name":"stdout","time":46.548710644,"data":"[03:49:36] ndet functional44 per sample: min=7 median=20.0 max=36 (NaN-forced samples: 0)\n"}
+,{"stream_name":"stdout","time":46.566175105,"data":"[03:49:36] == all 15 regions ==\n"}
+,{"stream_name":"stdout","time":46.574221825,"data":"[03:49:36] region\n"}
+,{"stream_name":"stdout","time":46.57427345,"data":"Caudate putamen            58\n"}
+,{"stream_name":"stdout","time":46.574280808,"data":"Cerebellum                 58\n"}
+,{"stream_name":"stdout","time":46.57428699,"data":"Choroid Plexus             57\n"}
+,{"stream_name":"stdout","time":46.574292044,"data":"Corpus callosum            57\n"}
+,{"stream_name":"stdout","time":46.57429692,"data":"Entorhinal cortex          51\n"}
+,{"stream_name":"stdout","time":46.574304123,"data":"Hippocampus (anterior)     57\n"}
+,{"stream_name":"stdout","time":46.574312968,"data":"Hippocampus (posterior)    58\n"}
+,{"stream_name":"stdout","time":46.574316633,"data":"Hypothalamus               55\n"}
+,{"stream_name":"stdout","time":46.574319825,"data":"Medulla                    58\n"}
+,{"stream_name":"stdout","time":46.574323022,"data":"Motor cortex               59\n"}
+,{"stream_name":"stdout","time":46.574326527,"data":"Olfactory bulb             58\n"}
+,{"stream_name":"stdout","time":46.574347273,"data":"Pons                       51\n"}
+,{"stream_name":"stdout","time":46.574352232,"data":"Subventricular zone        55\n"}
+,{"stream_name":"stdout","time":46.574355626,"data":"Thalamus                   59\n"}
+,{"stream_name":"stdout","time":46.574358969,"data":"Visual Cortex              56\n"}
+,{"stream_name":"stdout","time":46.575002235,"data":"[03:49:36] cortex subset regions: ['Entorhinal cortex', 'Hippocampus (anterior)', 'Hippocampus (posterior)', 'Motor cortex', 'Visual Cortex']\n"}
+,{"stream_name":"stdout","time":46.57521585,"data":"[03:49:36] cortex samples: 281/847\n"}
+,{"stream_name":"stdout","time":46.595143702,"data":"[03:49:36] per-sample table written\n"}
+,{"stream_name":"stdout","time":46.601269437,"data":"[03:49:36] Hahn@3mo cortex synaptic: mean=7105.6 sd=535.4 n=49 (M n=24 mean=7160.3; F n=25 mean=7053.1)\n"}
+,{"stream_name":"stdout","time":46.601330124,"data":"[03:49:36] anchors: ENC4 sn cortex@2mo=469; TMS FACS brain@3mo=851\n"}
+,{"stream_name":"stdout","time":46.601358512,"data":"[03:49:36] TRIANGULATION VERDICT: outside_all_bands: Hahn@3mo=7105.6 outside [450,900] -\u003e cross-modal offset dominates; triangle unsolved (recorded honestly)\n"}
+,{"stream_name":"stdout","time":46.616865642,"data":"[03:49:36] == per-region @3mo (synaptic panel) ==\n"}
+,{"stream_name":"stdout","time":46.623493652,"data":"[03:49:36]                  region  n        mean         sd\n"}
+,{"stream_name":"stdout","time":46.623524212,"data":"      Entorhinal cortex  9 6773.597222 402.904413\n"}
+,{"stream_name":"stdout","time":46.623529767,"data":" Hippocampus (anterior) 10 7196.700000 746.209282\n"}
+,{"stream_name":"stdout","time":46.623558126,"data":"Hippocampus (posterior) 10 7060.106250 311.661275\n"}
+,{"stream_name":"stdout","time":46.623563059,"data":"           Motor cortex 10 7011.487500 317.276756\n"}
+,{"stream_name":"stdout","time":46.623567812,"data":"          Visual Cortex 10 7452.906250 603.787234\n"}
+,{"stream_name":"stdout","time":46.637200395,"data":"[03:49:36] functional44 @3mo cortex: mean=-3833.3 sd=608.3 n=49 ndet min=7 -\u003e liver-functional construct in brain is a rank-position artifact (low-expression liver genes rank near bottom of 21076 genes); NOT a brain maturity measure (recorded honestly)\n"}
+,{"stream_name":"stdout","time":48.493748422,"data":"[03:49:38] cortex trajectory direction: spearman(age, syn) rho=0.145 p=1.51e-02 (aging decline expected)\n"}
+,{"stream_name":"stdout","time":48.524290407,"data":"[03:49:38] cortex_all_sexes: linear BIC=3494.14; 1-break BIC=3496.68; delta_bic=-2.55\n"}
+,{"stream_name":"stdout","time":48.524342894,"data":"[03:49:38] cortex_all_sexes: no breakpoint supported (trajectory stays monotonic/linear)\n"}
+,{"stream_name":"stdout","time":48.536429565,"data":"[03:49:38] cortex_male_only: linear BIC=1989.87; 1-break BIC=1991.90; delta_bic=-2.03\n"}
+,{"stream_name":"stdout","time":48.536469183,"data":"[03:49:38] cortex_male_only: no breakpoint supported (trajectory stays monotonic/linear)\n"}
+,{"stream_name":"stdout","time":48.544204458,"data":"[03:49:38] == cortex per-age (all sexes, syn panel) ==\n"}
+,{"stream_name":"stdout","time":48.546207597,"data":"[03:49:38]  age_months  n        mean         sd\n"}
+,{"stream_name":"stdout","time":48.546237258,"data":"        3.0 49 7105.599490 535.448150\n"}
+,{"stream_name":"stdout","time":48.54624312,"data":"       12.0 44 7013.464489 450.571843\n"}
+,{"stream_name":"stdout","time":48.546247788,"data":"       15.0 49 7066.048469 518.096936\n"}
+,{"stream_name":"stdout","time":48.546252588,"data":"       18.0 48 7161.708333 491.598277\n"}
+,{"stream_name":"stdout","time":48.546257128,"data":"       21.0 54 7211.216435 508.170542\n"}
+,{"stream_name":"stdout","time":48.546260983,"data":"       26.0 22 7197.301136 449.862589\n"}
+,{"stream_name":"stdout","time":48.546264822,"data":"       28.0 15 7301.662500 398.509419\n"}
+,{"stream_name":"stdout","time":48.5481795,"data":"[03:49:38] TMS facs 18-\u003e24mo relative change: -8.7% | Hahn cortex 18-\u003e28mo: 2.0% (mutual corroboration context)\n"}
+,{"stream_name":"stderr","time":49.530898774,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":49.533108181,"data":"  File \"/kaggle/src/script.py\", line 319, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":49.533159629,"data":"    ax.errorbar([3], [h3_mean], yerr=[h3_sd], fmt=\"s\", color=\"C2\", capsize=4, s=80, zorder=3,\n"}
+,{"stream_name":"stderr","time":49.533166909,"data":"    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533171815,"data":"                label=f\"Hahn bulk cortex @3mo (n={h3_n})\")\n"}
+,{"stream_name":"stderr","time":49.533176369,"data":"                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533180486,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/_api/deprecation.py\", line 453, in wrapper\n"}
+,{"stream_name":"stderr","time":49.53318486,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":49.533189325,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/__init__.py\", line 1521, in inner\n"}
+,{"stream_name":"stderr","time":49.533193449,"data":"    return func(\n"}
+,{"stream_name":"stderr","time":49.533197178,"data":"        ax,\n"}
+,{"stream_name":"stderr","time":49.53320049,"data":"        *map(cbook.sanitize_sequence, args),\n"}
+,{"stream_name":"stderr","time":49.533204091,"data":"        **{k: cbook.sanitize_sequence(v) for k, v in kwargs.items()})\n"}
+,{"stream_name":"stderr","time":49.533207789,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/axes/_axes.py\", line 3698, in errorbar\n"}
+,{"stream_name":"stderr","time":49.533212318,"data":"    (data_line, base_style), = self._get_lines._plot_args(\n"}
+,{"stream_name":"stderr","time":49.533216818,"data":"                               ~~~~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":49.533222034,"data":"        self, (x, y) if fmt == '' else (x, y, fmt), kwargs, return_kwargs=True)\n"}
+,{"stream_name":"stderr","time":49.533226452,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533230512,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/axes/_base.py\", line 544, in _plot_args\n"}
+,{"stream_name":"stderr","time":49.533234723,"data":"    return list(result)\n"}
+,{"stream_name":"stderr","time":49.533238885,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/axes/_base.py\", line 539, in \u003cgenexpr\u003e\n"}
+,{"stream_name":"stderr","time":49.53324377,"data":"    result = (make_artist(axes, x[:, j % ncx], y[:, j % ncy], kw,\n"}
+,{"stream_name":"stderr","time":49.533247771,"data":"              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533253673,"data":"                          {**kwargs, 'label': label})\n"}
+,{"stream_name":"stderr","time":49.533262475,"data":"                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533265347,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/axes/_base.py\", line 338, in _make_line\n"}
+,{"stream_name":"stderr","time":49.533268272,"data":"    seg = mlines.Line2D(x, y, **kw)\n"}
+,{"stream_name":"stderr","time":49.533270884,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/lines.py\", line 407, in __init__\n"}
+,{"stream_name":"stderr","time":49.533273718,"data":"    self._internal_update(kwargs)\n"}
+,{"stream_name":"stderr","time":49.533276434,"data":"    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533284305,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/artist.py\", line 1233, in _internal_update\n"}
+,{"stream_name":"stderr","time":49.533287172,"data":"    return self._update_props(\n"}
+,{"stream_name":"stderr","time":49.533295892,"data":"           ~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":49.533300303,"data":"        kwargs, \"{cls.__name__}.set() got an unexpected keyword argument \"\n"}
+,{"stream_name":"stderr","time":49.533303164,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533305881,"data":"        \"{prop_name!r}\")\n"}
+,{"stream_name":"stderr","time":49.533308564,"data":"        ^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":49.533311254,"data":"  File \"/usr/local/lib/python3.13/dist-packages/matplotlib/artist.py\", line 1206, in _update_props\n"}
+,{"stream_name":"stderr","time":49.533314001,"data":"    raise AttributeError(\n"}
+,{"stream_name":"stderr","time":49.533316577,"data":"        errfmt.format(cls=type(self), prop_name=k),\n"}
+,{"stream_name":"stderr","time":49.533319249,"data":"        name=k)\n"}
+,{"stream_name":"stderr","time":49.533321892000004,"data":"AttributeError: Line2D.set() got an unexpected keyword argument 's'\n"}
+,{"stream_name":"stderr","time":53.032410344,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":53.03245355,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":53.428528937,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":53.428563921,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":55.588567466,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":57.118543067,"data":"[NbConvertApp] Writing 372143 bytes to __results__.html\n"}
+]
