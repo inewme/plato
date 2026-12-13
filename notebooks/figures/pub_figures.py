@@ -61,7 +61,7 @@ ax = axes[0]
 agg = bulk.groupby("age_months")["func_score"].agg(["mean", "sem"])
 ax.errorbar(agg.index, agg["mean"], yerr=agg["sem"], fmt="s-", ms=4, lw=1.2,
             color="#4d4d4d", capsize=2)
-ax.set_title("Liver bulk func score\n(no monotonic trend; oscillates ~12k, M2 dev#10)")
+ax.set_title("(A) Liver bulk func score\n(no monotonic trend; oscillates ~12k, M2 dev#10)")
 ax.set_xlabel("age (months)"); ax.set_ylabel("func score")
 ax = axes[1]
 palette = {"hepatocyte": "#2a9d8f", "Kupffer cell": "#c0392b", "NK cell": "#8e44ad"}
@@ -77,9 +77,9 @@ for celltype, g in ct.groupby("cell_type"):
         ax.plot(g.age_m, g.func_mean, "o", ms=4, color=c, alpha=a, label=celltype)
 ax.set_yscale("symlog", linthresh=100)
 ax.axhline(0, color="#bbbbbb", lw=0.6)
-ax.set_title("Per-cell-type func score (hepatocyte flat;\nKupffer/NK drop — cell decline masked at bulk level)")
+ax.set_title("(B) Per-cell-type func score (hepatocyte flat;\nKupffer/NK drop — cell decline masked at bulk level)")
 ax.set_xlabel("age (months)"); ax.set_ylabel("func score (symlog)")
-ax.legend(fontsize=6, ncol=2)
+ax.legend(fontsize=6, ncol=2, loc="upper left", bbox_to_anchor=(0.0, -0.14), frameon=False)
 fig.suptitle("Aging-func signal is cell-type-specific: hepatocyte flat, Kupffer/NK drop; "
              "bulk func shows no net decline (male)", fontsize=9)
 fig.tight_layout(rect=[0, 0, 1, 0.92])

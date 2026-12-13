@@ -76,6 +76,7 @@
   <rect x="462" y="262" width="42" height="13" fill="#b23a48" opacity="0.35"/>
   <text x="512" y="273" class="key">CI [0.016, 0.411] mo</text>
   <text x="460" y="322" class="small">exploratory (FPKM) · high plateau holds at 2 mo</text>
+  <text x="460" y="340" class="small">(schematic curves; the CIs are the measured elements)</text>
 
   <!-- muscle mini-curve -->
   <text x="444" y="356" class="h2" fill="#0e7c7b">MUSCLE (ENCODE4 snRNA)</text>
