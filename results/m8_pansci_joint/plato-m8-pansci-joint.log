@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":4.13832764,"data":"ENCODE4 cortex frozen means: {'PND_04': np.float64(452.0), 'PND_10': np.float64(696.2), 'PND_14': np.float64(632.3), 'PND_25': np.float64(612.8), 'PND_36': np.float64(356.0), 'PNM_02': np.float64(427.5)}\n"}
+,{"stream_name":"stdout","time":4.938357885,"data":"sra uids: 2\n"}
+,{"stream_name":"stdout","time":6.51138704,"data":"runs parsed: 0 | example: None\n"}
+,{"stream_name":"stdout","time":6.511902729,"data":"plates mapped: 0 of 192 expected\n"}
+,{"stream_name":"stdout","time":6.541502183,"data":"BLOCKER: SRA biosample attributes do not yield plate-\u003eage mapping (dumped raw runs for audit)\n"}
+,{"stream_name":"stderr","time":6.542535128,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":6.543352896,"data":"  File \"/kaggle/src/script.py\", line 337, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":6.543379356,"data":"    write_blocker(\"SRA biosample attributes do not yield plate-\u003eage mapping (dumped raw runs for audit)\",\n"}
+,{"stream_name":"stderr","time":6.543385362,"data":"    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.5433901,"data":"                  {\"plates_mapped\": len(plate_meta)})\n"}
+,{"stream_name":"stderr","time":6.543394378,"data":"                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.54339847,"data":"  File \"/kaggle/src/script.py\", line 256, in write_blocker\n"}
+,{"stream_name":"stderr","time":6.543402674,"data":"    row = {\"blocker\": msg, \"cell_annot_cols\": None if cell_annot is None else list(cell_annot.columns),\n"}
+,{"stream_name":"stderr","time":6.543406716,"data":"                                                      ^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":6.543410601,"data":"NameError: name 'cell_annot' is not defined\n"}
+,{"stream_name":"stderr","time":10.28770143,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10.287736429,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10.776103992,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10.776141913,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":13.239319726,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15.248325249,"data":"[NbConvertApp] Writing 414375 bytes to __results__.html\n"}
+]

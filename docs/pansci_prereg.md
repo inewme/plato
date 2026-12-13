@@ -56,3 +56,7 @@ GEO 页面核实（2026-12-13）：
 - **激活**：作者裁决"能用 Kaggle 就用 Kaggle"+"该做就做"——选项 2 的"流式分块可达"经 Kaggle kernel 流式下载+流式扫描满足，按 reopen 条件进入 §2–§3 一次性执行。本节只登记激活与侦察情报，§2–§3 判据一字不改。
 - **侦察情报（非分析）**：GSE212606 处理数据为**单一全量稀疏矩阵**（官方 file-descriptions 核实：RNA_gene_count.txt，行=基因、列=全细胞；另有 RNA_cell_annotation.csv 含细胞类型标注）——tarfile 流式边解压边扫描恰好适配（目标基因行提取 + 逐核检出深度计数），不落盘全矩阵。metadata 路线：RNA_cell_annotation.csv + SRA runinfo（PRJNA876264，192 RNA runs）；年龄/基因型列在 kernel 内自动匹配，**匹配失败即输出 blocker 工件、不硬试**（预注册四分支的 (d)）。
 - **执行预算**：12.8 GB tar 流式扫描 + 1.5M 核计数 ≈ 1–2 小时 kernel 会话；Kaggle /tmp 无落盘需求。
+
+## 8. 执行 blocker 终局登记（2026-12-14，kernel v1–v8 后）
+
+按 reopen 条件执行尝试完成至 metadata 层即触发**真实 branch (d)**：数据可达性已全部打通（13.74 GB tar、MatrixMarket 格式、目标基因行提取路径、检出深度来自 annotation Gene_count/UMI_count 列），但年龄/基因型字段在 GEO annotation（17 列无 age/genotype；sample=EasySci_<plate>.<条码>）、SRA biosample attributes（实证无 age，collection_date=missing）、GEO suppl（无独立 metadata CSV）三层均不存在。逐版修正链与两次代码误触发 branch (d) 的区分、v6 plate 编号巧合性误判、剩余路径（论文 SI 表/29.8 GB h5ad obs/联系作者）全部登记于 results/m8_pansci_joint/pansci_blocker.md。**预注册判据 §2–§3 未被执行、一字未改**；脑侧平台起点 CI 维持不可估（E3 0/2 维持），reopen 条件不变。
