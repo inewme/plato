@@ -77,7 +77,7 @@
 11. Comparing postnatal development of gonadal hormones and associated social behaviors in rats, mice, and humans. Endocrinology. 2018;159(7):2596（围青春期窗表）。
 12. Does puberty mark a transition in sensitive periods for plasticity in the associative neocortex?（PubMed 27590721；阴道开启/首情/包皮分离数值）。
 13. Normal pubertal development: clinical aspects（Tanner 时点、青春期完成 16–18 岁）。
-14. Reorganization of adolescent prefrontal cortex circuitry is required for mouse cognitive maturation. Neuron. 2023（S0896-6273(23)00805-X）。
+14. Reorganization of adolescent prefrontal cortex circuitry is required for mouse cognitive maturation. Neuron. 2024;112(3):421-440.e7（doi:10.1016/j.neuron.2023.10.024；2023-11-17 在线发表；PII S0896-6273(23)00805-X）。
 15. A canonical trajectory of executive function maturation from adolescence to adulthood. Nat Commun. 2023（s41467-023-42540-8；18–20 岁达成人水平）。
 
 ## 8. 出处清单

@@ -27,9 +27,9 @@ for ax, organ in zip(axes, ORG_ORDER):
     agg = g.groupby("age_months")["aging_score"].agg(["mean", "sem", "count"])
     ax.errorbar(agg.index, agg["mean"], yerr=agg["sem"], fmt="o-", ms=3, lw=1,
                 color="#3465a4", ecolor="#9db8d9", capsize=2)
-    b1, s1 = np.polyfit(g.age_months, g.aging_score, 1)
+    slope, inter = np.polyfit(g.age_months, g.aging_score, 1)
     xs = np.array([agg.index.min(), agg.index.max()])
-    ax.plot(xs, b1 + s1 * xs, "--", lw=0.8, color="#c0392b")
+    ax.plot(xs, inter + slope * xs, "--", lw=0.8, color="#c0392b")
     tag = " (1-break)" if organ == "liver" else ""
     ax.set_title(LBL.get(organ, organ) + tag, fontweight="bold" if organ == "liver" else "normal")
 axes[13].set_xlabel("age (months)"); axes[0].set_ylabel("aging-axis score")
@@ -66,7 +66,7 @@ for celltype, g in ct.groupby("cell_type"):
     ax.plot(g.age_m, g.func_mean, "o-", ms=3, lw=lw, color=c, alpha=a, label=celltype)
 ax.set_yscale("symlog", linthresh=100)
 ax.axhline(0, color="#bbbbbb", lw=0.6)
-ax.set_title("Per-cell-type func score (hepatocyte flat;\nKupffer/NK drop — composition drives bulk)")
+ax.set_title("Per-cell-type func score (hepatocyte flat;\nKupffer/NK drop — cell decline masked at bulk level)")
 ax.set_xlabel("age (months)"); ax.set_ylabel("func score (symlog)")
 ax.legend(fontsize=6, ncol=2)
 fig.suptitle("Aging-func signal is cell-type-specific: hepatocyte flat, Kupffer/NK drop; "
@@ -87,16 +87,17 @@ for ax, organ in zip(axes, order):
     agg = g.groupby("age_bin_mid")["aging_score"].agg(["mean", "sem"])
     ax.errorbar(agg.index, agg["mean"], yerr=agg["sem"], fmt="o-", ms=3, lw=1,
                 color="#2c7fb8", ecolor="#a6cee3", capsize=2)
-    b1, s1 = np.polyfit(g.age_bin_mid, g.aging_score, 1)
+    slope, inter = np.polyfit(g.age_bin_mid, g.aging_score, 1)
     xs = np.array([24.5, 74.5])
-    ax.plot(xs, b1 + s1 * xs, "--", lw=0.8, color="#c0392b")
+    ax.plot(xs, inter + slope * xs, "--", lw=0.8, color="#c0392b")
     ax.set_title(organ.replace("_", " "), fontsize=8)
     ax.set_xticks(MID[::2])
 for ax in axes[10:]:
     ax.set_xlabel("age bin midpoint (years)")
 for ax in (axes[0], axes[5], axes[10]):
     ax.set_ylabel("aging-axis score")
-axes[-1].axis("off")
+for ax in axes[len(order):]:
+    ax.axis("off")
 fig.suptitle("Human adult aging-axis trajectories, 13 GTEx tissues (24.5-74.5 y; "
              "all near-linear: dBIC_1brk<6 in 13/13; red dashed = linear fit)", fontsize=9)
 fig.tight_layout(rect=[0, 0, 1, 0.94])
