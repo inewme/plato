@@ -1,0 +1,2 @@
+check,delta_bic_1brk,delta_bic_2brk,brk,m3_frozen_reference
+liver_M_aging_score_fast_fitter,8.62,3.04,6.0,"dBIC_1brk=8.6, t2 CI [4.5,16.5], HPD [4.5,13.5]"

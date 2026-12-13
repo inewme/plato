@@ -1,0 +1,49 @@
+[{"stream_name":"stdout","time":3.882954482,"data":"/tmp/geo/counts.csv.gz 40106215 bytes\n"}
+,{"stream_name":"stdout","time":4.066039981,"data":"/tmp/geo/meta.csv.gz 17294 bytes\n"}
+,{"stream_name":"stdout","time":4.126124592,"data":"mapped: {'BAT': 'BAT', 'GAT': 'GAT', 'MAT': 'MAT', 'SCAT': 'SCAT', 'Small_Intestine': 'small_intestine', 'Bone': 'bone', 'Brain': 'brain', 'Heart': 'heart', 'Kidney': 'kidney', 'Limb_Muscle': 'muscle', 'Liver': 'liver', 'Lung': 'lung', 'Marrow': 'marrow', 'Pancreas': 'pancreas', 'Skin': 'skin', 'Spleen': 'spleen', 'WBC': 'WBC'}\n"}
+,{"stream_name":"stdout","time":9.626277884,"data":"counts matrix: (54357, 933)\n"}
+,{"stream_name":"stdout","time":10.851837,"data":"panel coverage: aging_high 300/300, aging_low 300/300, func44 42/44\n"}
+,{"stream_name":"stdout","time":10.879686484,"data":"sample columns mapped: 933\n"}
+,{"stream_name":"stdout","time":11.193977044,"data":"BAT F: tested=37267 pass1=1162 (0.031) pass2=1702 (0.046)\n"}
+,{"stream_name":"stdout","time":12.10361994,"data":"BAT M: tested=36703 pass1=1293 (0.035) pass2=291 (0.008)\n"}
+,{"stream_name":"stdout","time":12.417035387,"data":"bone F: tested=48812 pass1=2671 (0.055) pass2=3975 (0.081)\n"}
+,{"stream_name":"stdout","time":13.625542018,"data":"bone M: tested=50281 pass1=1683 (0.033) pass2=766 (0.015)\n"}
+,{"stream_name":"stdout","time":13.96031217,"data":"brain F: tested=47578 pass1=1008 (0.021) pass2=913 (0.019)\n"}
+,{"stream_name":"stdout","time":15.182963775,"data":"brain M: tested=49573 pass1=1179 (0.024) pass2=390 (0.008)\n"}
+,{"stream_name":"stdout","time":15.459733215,"data":"GAT F: tested=42938 pass1=1516 (0.035) pass2=1855 (0.043)\n"}
+,{"stream_name":"stdout","time":16.571714076,"data":"GAT M: tested=46448 pass1=1645 (0.035) pass2=609 (0.013)\n"}
+,{"stream_name":"stdout","time":16.860802718,"data":"heart F: tested=47920 pass1=1230 (0.026) pass2=1269 (0.026)\n"}
+,{"stream_name":"stdout","time":17.996415034,"data":"heart M: tested=47587 pass1=2925 (0.061) pass2=818 (0.017)\n"}
+,{"stream_name":"stdout","time":18.288212062,"data":"kidney F: tested=45190 pass1=1755 (0.039) pass2=1426 (0.032)\n"}
+,{"stream_name":"stdout","time":19.384328193,"data":"kidney M: tested=45593 pass1=739 (0.016) pass2=285 (0.006)\n"}
+,{"stream_name":"stdout","time":19.60484513,"data":"muscle F: tested=33841 pass1=1048 (0.031) pass2=1030 (0.030)\n"}
+,{"stream_name":"stdout","time":20.412325875,"data":"muscle M: tested=35591 pass1=2408 (0.068) pass2=775 (0.022)\n"}
+,{"stream_name":"stdout","time":21.262008844,"data":"liver F: tested=39526 pass1=752 (0.019) pass2=931 (0.024)\n"}
+,{"stream_name":"stdout","time":22.717518051,"data":"liver M: tested=40073 pass1=1030 (0.026) pass2=327 (0.008)\n"}
+,{"stream_name":"stdout","time":23.018660953,"data":"lung F: tested=48222 pass1=3878 (0.080) pass2=3701 (0.077)\n"}
+,{"stream_name":"stdout","time":24.174627581,"data":"lung M: tested=49288 pass1=696 (0.014) pass2=274 (0.006)\n"}
+,{"stream_name":"stdout","time":24.47626338,"data":"MAT F: tested=47850 pass1=1450 (0.030) pass2=1035 (0.022)\n"}
+,{"stream_name":"stdout","time":25.666703578,"data":"MAT M: tested=48971 pass1=1418 (0.029) pass2=397 (0.008)\n"}
+,{"stream_name":"stdout","time":25.954003039,"data":"marrow F: tested=48097 pass1=1831 (0.038) pass2=2778 (0.058)\n"}
+,{"stream_name":"stdout","time":27.06672444,"data":"marrow M: tested=48538 pass1=515 (0.011) pass2=146 (0.003)\n"}
+,{"stream_name":"stdout","time":27.293681226,"data":"pancreas F: tested=36180 pass1=394 (0.011) pass2=1349 (0.037)\n"}
+,{"stream_name":"stdout","time":28.089398591,"data":"pancreas M: tested=35144 pass1=291 (0.008) pass2=73 (0.002)\n"}
+,{"stream_name":"stdout","time":28.392620222,"data":"SCAT F: tested=48301 pass1=2527 (0.052) pass2=2076 (0.043)\n"}
+,{"stream_name":"stdout","time":29.574420333,"data":"SCAT M: tested=48975 pass1=814 (0.017) pass2=364 (0.007)\n"}
+,{"stream_name":"stdout","time":29.881369702,"data":"skin F: tested=48749 pass1=480 (0.010) pass2=661 (0.014)\n"}
+,{"stream_name":"stdout","time":30.730258159,"data":"skin M: tested=50010 pass1=2518 (0.050) pass2=467 (0.009)\n"}
+,{"stream_name":"stdout","time":31.038061079,"data":"small_intestine F: tested=42585 pass1=3952 (0.093) pass2=2637 (0.062)\n"}
+,{"stream_name":"stdout","time":31.974963046,"data":"small_intestine M: tested=40121 pass1=1394 (0.035) pass2=567 (0.014)\n"}
+,{"stream_name":"stdout","time":32.245507914,"data":"spleen F: tested=43778 pass1=709 (0.016) pass2=1196 (0.027)\n"}
+,{"stream_name":"stdout","time":33.345626687,"data":"spleen M: tested=47160 pass1=475 (0.010) pass2=297 (0.006)\n"}
+,{"stream_name":"stdout","time":33.498563583,"data":"WBC F: tested=22153 pass1=242 (0.011) pass2=936 (0.042)\n"}
+,{"stream_name":"stdout","time":33.871885436,"data":"WBC M: tested=17831 pass1=194 (0.011) pass2=635 (0.036)\n"}
+,{"stream_name":"stdout","time":37.034167063,"data":"sanity: [{'check': 'liver_M_aging_score_fast_fitter', 'delta_bic_1brk': 8.62, 'delta_bic_2brk': 3.04, 'brk': 6.0, 'm3_frozen_reference': 'dBIC_1brk=8.6, t2 CI [4.5,16.5], HPD [4.5,13.5]'}]\n"}
+,{"stream_name":"stdout","time":37.870333205,"data":"DONE\n"}
+,{"stream_name":"stderr","time":40.9405304,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":40.94057428,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":41.252688916,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":41.252721954,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":43.035679235,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":44.277774145,"data":"[NbConvertApp] Writing 337110 bytes to __results__.html\n"}
+]
