@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m8-pansci-joint",
+  "title": "plato-m8-pansci-joint",
+  "code_file": "m8_pansci_joint.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets"],
+  "model_sources": []
+}
