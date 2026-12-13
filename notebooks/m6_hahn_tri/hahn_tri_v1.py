@@ -316,8 +316,8 @@ ax = axes[0]
 ax.axhspan(450, 550, color="0.85", zorder=0, label="band 450-550 (TMS-specific)")
 ax.axhspan(700, 900, color="0.75", zorder=0, label="band 700-900 (real rise)")
 ax.scatter([2], [ENC4_2M], color="C0", s=80, zorder=3, label="ENC4 sn cortex @2mo")
-ax.errorbar([3], [h3_mean], yerr=[h3_sd], fmt="s", color="C2", capsize=4, s=80, zorder=3,
-            label=f"Hahn bulk cortex @3mo (n={h3_n})")
+ax.errorbar([3], [h3_mean], yerr=[h3_sd], fmt="s", color="C2", capsize=4,
+            markersize=8, zorder=3, label=f"Hahn bulk cortex @3mo (n={h3_n})")
 ax.scatter([3], [TMS_3M], color="C3", marker="^", s=80, zorder=3, label="TMS FACS brain @3mo")
 ax.set_xticks([2, 3]); ax.set_xticklabels(["2mo", "3mo"])
 ax.set_ylabel("synaptic func rank_score"); ax.set_xlabel("age")
