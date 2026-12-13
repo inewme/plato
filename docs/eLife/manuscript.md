@@ -290,14 +290,14 @@ Every load-bearing number in the paper, with its archived artifact. All paths re
 
 ![Graphical abstract: four panels — (1) three-layer structure of the first-generation localization (completion point, conservative band, puberty landmark) with the 4-species tail pattern; (2) two wing-level measured CIs — liver [0.016, 0.411] months, muscle [0.833, 2.0] months — and cortex still rising at 2 months, converging on ≈ 2 months; (3) the preregistered audit — four gates plus the five-sweep radar close-out and the cross-cohort scale jump; (4) the minimal dual-marker specification that would convert conditional intervals into true intervals.](graphical_abstract.png){width=6.5in}
 
-**Figure 1.** Male bulk aging-axis trajectories across 17 mouse organs (GSE132040, ages 1–27 months). Dual breakpoints are supported in 0/17 organs; a single breakpoint passes ΔBIC ≥ 6 only in liver (deceleration, slope ratio 0.396) — downgraded to exploratory. This structure audit is the precision-boundary argument for the first-generation localization. (results/figures/fig1)
+**Figure 1.** Male bulk aging-axis trajectories across 17 mouse organs (GSE132040, ages 1–27 months, n = 4/age; error bars = SEM). Dual breakpoints are supported in 0/17 organs; a single breakpoint passes ΔBIC ≥ 6 only in liver (ΔBIC 8.6, deceleration, slope ratio 0.396) — downgraded to exploratory. Panel titles show per-organ ΔBIC(1-brk vs linear) from results/m3_atlas_batch/atlas_structure_verdicts.csv; a power simulation (results/m7_power_sim/) bounds the design's minimum detectable effect at ≈ 4σ terminal deviation. This structure audit is the precision-boundary argument for the first-generation localization.
 
 ![Figure 1](fig1_m3_17organ_trajectories.png){width=6.5in}
 
-**Figure 2.** Composition evidence pair: pooled hepatocyte functional scores are flat across 1–21 months while Kupffer and NK compartments fall sharply; bulk func shows no net change (oscillating around ~12,000) — cell-type-level decline is masked by the dominant flat hepatocyte signal and composition drift at the bulk level. (results/figures/fig2)
+**Figure 2.** Composition evidence pair: pooled hepatocyte functional scores are flat across 1–21 months while Kupffer and NK compartments fall sharply (sparse series plotted as markers only); bulk func shows no net change (oscillating around ~12,000) — cell-type-level decline is masked by the dominant flat hepatocyte signal and composition drift at the bulk level.
 
 ![Figure 2](fig2_liver_composition_pair.png){width=6.5in}
 
-**Figure 3.** Human adult aging axes (GTEx v8, 13 tissues, 24.5–74.5 years): near-linear in 13/13 tissues (ΔBIC_1brk < 6). No anchor below 20 years exists by design, so the human maturity-completion point is inestimable on public data. (results/figures/fig3)
+**Figure 3.** Human adult aging axes (GTEx v8, 13 tissues, 24.5–74.5 years; panel titles show per-tissue ΔBIC(1-brk) from results/m4_gtex/m4_gtex_verdicts.csv). Near-linear in 13/13 tissues (ΔBIC_1brk < 6; a power simulation bounds the minimum detectable effect at 1.5–3σ terminal deviation). No anchor below 20 years exists by design, so the human maturity-completion point is inestimable on public data.
 
 ![Figure 3](fig3_m4_gtex_13tissue_trajectories.png){width=6.5in}
