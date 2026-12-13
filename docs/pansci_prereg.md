@@ -50,3 +50,9 @@ GEO 页面核实（2026-12-13）：
 4. 等待 CZ CELLxGENE 或第三方便携版收录（登记为 reopen 条件：任一路径 ≤2 GB 出现即按本文档执行）。
 
 **Reopen 条件（冻结）**：上述任一选项使脑数据在 ≤2 GB 单文件或流式分块可达时，按本文档 §2–§3 一次性执行；执行前本文档不改一字（新增 deviation 记录除外）。
+
+## 7. Reopen 激活与偏差记录（2026-12-13，先于 kernel 推送 commit）
+
+- **激活**：作者裁决"能用 Kaggle 就用 Kaggle"+"该做就做"——选项 2 的"流式分块可达"经 Kaggle kernel 流式下载+流式扫描满足，按 reopen 条件进入 §2–§3 一次性执行。本节只登记激活与侦察情报，§2–§3 判据一字不改。
+- **侦察情报（非分析）**：GSE212606 处理数据为**单一全量稀疏矩阵**（官方 file-descriptions 核实：RNA_gene_count.txt，行=基因、列=全细胞；另有 RNA_cell_annotation.csv 含细胞类型标注）——tarfile 流式边解压边扫描恰好适配（目标基因行提取 + 逐核检出深度计数），不落盘全矩阵。metadata 路线：RNA_cell_annotation.csv + SRA runinfo（PRJNA876264，192 RNA runs）；年龄/基因型列在 kernel 内自动匹配，**匹配失败即输出 blocker 工件、不硬试**（预注册四分支的 (d)）。
+- **执行预算**：12.8 GB tar 流式扫描 + 1.5M 核计数 ≈ 1–2 小时 kernel 会话；Kaggle /tmp 无落盘需求。
