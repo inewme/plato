@@ -244,189 +244,199 @@ enc_x6 = np.array([ENC4_X[t] for t in enc_tp_mean.index])[:6]
 enc_y6 = enc_tp_mean.values[:6]
 log("ENCODE4 cortex frozen means:", dict(zip(enc_tp_mean.index[:6], np.round(enc_y6, 1))))
 
-# ------------------------------------------------- 1. tar streaming
-if not os.path.exists(TAR):
-    subprocess.run(["wget", "-q", "-O", TAR + ".part", URL], check=True)
-    os.rename(TAR + ".part", TAR)
-log("tar size GB:", round(os.path.getsize(TAR) / 1e9, 2))
+# ---------------------------------------------------------------- 1. SRA biosample plate->age/genotype mapping
+# annotation has NO age/genotype columns (sample = EasySci_<NNN>.<RT_barcode>); the only age source
+# is SRA biosample attributes for PRJNA876264 (192 RNA runs). Mapping rule (frozen at execution):
+# EasySci_NNN plate index <-> SRA run whose alias/title/attributes contain NNN (or ordered run list).
+import re as _re
+import xml.etree.ElementTree as _ET
 
+def sra_fetch_all():
+    subprocess.run(["curl", "-sS", "--max-time", "600", "-o", "/tmp/geo/sra_uids.json",
+                    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJNA876264&retmax=500&retmode=json"],
+                   check=True, timeout=620)
+    import json as _json
+    uids = _json.load(open("/tmp/geo/sra_uids.json"))["esearchresult"]["idlist"]
+    log("sra uids:", len(uids))
+    all_xml = []
+    for i in range(0, len(uids), 50):
+        chunk = ",".join(uids[i:i + 50])
+        subprocess.run(["curl", "-sS", "--max-time", "600", "-o", f"/tmp/geo/sra_{i}.xml",
+                        f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id={chunk}&retmode=xml"],
+                       check=True, timeout=620)
+        all_xml.append(open(f"/tmp/geo/sra_{i}.xml").read())
+    return "".join(all_xml)
+
+runs = []
+try:
+    root = _ET.fromstring(sra_fetch_all())
+    for exp in root.iter("EXPERIMENT"):
+        alias = exp.get("alias", "") or ""
+        title = ""
+        for s in exp.iter("SAMPLE"):
+            title = s.get("alias", "") or title
+            for attr in s.iter("SRAAttribute") or []:
+                pass
+        attrs = {}
+        for attr in root.iter("SRAAttribute"):
+            pass  # handled per-sample below
+        for elem in exp.iter("SAMPLE_ATTRIBUTES"):
+            pass
+        runs.append({"alias": alias, "title": title})
+    # richer pass: EXPMetadata contains SAMPLE blocks with attributes
+    runs = []
+    for exp in root.iter("EXPERIMENT"):
+        rec = {"alias": exp.get("alias", ""), "title": "", "attrs": {}}
+        for s in exp.iter("SAMPLE"):
+            rec["title"] = s.get("alias", "") or rec["title"]
+        for attr in exp.iter("SRAAttribute"):
+            nm = attr.get("name", ""); val = (attr.text or "").strip()
+            rec["attrs"][nm] = val
+        runs.append(rec)
+    log("runs parsed:", len(runs), "| example:", runs[0] if runs else None)
+except Exception as e:  # noqa: BLE001
+    log("sra fetch failed:", repr(e))
+    runs = []
+
+plate_re = _re.compile(r"EasySci[_-]?(\d+)", _re.IGNORECASE)
+plate_meta = {}
+for r in runs:
+    blob = " ".join([str(r.get("alias", "")), str(r.get("title", ""))] +
+                    [f"{k}={v}" for k, v in r.get("attrs", {}).items()])
+    m = plate_re.search(blob)
+    if not m:
+        continue
+    plate = int(m.group(1))
+    low = blob.lower()
+    age_m = _re.search(r"(\d+)\s*month", low)
+    if not age_m:
+        age_m = _re.search(r"age[^a-z]{0,4}(\d+)", low)
+    geno = ("5xfad" in low or "apoe" in low or "trem2" in low)
+    if plate not in plate_meta:
+        plate_meta[plate] = {"age": float(age_m.group(1)) if age_m else np.nan,
+                             "ad": geno,
+                             "attrs": r.get("attrs", {}),
+                             "title": r.get("title", "")}
+log("plates mapped:", len(plate_meta), "of 192 expected")
+if len(plate_meta) < 30:
+    # dump raw runs for audit and take the real prereg branch (d): metadata blocker
+    pd.DataFrame(runs).to_csv(f"{OUT}/pansci_sra_runs_dump.csv", index=False)
+    write_blocker("SRA biosample attributes do not yield plate->age mapping (dumped raw runs for audit)",
+                  {"plates_mapped": len(plate_meta)})
+
+# ------------------------------------------------- tar: annotations only (count matrix handled in section 3)
 cell_annot = gene_annot = gc_probe = None
 tf = tarfile.open(TAR, "r|*")
 for m in tf:
     name = m.name.split("/")[-1]
     fobj = tf.extractfile(m)
-    if name.endswith("_RNA_cell_annotation.csv") or name.endswith("_RNA_cell_annotation.csv.gz"):
-        w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
-        cell_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
+    if name.endswith("_RNA_cell_annotation.csv"):
+        cell_annot = pd.read_csv(io.TextIOWrapper(fobj, "utf-8"))
         log("cell_annot", cell_annot.shape, list(cell_annot.columns))
-    elif name.endswith("_RNA_gene_annotation.csv") or name.endswith("_RNA_gene_annotation.csv.gz"):
-        w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
-        gene_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
+    elif name.endswith("_RNA_gene_annotation.csv"):
+        gene_annot = pd.read_csv(io.TextIOWrapper(fobj, "utf-8"))
         log("gene_annot", gene_annot.shape, list(gene_annot.columns))
-    elif name.endswith("_RNA_gene_count.txt") or name.endswith("_RNA_gene_count.txt.gz"):
-        w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
-        gc_probe = []
-        for i, raw in enumerate(io.TextIOWrapper(w, "utf-8")):
-            gc_probe.append(raw[:400].rstrip())
-            if i >= 2:
-                break
-        for p in gc_probe:
-            log("PROBE:", p)
+    elif name.endswith("_RNA_gene_count.txt"):
+        gc_probe = [next(io.TextIOWrapper(fobj, "utf-8")).strip()]
+        log("PROBE:", gc_probe[0])
     else:
         log("skip member", name)
 tf.close()
 
-# ------------------------------------------------- 2. metadata auto-match (blocker on failure)
+if cell_annot is None or gene_annot is None:
+    write_blocker("RNA annotation files missing from tar")
+
 def find_col(df, tokens):
     for c in df.columns:
         lc = str(c).lower()
-        if any(t in lc for t in tokens):
+        if any(tk in lc for tk in tokens):
             return c
     return None
 
-def write_blocker(msg, extra=None):
-    log("BLOCKER:", msg)
-    row = {"blocker": msg, "cell_annot_cols": None if cell_annot is None else list(cell_annot.columns),
-           "gc_probe": gc_probe}
-    if extra:
-        row.update(extra)
-    pd.DataFrame([row]).to_csv(f"{OUT}/pansci_blocker.csv", index=False)
-    with open(f"{OUT}/pansci_report.md", "w") as f:
-        f.write("# PanSci joint-curve execution report (prereg sections 2-3)\n\nBranch (d): BLOCKER - %s\n\n"
-                "Per preregistration, no hard retry; reopen conditions unchanged.\n" % msg)
-    sys.exit(0)
-
-if cell_annot is None:
-    write_blocker("RNA_cell_annotation.csv missing from tar")
-id_col = find_col(cell_annot, ["cell_id", "barcode"]) or cell_annot.columns[0]
-age_col = find_col(cell_annot, ["age", "month", "timepoint", "pnd"])
-geno_col = find_col(cell_annot, ["genotype", "mouse_line"])
-if age_col is None:
-    age_col = "sample"          # EasySci sample naming encodes age; parse below, blocker if unmatchable
-    deviations.append("no dedicated age column; age parsed from sample-name field")
-if geno_col is None:
-    geno_col = "sample"         # genotype parsed from sample-name field (AD markers) else WT assumption
-    deviations.append("no dedicated genotype column; AD markers parsed from sample-name field, remainder assumed WT (registered assumption)")
-ndet_col = find_col(cell_annot, ["gene_count", "ngenes", "n_genes", "num_genes", "detected"])
-numi_col = find_col(cell_annot, ["umi_count", "umicount", "numi", "n_umi", "total_umi", "umi"])
-sex_col = find_col(cell_annot, ["sex"])
-log("matched:", dict(id=id_col, age=age_col, geno=geno_col, ndet=ndet_col, numi=numi_col, sex=sex_col))
-if age_col == "sample" or geno_col == "sample":
-    log("sample field unique values (first 30):", sorted(set(cell_annot["sample"].astype(str)))[:30])
-if age_col is None or geno_col is None:
-    write_blocker("age/genotype columns unmatchable in RNA_cell_annotation.csv",
-                  {"runinfo_note": "SRA runinfo deprecated endpoint; annotation lacked age/genotype"})
-
-age_raw = cell_annot[age_col].astype(str)
-age_f = pd.to_numeric(age_raw.str.extract(r"(\d+)", expand=False), errors="coerce").values
-geno_vals = cell_annot[geno_col].astype(str)
-wt_mask = geno_vals.str.contains(r"WT|wild", case=False, regex=True).values
-if wt_mask.sum() == 0:
-    wt_mask = ~geno_vals.str.contains("5XFAD|5xFAD|APOE|Trem2", case=False, regex=True).values
-keep = wt_mask & np.isin(age_f, PANSCI_AGES)
+# age/genotype: per-cell plate index from sample field -> plate_meta -> age/WT
+sm = cell_annot["sample"].astype(str).str.extract(plate_re)[0]
+cell_plate = pd.to_numeric(sm, errors="coerce").values
+mapped = cell_annot.assign(_age=[plate_meta.get(int(pl), {}).get("age", np.nan) if pl == pl and int(pl) in plate_meta else np.nan for pl in (cell_plate if cell_plate is not None else [])])
+cell_age = mapped["_age"].values
+cell_ad = np.array([bool(plate_meta.get(int(pl), {}).get("ad", False)) if pl == pl and int(pl) in plate_meta else False for pl in (cell_plate if cell_plate is not None else [])])
+frac_mapped = float(np.isfinite(cell_age).mean())
+log("cells with mapped age:", round(frac_mapped, 3))
+if frac_mapped < 0.5:
+    pd.DataFrame([{"plate": k, **{kk: vv for kk, vv in v.items() if kk != "attrs"}} for k, v in plate_meta.items()]).to_csv(
+        f"{OUT}/pansci_plate_meta.csv", index=False)
+    write_blocker("plate->age mapping covers <50% of nuclei (see pansci_plate_meta.csv)",
+                  {"frac_mapped": frac_mapped})
+wt_mask = ~cell_ad
+keep = wt_mask & np.isin(cell_age, PANSCI_AGES)
 log("WT frac:", round(float(wt_mask.mean()), 3), "| kept cells:", int(keep.sum()), "of", len(cell_annot))
 if keep.sum() < 1000:
-    write_blocker("WT+age filter leaves <1000 cells",
-                  {"age_unique": sorted(set(age_raw.unique().tolist()))[:20],
-                   "geno_unique": sorted(set(geno_vals.unique().tolist()))[:12]})
+    write_blocker("WT+age filter leaves <1000 nuclei",
+                  {"age_hist": {str(a): int((cell_age == a).sum()) for a in PANSCI_AGES}})
 sel_idx = np.where(keep)[0]
-sel_age = age_f[sel_idx]
+sel_age = cell_age[sel_idx]
 n_sel = len(sel_idx)
-
-if ndet_col is not None and numi_col is not None:
-    sel_det = pd.to_numeric(cell_annot.loc[sel_idx, ndet_col], errors="coerce").values
-    sel_umi = pd.to_numeric(cell_annot.loc[sel_idx, numi_col], errors="coerce").values
-    log("det/umi taken from annotation columns", ndet_col, numi_col)
-    scan_mode = "target_rows_only"
-else:
-    scan_mode = "sampled_rows"
-    deviations.append("annotation lacks nGenes/UMI columns -> detection depth via sampled-row scan (every 8th gene row), sampling-rate-scaled; deviation registered")
+sel_det = pd.to_numeric(cell_annot["Gene_count"], errors="coerce").values[sel_idx]
+sel_umi = pd.to_numeric(cell_annot["UMI_count"], errors="coerce").values[sel_idx]
+log("det/umi from annotation Gene_count/UMI_count columns")
+scan_mode = "mm_target_rows"
 log("scan_mode:", scan_mode)
 
-# ------------------------------------------------- 3. gene_count scan (target rows only; optional sampled det)
-cell_ids = cell_annot[id_col].astype(str).values
-cell_pos = {c: i for i, c in enumerate(cell_ids)}
-gene_key = set(SYNAPTIC16)
-if gene_annot is not None:
-    sym_col = find_col(gene_annot, ["short", "symbol", "gene_name"]) or gene_annot.columns[-1]
-    for s in gene_annot[sym_col].astype(str):
-        if s in gene_key:
-            gene_key.add(s.lower())
-    gid2sym = {str(r.iloc[0]): str(r[sym_col]) for _, r in gene_annot.iterrows()}
-else:
-    gid2sym = {}
-log("gene_key size:", len(gene_key))
+# ------------------------------------------------- 2. target gene row indices (MatrixMarket 1-based row = annotation order + 1)
+sym_col = find_col(gene_annot, ["short_name", "short", "symbol"]) or "gene_short_name"
+gidx = {}
+for i, s in enumerate(gene_annot[sym_col].astype(str)):
+    if s in SYNAPTIC16:
+        gidx.setdefault(s, i + 1)
+log("target gene rows (1-based):", gidx)
+if len(gidx) < len(SYNAPTIC16):
+    deviations.append("only %d/%d synaptic genes matched in gene annotation" % (len(gidx), len(SYNAPTIC16)))
+inv_rows = {v: k for k, v in gidx.items()}
 
-target_vals = {}      # gene -> np.int64 cell idx over ALL cells, np.float64 counts
-det_sample = np.zeros(len(cell_annot), dtype=np.int32)
-ROW_STRIDE = 8
-gc_mode = None
+# ------------------------------------------------- 3. MatrixMarket scan: extract target gene rows only
+target_vals = {g: ([], []) for g in gidx}
 tf = tarfile.open(TAR, "r|*")
 for m in tf:
     name = m.name.split("/")[-1]
-    if not (name.endswith("_RNA_gene_count.txt") or name.endswith("_RNA_gene_count.txt.gz")):
+    if not name.endswith("_RNA_gene_count.txt"):
         continue
     fobj = tf.extractfile(m)
-    wrapper = io.TextIOWrapper(gzip.open(fobj, "rb") if name.endswith(".gz") else fobj,
-                               "utf-8")
+    w = gzip.open(fobj, "rb") if name.endswith(".gz") else fobj
     n_lines = 0
-    for raw in wrapper:
+    for raw in io.TextIOWrapper(w, "utf-8"):
+        if raw.startswith("%"):
+            continue
         n_lines += 1
-        tab = raw.find("\t")
-        if tab < 0:
-            parts = raw.split()
-            gid, toks = parts[0], parts[1:]
-        else:
-            gid = raw[:tab].strip()
-            toks = raw[tab + 1:].split()
-        if n_lines == 1 and toks:
-            gc_mode = "colon" if ":" in toks[0] else "dense"
-            log("gc_mode:", gc_mode, "first-row tokens:", len(toks))
-        if gc_mode == "colon":
-            if gid.lower() in gene_key or gid in gene_key or gid2sym.get(gid, "") in gene_key:
-                sid = gid2sym.get(gid, gid)
-                lhs = np.empty(len(toks), dtype=np.int64)
-                cnt = np.empty(len(toks), dtype=np.float64)
-                ok = True
-                for i, t in enumerate(toks):
-                    k, _, v = t.partition(":")
-                    if not k:
-                        ok = False; break
-                    ci = cell_pos.get(k, -1)
-                    if ci < 0 and k.lstrip("-").isdigit():
-                        ci = int(k)
-                    lhs[i] = ci
-                    cnt[i] = float(v) if v else 1.0
-                if ok and (lhs >= 0).any():
-                    good = lhs >= 0
-                    target_vals[sid] = (lhs[good], cnt[good])
-        else:
-            vals = np.array([float(t) for t in toks], dtype=np.float64)
-            if gid.lower() in gene_key or gid in gene_key or gid2sym.get(gid, "") in gene_key:
-                nz = np.nonzero(vals > 0)[0]
-                target_vals[gid2sym.get(gid, gid)] = (nz, vals[nz])
-        if scan_mode == "sampled_rows" and (n_lines % ROW_STRIDE == 0):
-            vals = np.array([float(t.partition(":")[2] if ":" in t else t) for t in toks])
-            hit = vals > 0
-            det_sample[np.nonzero(hit)[0]] += ROW_STRIDE
-        if n_lines % 2000 == 0:
-            log("lines:", n_lines, "targets:", len(target_vals))
-    log("total gene rows:", n_lines)
+        if n_lines <= 1:
+            hdr = raw.split()
+            log("mm header:", hdr)
+            continue
+        a = raw.split()
+        if len(a) < 3:
+            continue
+        r = int(a[0])
+        g = inv_rows.get(r)
+        if g is not None:
+            c = int(a[1]) - 1
+            v = float(a[2])
+            cv = target_vals[g]
+            cv[0].append(c); cv[1].append(v)
+        if n_lines % 20000000 == 0:
+            log("mm lines:", n_lines)
+    log("mm total nnz rows:", n_lines)
 tf.close()
-log("targets found:", len(target_vals), [k for k in target_vals])
-if len(target_vals) == 0:
-    write_blocker("no synaptic target gene rows matched in RNA_gene_count.txt (id mapping failed)",
-                  {"probe": gc_probe})
+target_vals = {g: (np.array(v[0], dtype=np.int64), np.array(v[1], dtype=np.float64))
+               for g, v in target_vals.items() if len(v[0])}
+log("targets extracted:", list(target_vals.keys()))
+if not target_vals:
+    write_blocker("no synaptic gene rows extracted from MatrixMarket matrix")
 
 # ------------------------------------------------- 4. PanSci panel matrix + scoring
 M = np.zeros((len(target_vals), n_sel), dtype=np.float64)
 glist = list(target_vals.keys())
-pos_arr = sel_idx
-sel_pos_set = {c: i for i, c in enumerate(pos_arr)}
 for j, g in enumerate(glist):
     ci, cv = target_vals[g]
-    hit = np.isin(ci, pos_arr)
-    ri = np.array([sel_pos_set[c] for c in ci[hit]])
+    hit = np.isin(ci, sel_idx)
+    ri = np.searchsorted(sel_idx, ci[hit])
     M[j, ri] = cv[hit][: len(ri)]
 del target_vals
 if scan_mode == "sampled_rows":
