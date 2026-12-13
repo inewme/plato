@@ -1,0 +1,56 @@
+[{"stream_name":"stdout","time":4.747830772,"data":"[03:33:54] == prereg ==\n"}
+,{"stream_name":"stdout","time":4.747871345,"data":"[03:33:54] E1: func rises with age then plateaus\n"}
+,{"stream_name":"stdout","time":4.747876936,"data":"[03:33:54] E2: onset CI expected in 0.5-1.5 mo band (anchor 0.5-1.2 mo)\n"}
+,{"stream_name":"stdout","time":4.747880805,"data":"[03:33:54] E3: onset CI later than 1.2 mo -\u003e honest divergence report\n"}
+,{"stream_name":"stdout","time":4.747884859,"data":"[03:33:54] caliber deviation: FPKM-only (no counts); rank-based score, monotone-invariant; exploratory\n"}
+,{"stream_name":"stdout","time":8.022732909,"data":"[03:33:58] downloaded /tmp/gse58827_fpkm.txt.gz: 2116363 bytes\n"}
+,{"stream_name":"stdout","time":8.146363395,"data":"[03:33:58] table: 21889 genes x 36 sample columns\n"}
+,{"stream_name":"stdout","time":8.182243967,"data":"[03:33:58] timepoints x reps:\n"}
+,{"stream_name":"stdout","time":8.182280479,"data":"D-2    3\n"}
+,{"stream_name":"stdout","time":8.182286285,"data":"D0     3\n"}
+,{"stream_name":"stdout","time":8.182290446,"data":"D1     3\n"}
+,{"stream_name":"stdout","time":8.182294182,"data":"D3     3\n"}
+,{"stream_name":"stdout","time":8.182297973,"data":"D5     3\n"}
+,{"stream_name":"stdout","time":8.182301633,"data":"D10    3\n"}
+,{"stream_name":"stdout","time":8.182305288,"data":"D15    3\n"}
+,{"stream_name":"stdout","time":8.182309247,"data":"D20    3\n"}
+,{"stream_name":"stdout","time":8.182312172,"data":"D25    3\n"}
+,{"stream_name":"stdout","time":8.182314589,"data":"D30    3\n"}
+,{"stream_name":"stdout","time":8.182317182,"data":"D45    3\n"}
+,{"stream_name":"stdout","time":8.182319604,"data":"D60    3\n"}
+,{"stream_name":"stdout","time":8.312801484,"data":"[03:33:58] fpkm matrix: (21889, 36)\n"}
+,{"stream_name":"stdout","time":8.312835155,"data":"[03:33:58] age months: D-2=-0.066; D0=0.000; D1=0.033; D3=0.099; D5=0.164; D10=0.329; D15=0.493; D20=0.657; D25=0.821; D30=0.986; D45=1.478; D60=1.971\n"}
+,{"stream_name":"stdout","time":8.319210614,"data":"[03:33:58] functional_markers coverage: 43/44; missing: ['Cyp3a41']\n"}
+,{"stream_name":"stdout","time":8.385924077,"data":"[03:33:58] panel-detected genes per sample: min=43 max=43 median=43.0\n"}
+,{"stream_name":"stdout","time":8.47850347,"data":"[03:33:58] per-sample scores written; n_valid=36\n"}
+,{"stream_name":"stdout","time":10.939777328,"data":"[03:34:01] E1 direction check: spearman(age, func) rho=0.330 p=4.94e-02 (expected positive then flatten)\n"}
+,{"stream_name":"stdout","time":10.982992295,"data":"[03:34:01] == per-timepoint func (mean +/- sd) ==\n"}
+,{"stream_name":"stdout","time":10.990189717,"data":"[03:34:01] timepoint  age_months  n   func_mean    func_sd\n"}
+,{"stream_name":"stdout","time":10.99021285,"data":"      D-2   -0.065709  3 2653.042643 174.663807\n"}
+,{"stream_name":"stdout","time":10.990217717,"data":"       D0    0.000000  3 5569.062174 578.441106\n"}
+,{"stream_name":"stdout","time":10.990221855,"data":"       D1    0.032855  3 6591.709310  51.082647\n"}
+,{"stream_name":"stdout","time":10.990225528,"data":"       D3    0.098564  3 6315.798503  36.385499\n"}
+,{"stream_name":"stdout","time":10.990229721,"data":"       D5    0.164274  3 6386.325846  44.024240\n"}
+,{"stream_name":"stdout","time":10.990233665,"data":"      D10    0.328547  3 6774.221029 155.111547\n"}
+,{"stream_name":"stdout","time":10.990237499,"data":"      D15    0.492821  3 7163.837240  59.147092\n"}
+,{"stream_name":"stdout","time":10.990241376,"data":"      D20    0.657095  3 7092.879883  97.448731\n"}
+,{"stream_name":"stdout","time":10.990245145,"data":"      D25    0.821369  3 6845.077474 122.093457\n"}
+,{"stream_name":"stdout","time":10.990261769,"data":"      D30    0.985642  3 6459.600911 139.718300\n"}
+,{"stream_name":"stdout","time":10.990264551,"data":"      D45    1.478464  3 6359.170573 206.472653\n"}
+,{"stream_name":"stdout","time":10.990266961,"data":"      D60    1.971285  3 6272.089193  86.238200\n"}
+,{"stream_name":"stdout","time":11.031055754,"data":"[03:34:01] linear BIC=511.37; 1-break BIC=425.43\n"}
+,{"stream_name":"stdout","time":11.031085542,"data":"[03:34:01] delta_bic=85.94 (\u003e=6 supports break)\n"}
+,{"stream_name":"stdout","time":14.763790659,"data":"[03:34:04] bootstrap success=1.000 (4000/4000)\n"}
+,{"stream_name":"stdout","time":14.765053911,"data":"[03:34:04] seg1 slope CI=(2.72e+03,5.35e+04); seg2 slope CI=(-608,110)\n"}
+,{"stream_name":"stdout","time":14.765071031,"data":"[03:34:04] PLATFORM ONSET CI = [0.016, 0.411] months (point estimate withheld per frozen criteria)\n"}
+,{"stream_name":"stdout","time":14.766821176,"data":"[03:34:04] == verdict row ==\n"}
+,{"stream_name":"stdout","time":14.766836644,"data":"{'verdict': 'onset_estimated', 'delta_bic_vs_linear': 85.94, 'boot_success': 1.0, 'onset_ci_low_months': 0.016427374576995103, 'onset_ci_high_months': 0.4106843644248776, 'seg1_slope_ci': '(2.72e+03,5.35e+04)', 'seg2_slope_ci': '(-608,110)', 'n_boot': 4000, 'n_samples': 36, 'reps_per_tp': 3, 'caliber': 'FPKM_rank_exploratory'}\n"}
+,{"stream_name":"stdout","time":14.76684299,"data":"[03:34:04] E2_early: CI entirely before 0.5mo; E3: no divergence (CI overlaps anchor band \u003c=1.2mo)\n"}
+,{"stream_name":"stdout","time":16.096478761,"data":"[03:34:06] ALL DONE\n"}
+,{"stream_name":"stderr","time":19.595847315,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19.595880721,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.078035058,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.07806548,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":22.764855086,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":24.339264555,"data":"[NbConvertApp] Writing 331881 bytes to __results__.html\n"}
+]

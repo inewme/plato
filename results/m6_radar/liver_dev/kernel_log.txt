@@ -1,0 +1,49 @@
+[03:33:54] == prereg ==
+[03:33:54] E1: func rises with age then plateaus
+[03:33:54] E2: onset CI expected in 0.5-1.5 mo band (anchor 0.5-1.2 mo)
+[03:33:54] E3: onset CI later than 1.2 mo -> honest divergence report
+[03:33:54] caliber deviation: FPKM-only (no counts); rank-based score, monotone-invariant; exploratory
+[03:33:58] downloaded /tmp/gse58827_fpkm.txt.gz: 2116363 bytes
+[03:33:58] table: 21889 genes x 36 sample columns
+[03:33:58] timepoints x reps:
+D-2    3
+D0     3
+D1     3
+D3     3
+D5     3
+D10    3
+D15    3
+D20    3
+D25    3
+D30    3
+D45    3
+D60    3
+[03:33:58] fpkm matrix: (21889, 36)
+[03:33:58] age months: D-2=-0.066; D0=0.000; D1=0.033; D3=0.099; D5=0.164; D10=0.329; D15=0.493; D20=0.657; D25=0.821; D30=0.986; D45=1.478; D60=1.971
+[03:33:58] functional_markers coverage: 43/44; missing: ['Cyp3a41']
+[03:33:58] panel-detected genes per sample: min=43 max=43 median=43.0
+[03:33:58] per-sample scores written; n_valid=36
+[03:34:01] E1 direction check: spearman(age, func) rho=0.330 p=4.94e-02 (expected positive then flatten)
+[03:34:01] == per-timepoint func (mean +/- sd) ==
+[03:34:01] timepoint  age_months  n   func_mean    func_sd
+      D-2   -0.065709  3 2653.042643 174.663807
+       D0    0.000000  3 5569.062174 578.441106
+       D1    0.032855  3 6591.709310  51.082647
+       D3    0.098564  3 6315.798503  36.385499
+       D5    0.164274  3 6386.325846  44.024240
+      D10    0.328547  3 6774.221029 155.111547
+      D15    0.492821  3 7163.837240  59.147092
+      D20    0.657095  3 7092.879883  97.448731
+      D25    0.821369  3 6845.077474 122.093457
+      D30    0.985642  3 6459.600911 139.718300
+      D45    1.478464  3 6359.170573 206.472653
+      D60    1.971285  3 6272.089193  86.238200
+[03:34:01] linear BIC=511.37; 1-break BIC=425.43
+[03:34:01] delta_bic=85.94 (>=6 supports break)
+[03:34:04] bootstrap success=1.000 (4000/4000)
+[03:34:04] seg1 slope CI=(2.72e+03,5.35e+04); seg2 slope CI=(-608,110)
+[03:34:04] PLATFORM ONSET CI = [0.016, 0.411] months (point estimate withheld per frozen criteria)
+[03:34:04] == verdict row ==
+{'verdict': 'onset_estimated', 'delta_bic_vs_linear': 85.94, 'boot_success': 1.0, 'onset_ci_low_months': 0.016427374576995103, 'onset_ci_high_months': 0.4106843644248776, 'seg1_slope_ci': '(2.72e+03,5.35e+04)', 'seg2_slope_ci': '(-608,110)', 'n_boot': 4000, 'n_samples': 36, 'reps_per_tp': 3, 'caliber': 'FPKM_rank_exploratory'}
+[03:34:04] E2_early: CI entirely before 0.5mo; E3: no divergence (CI overlaps anchor band <=1.2mo)
+[03:34:06] ALL DONE

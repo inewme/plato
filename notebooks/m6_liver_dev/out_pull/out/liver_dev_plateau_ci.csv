@@ -1,0 +1,2 @@
+verdict,delta_bic_vs_linear,boot_success,onset_ci_low_months,onset_ci_high_months,seg1_slope_ci,seg2_slope_ci,n_boot,n_samples,reps_per_tp,caliber
+onset_estimated,85.94,1.0,0.016427374576995103,0.4106843644248776,"(2.72e+03,5.35e+04)","(-608,110)",4000,36,3,FPKM_rank_exploratory
