@@ -4,6 +4,7 @@
 # 162.5GB SPARSE file at correct offsets (disk footprint ~7GB); patch nothing (real EOF correct);
 # h5py opens and reads /obs from head+tail. X is never touched (holes read as zeros).
 import gzip
+import io
 import os
 import subprocess
 import sys
