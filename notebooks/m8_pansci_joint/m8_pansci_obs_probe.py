@@ -48,7 +48,7 @@ with open(H5, "wb") as fout:
         fout.write(chunk)
         total += len(chunk)
         if total % (1 << 30) < CHUNK:
-            log("decompressed GB:", round(total / 1e9, 2), flush=True)
+            log("decompressed GB:", round(total / 1e9, 2))
 p1.kill(); p2.kill()
 log("partial h5 GB:", round(os.path.getsize(H5) / 1e9, 2))
 
