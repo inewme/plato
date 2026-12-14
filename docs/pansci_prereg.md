@@ -60,3 +60,17 @@ GEO 页面核实（2026-12-13）：
 ## 8. 执行 blocker 终局登记（2026-12-14，kernel v1–v8 后）
 
 按 reopen 条件执行尝试完成至 metadata 层即触发**真实 branch (d)**：数据可达性已全部打通（13.74 GB tar、MatrixMarket 格式、目标基因行提取路径、检出深度来自 annotation Gene_count/UMI_count 列），但年龄/基因型字段在 GEO annotation（17 列无 age/genotype；sample=EasySci_<plate>.<条码>）、SRA biosample attributes（实证无 age，collection_date=missing）、GEO suppl（无独立 metadata CSV）三层均不存在。逐版修正链与两次代码误触发 branch (d) 的区分、v6 plate 编号巧合性误判、剩余路径（论文 SI 表/29.8 GB h5ad obs/联系作者）全部登记于 results/m8_pansci_joint/pansci_blocker.md。**预注册判据 §2–§3 未被执行、一字未改**；脑侧平台起点 CI 维持不可估（E3 0/2 维持），reopen 条件不变。
+
+## 9. 执行记录（2026-12-15，kernel v24 / Kaggle version 25，commit 2e841ec）
+
+metadata blocker 经合并 h5ad obs 提取解除：GSE247719 合并 h5ad（162.5 GB，21,786,931 核 × 15 列）经稀疏文件技术（单遍 curl|zcat，仅写头 5 GB + 尾 15 GB，磁盘实占 ~21 GB）完整提取 cell 级 Age_group/Genotype/Gender/sample，与 GSE212606 annotation 按 **plate|RT 全键** join（obs RT 条码跨 plate 复用 ~25×，RT-only join 会错配；annotation Sex 交叉验证一致性 1.0000）。论文 SI 表（PMC NIHMS1929266，6 xlsx）经核验为动物级 EdU cohort、无 plate/条码键，不能替代 obs 路线（results/m8_pansci_joint/si_raw/PROVENANCE.md）。
+
+**§2–§3 按 reopen 条件一次性执行，结果 branch (a) a_incompatible**：
+
+- 子集：脑 WT（非 5XFAD）核 918,396；实际年龄档 03/06/21_months（3mo 354,842 / 6mo 306,537 / 21mo 257,017）；PCR_sample_name 逐档各 192 样本。
+- 评分：全转录组核级 rank_score（enc4_maturity_v1 管线逐字：全检出基因内秩、面板均值秩 − (ndet+1)/2、面板检出 <5 计 NaN），MatrixMarket 全量 1,217,134,369 nnz 单遍扫描、选中列 745,831,866 nnz；核级评分有效率 345,945/918,396。
+- **Step 0：g1 检出深度 FAIL**（PanSci 脑核级检出中位数 549 < 1500 = ENCODE4 下四分位 3k 的 2 倍；ENCODE4 口径 3–8k）→ 依 §2.4 判"检出深度不可比"，联合拟合不进入解释。g2 面板秩占位 pass（|中位差| 256.3 ≤ 跨度 785.3）；g3 拼接跳变 pass（155.7 ≤ 3×）。
+- 分支 (a) 依 §1：登记"**跨源拼接再次不成立**"（第二例，先例 ENCODE4+TMS-FACS），**脑侧平台起点 CI 维持不可估**（ENCODE4 内部 E3 0/2 维持；跨源联合第三次尝试仍未产生可估 CI）。按 §1(a) 这是合法结果，作为第二例跨源量纲证据如实报告。
+- 未进入解释的旁证（不得作为平台证据引用）：信息性联合拟合 ΔBIC = −4.85（未过 −6 线）、break=3.0 触网格首点、bootstrap 过线率 0.16；性别分曲线 F ΔBIC −7.17 / M −1.36 方向不一致。检出深度不可比（549 vs 3–8k）与核级评分有效率 62% 是这些数字不可解释的直接原因。
+- deviation 清单：①年龄档位 03/06/21（实际）vs 3/6/12/16/23（预期）；②ENCODE4 bootstrap 样本级（冻结工件仅 per-sample means，非预注册核级）；③检出深度用 annotation Gene_count 列；④gate 2 在 per-sample-mean 层执行（ENCODE4 核级分布不在冻结工件）；⑤皮层子集 indefinable（obs 15 列与 annotation 17 列均无脑区标签），按 §3 报全脑。**§2–§3 判据文字一字未改。**
+- 工件：results/m8_pansci_joint/{pansci_report.md, pansci_joint_fit.csv, scale_compat_pansci.csv, pansci_cell_scores.csv, pansci_sample_means.csv, kernel_v24.log}。

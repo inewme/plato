@@ -1,0 +1,4 @@
+gate,detail
+g1_detection_depth,"{""pansci_median_ndet"": 549.0, ""threshold"": 1500.0, ""pass"": false}"
+g2_panel_rank_occupancy,"{""median_pansci_samplemeans"": 269.9508485046962, ""median_enc4_samplemeans"": 526.2335, ""abs_median_diff"": 256.28265149530387, ""span"": 785.2679999999999, ""pass"": true, ""note"": ""ENCODE4 nuclear-level distribution not in frozen artifact; unit-consistent comparison executed at per-sample-mean level (deviation logged)""}"
+g3_seam_jump,"{""v_enc4_2mo"": 427.4697857142857, ""v_pansci_3mo"": 271.75554489873235, ""seam_abs"": 155.71424081555335, ""pass"": true}"

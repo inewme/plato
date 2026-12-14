@@ -21,3 +21,7 @@
 ## 结论
 
 预注册判据（尺度兼容三门槛 + 联合拟合）从未被执行——blocker 在输入 metadata 层，与分析判据无关。脑侧平台起点 CI 维持不可估（E3 0/2 维持），论文各判定零改动。reopen 条件不变：任一路径使 plate→age/genotype 映射可达时，按 §2–§3 一次性执行。
+
+## 终局更新（2026-12-15）
+
+本 blocker 已被解除并被执行结果取代：合并 h5ad obs 提取（GSE247719，162.5 GB 稀疏文件技术）+ plate|RT 全键 join（Sex 交叉验证 1.0000）闭合了 metadata 映射链；SI 表路径经核验无 plate 键（si_raw/PROVENANCE.md）；Cao lab 联系路径未触发。§2–§3 已按 reopen 条件一次性执行，结果 **branch (a) a_incompatible**（g1 检出深度 FAIL：PanSci 脑核级检出中位数 549 vs ENCODE4 3–8k）——"跨源拼接再次不成立"（第二例），脑侧平台起点 CI 维持不可估（ENCODE4 内部 E3 0/2 维持；跨源联合第三次尝试仍未产生可估 CI）。执行记录见 docs/pansci_prereg.md §9。

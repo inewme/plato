@@ -1,0 +1,122 @@
+[{"stream_name":"stdout","time":4.252747815,"data":"ENCODE4 cortex frozen means: {'PND_04': np.float64(452.0), 'PND_10': np.float64(696.2), 'PND_14': np.float64(632.3), 'PND_25': np.float64(612.8), 'PND_36': np.float64(356.0), 'PNM_02': np.float64(427.5)}\n"}
+,{"stream_name":"stdout","time":4.252848236,"data":"creating sparse file (logical 151 GB)...\n"}
+,{"stream_name":"stdout","time":4.264893691,"data":"on-disk size: 162.54 (sparse)\n"}
+,{"stream_name":"stdout","time":4.264922439,"data":"single-pass curl|zcat sparse write...\n"}
+,{"stream_name":"stdout","time":114.98430592,"data":"window done: 0 - 5 GB\n"}
+,{"stream_name":"stdout","time":417.144194909,"data":"stream pos GB: 21.5 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":777.551683934,"data":"stream pos GB: 42.9 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":1269.954504875,"data":"stream pos GB: 64.4 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":1956.976184396,"data":"stream pos GB: 85.9 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":2697.64460878,"data":"stream pos GB: 107.4 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":3500.791865402,"data":"stream pos GB: 128.8 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":4224.790463368,"data":"stream pos GB: 150.3 written GB: 9.26\n"}
+,{"stream_name":"stdout","time":4610.081776792,"data":"window done: 136 - 151 GB\n"}
+,{"stream_name":"stdout","time":4610.087994541,"data":"total stream GB: 162.5 | written GB: 21.47\n"}
+,{"stream_name":"stdout","time":4610.095599829,"data":"sig: b'\\x89HDF\\r\\n\\x1a\\n'\n"}
+,{"stream_name":"stdout","time":4610.572200983,"data":"bytes @OBS_ADDR: 000000000000000058000000000000006f6273000000000076617200000000006f62736d000000007661726d00000000\n"}
+,{"stream_name":"stdout","time":4610.572329055,"data":"version byte: 0\n"}
+,{"stream_name":"stdout","time":4610.572343283,"data":"plausible header offsets: [162539844979, 162539845139, 162539845239, 162539845259, 162539845299, 162539845339, 162539845379, 162539845419]\n"}
+,{"stream_name":"stdout","time":4610.584653845,"data":"root keys: ['X', 'layers', 'obs', 'obsm', 'obsp', 'uns', 'var', 'varm', 'varp']\n"}
+,{"stream_name":"stdout","time":4610.585301358,"data":"obs columns: ['Age_group', 'Cell_name', 'Gender', 'Gene_count', 'Genotype', 'Lineage', 'Main_cell_type', 'Main_umap_1', 'Main_umap_2', 'Organ_name', 'Sub_cell_type', 'Sub_umap_1', 'Sub_umap_2', 'UMI_count', 'sample']\n"}
+,{"stream_name":"stdout","time":4702.342651538,"data":"obs shape: (21786931, 15)\n"}
+,{"stream_name":"stdout","time":4702.971727797,"data":"   Age_group                                     Cell_name Gender  Gene_count Genotype Lineage                     Main_cell_type  Main_umap_1  Main_umap_2 Organ_name                        Sub_cell_type  Sub_umap_1  Sub_umap_2  UMI_count                                        sample\n"}
+,{"stream_name":"stdout","time":4702.971768516,"data":"0  03_months  b'20211101_SciNext_001.AACCGATTGCAATCGAACTC'   Male         379    5xFAD  Neural         Cerebellum granule neurons     0.345946     4.792399      Brain         Cerebellum granule neurons_1    1.337663   -3.196105        558  b'20211101_SciNext_001.AACCGATTGCAATCGAACTC'\n"}
+,{"stream_name":"stdout","time":4702.971775132,"data":"1  03_months  b'20211101_SciNext_001.AACCGATTGCACTCCGCCAA'   Male        1371       WT  Neural  Interbrain and midbrain neurons 2     7.559918    -3.935702      Brain  Interbrain and midbrain neurons 2_1   -0.875215   -2.433680       3180  b'20211101_SciNext_001.AACCGATTGCACTCCGCCAA'\n"}
+,{"stream_name":"stdout","time":4702.971780773,"data":"2  06_months  b'20211101_SciNext_001.AACCGATTGCAGCGATCCGC'   Male        1657       WT  Neural  Interbrain and midbrain neurons 2     8.763198    -3.253150      Brain  Interbrain and midbrain neurons 2_2    2.808076    3.226601       3132  b'20211101_SciNext_001.AACCGATTGCAGCGATCCGC'\n"}
+,{"stream_name":"stdout","time":4873.383084169,"data":"Brain WT cells in merged obs: 918396\n"}
+,{"stream_name":"stdout","time":4873.418845232,"data":"Age_group values: ['03_months', '06_months', '21_months']\n"}
+,{"stream_name":"stdout","time":4874.010475908,"data":"join diagnostics: unique RT: 36703 unique plate|RT: 918396\n"}
+,{"stream_name":"stderr","time":4876.555271913,"data":"/kaggle/src/script.py:376: SettingWithCopyWarning: \n"}
+,{"stream_name":"stderr","time":4876.555314845,"data":"A value is trying to be set on a copy of a slice from a DataFrame.\n"}
+,{"stream_name":"stderr","time":4876.555321601,"data":"Try using .loc[row_indexer,col_indexer] = value instead\n"}
+,{"stream_name":"stderr","time":4876.555326456,"data":"\n"}
+,{"stream_name":"stderr","time":4876.555330939,"data":"See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy\n"}
+,{"stream_name":"stderr","time":4876.555335829,"data":"  brain_wt[\"age_m\"] = pd.to_numeric(brain_wt.Age_group.str.extract(r\"(\\d+)\")[0], errors=\"coerce\")\n"}
+,{"stream_name":"stdout","time":4878.118772234,"data":"pkey age conflicts: 0\n"}
+,{"stream_name":"stdout","time":4879.168236957,"data":"Brain WT cells at target ages: 918396 | unique pkey: 918396\n"}
+,{"stream_name":"stdout","time":5573.339574176,"data":"tar size GB: 13.74\n"}
+,{"stream_name":"stdout","time":5581.089219315,"data":"annotation: (1469111, 17) ['sample', 'UMI_count', 'Gene_count', 'PCR_sample_name', 'Ligation_barcode', 'RT_barcode', 'umap_1', 'umap_2', 'Louvain_cluster', 'Type', 'Sex', 'Replicate_ID', 'Main_cluster_name', 'Subcluster_id', 'Subcluster_umap_1', 'Subcluster_umap_2', 'Sub_cluster_num']\n"}
+,{"stream_name":"stdout","time":5593.867637557,"data":"gene_annot: (55416, 3)\n"}
+,{"stream_name":"stdout","time":5648.304008244,"data":"annotation cells joined (plate|RT key): 918396 of 1469111\n"}
+,{"stream_name":"stdout","time":5649.628512918,"data":"Sex cross-validation (annotation.Sex vs obs Gender): 1.0000\n"}
+,{"stream_name":"stdout","time":5650.504896662,"data":"kept nuclei: 918396 | per-age: {'3': 354842, '6': 306537, '21': 257017} | sample key: PCR_sample_name | samples per age: {'3': 192, '6': 192, '21': 192}\n"}
+,{"stream_name":"stdout","time":5650.597942433,"data":"kept nuclei per age x sex: {(3.0, 'Female'): 156001, (3.0, 'Male'): 198841, (6.0, 'Female'): 127382, (6.0, 'Male'): 179155, (21.0, 'Female'): 147262, (21.0, 'Male'): 109755}\n"}
+,{"stream_name":"stdout","time":5650.622836094,"data":"target rows: {3862: 'Gad2', 3952: 'Grin1', 4756: 'Gad1', 5633: 'Bdnf', 6216: 'Snap25', 8319: 'Gria2', 15697: 'Stx1a', 21329: 'Slc17a7', 31529: 'Syt1', 32636: 'Gabra1', 32967: 'Gria1', 33392: 'Dlg4', 39571: 'Homer1', 44531: 'Grin2a', 49242: 'Camk2a', 51466: 'Syn1'}\n"}
+,{"stream_name":"stdout","time":5700.249199012,"data":"mm lines: 20000000\n"}
+,{"stream_name":"stdout","time":5735.845485985,"data":"mm lines: 40000000\n"}
+,{"stream_name":"stdout","time":5771.143612994,"data":"mm lines: 60000000\n"}
+,{"stream_name":"stdout","time":5806.507365716,"data":"mm lines: 80000000\n"}
+,{"stream_name":"stdout","time":5841.698148134,"data":"mm lines: 100000000\n"}
+,{"stream_name":"stdout","time":5880.020652363,"data":"mm lines: 120000000\n"}
+,{"stream_name":"stdout","time":5915.479079712,"data":"mm lines: 140000000\n"}
+,{"stream_name":"stdout","time":5953.086039866,"data":"mm lines: 160000000\n"}
+,{"stream_name":"stdout","time":5989.56972416,"data":"mm lines: 180000000\n"}
+,{"stream_name":"stdout","time":6025.508815187,"data":"mm lines: 200000000\n"}
+,{"stream_name":"stdout","time":6061.547491077,"data":"mm lines: 220000000\n"}
+,{"stream_name":"stdout","time":6097.327102765,"data":"mm lines: 240000000\n"}
+,{"stream_name":"stdout","time":6133.235655399,"data":"mm lines: 260000000\n"}
+,{"stream_name":"stdout","time":6168.907270261,"data":"mm lines: 280000000\n"}
+,{"stream_name":"stdout","time":6204.854837872,"data":"mm lines: 300000000\n"}
+,{"stream_name":"stdout","time":6240.700430489,"data":"mm lines: 320000000\n"}
+,{"stream_name":"stdout","time":6276.631471185,"data":"mm lines: 340000000\n"}
+,{"stream_name":"stdout","time":6312.395999337,"data":"mm lines: 360000000\n"}
+,{"stream_name":"stdout","time":6347.650290572,"data":"mm lines: 380000000\n"}
+,{"stream_name":"stdout","time":6382.773138294,"data":"mm lines: 400000000\n"}
+,{"stream_name":"stdout","time":6418.377490546,"data":"mm lines: 420000000\n"}
+,{"stream_name":"stdout","time":6453.536042902,"data":"mm lines: 440000000\n"}
+,{"stream_name":"stdout","time":6488.713278355,"data":"mm lines: 460000000\n"}
+,{"stream_name":"stdout","time":6523.871063222,"data":"mm lines: 480000000\n"}
+,{"stream_name":"stdout","time":6558.977484136,"data":"mm lines: 500000000\n"}
+,{"stream_name":"stdout","time":6595.549769842,"data":"mm lines: 520000000\n"}
+,{"stream_name":"stdout","time":6631.438550135,"data":"mm lines: 540000000\n"}
+,{"stream_name":"stdout","time":6667.363128502,"data":"mm lines: 560000000\n"}
+,{"stream_name":"stdout","time":6703.07859381,"data":"mm lines: 580000000\n"}
+,{"stream_name":"stdout","time":6738.811300594,"data":"mm lines: 600000000\n"}
+,{"stream_name":"stdout","time":6774.526356339,"data":"mm lines: 620000000\n"}
+,{"stream_name":"stdout","time":6809.642037577,"data":"mm lines: 640000000\n"}
+,{"stream_name":"stdout","time":6845.077776415,"data":"mm lines: 660000000\n"}
+,{"stream_name":"stdout","time":6880.460786421,"data":"mm lines: 680000000\n"}
+,{"stream_name":"stdout","time":6915.683746665,"data":"mm lines: 700000000\n"}
+,{"stream_name":"stdout","time":6951.017039208,"data":"mm lines: 720000000\n"}
+,{"stream_name":"stdout","time":6986.473156854,"data":"mm lines: 740000000\n"}
+,{"stream_name":"stdout","time":7021.936790833,"data":"mm lines: 760000000\n"}
+,{"stream_name":"stdout","time":7057.317319686,"data":"mm lines: 780000000\n"}
+,{"stream_name":"stdout","time":7092.704125056,"data":"mm lines: 800000000\n"}
+,{"stream_name":"stdout","time":7128.254865756,"data":"mm lines: 820000000\n"}
+,{"stream_name":"stdout","time":7164.104025107,"data":"mm lines: 840000000\n"}
+,{"stream_name":"stdout","time":7199.774300601,"data":"mm lines: 860000000\n"}
+,{"stream_name":"stdout","time":7235.223277039,"data":"mm lines: 880000000\n"}
+,{"stream_name":"stdout","time":7270.828284977,"data":"mm lines: 900000000\n"}
+,{"stream_name":"stdout","time":7306.269668255,"data":"mm lines: 920000000\n"}
+,{"stream_name":"stdout","time":7341.578009642,"data":"mm lines: 940000000\n"}
+,{"stream_name":"stdout","time":7377.065106956,"data":"mm lines: 960000000\n"}
+,{"stream_name":"stdout","time":7412.392245842,"data":"mm lines: 980000000\n"}
+,{"stream_name":"stdout","time":7447.815538853,"data":"mm lines: 1000000000\n"}
+,{"stream_name":"stdout","time":7483.063871543,"data":"mm lines: 1020000000\n"}
+,{"stream_name":"stdout","time":7518.464193615,"data":"mm lines: 1040000000\n"}
+,{"stream_name":"stdout","time":7554.180941189,"data":"mm lines: 1060000000\n"}
+,{"stream_name":"stdout","time":7589.980228592,"data":"mm lines: 1080000000\n"}
+,{"stream_name":"stdout","time":7627.665128557,"data":"mm lines: 1100000000\n"}
+,{"stream_name":"stdout","time":7664.418503029,"data":"mm lines: 1120000000\n"}
+,{"stream_name":"stdout","time":7701.340495089,"data":"mm lines: 1140000000\n"}
+,{"stream_name":"stdout","time":7737.988582972,"data":"mm lines: 1160000000\n"}
+,{"stream_name":"stdout","time":7774.46679629,"data":"mm lines: 1180000000\n"}
+,{"stream_name":"stdout","time":7811.476169312,"data":"mm lines: 1200000000\n"}
+,{"stream_name":"stdout","time":7843.011392694,"data":"mm nnz: 1217134369\n"}
+,{"stream_name":"stdout","time":7870.901730846,"data":"selected-column nnz: 745831866\n"}
+,{"stream_name":"stdout","time":7957.548119913,"data":"nuclear score mean/median/n: 276.54270741377894 220.0999755859375 345945\n"}
+,{"stream_name":"stdout","time":7959.181082575,"data":"PanSci per-sample means n: 576 | cell-pooled age means: {'3': 273.783309295362, '6': 298.0693845452946, '21': 254.22579877751923} | sample-mean age points: {'3': 271.75554489873235, '6': 296.2618494128944, '21': 251.8485639901381}\n"}
+,{"stream_name":"stdout","time":7959.199014206,"data":"STEP0: {\"g1_detection_depth\": {\"pansci_median_ndet\": 549.0, \"threshold\": 1500.0, \"pass\": false}, \"g2_panel_rank_occupancy\": {\"median_pansci_samplemeans\": 269.9508485046962, \"median_enc4_samplemeans\": 526.2335, \"abs_median_diff\": 256.28265149530387, \"span\": 785.2679999999999, \"pass\": true, \"note\": \"ENCODE4 nuclear-level distribution not in frozen artifact; unit-consistent comparison executed at per-sample-mean level (deviation logged)\"}, \"g3_seam_jump\": {\"v_enc4_2mo\": 427.4697857142857, \"v_pansci_3mo\": 271.75554489873235, \"seam_abs\": 155.71424081555335, \"pass\": true}}\n"}
+,{"stream_name":"stdout","time":7962.199750617,"data":"joint fit: dbic=-4.85 break=3.0 pass=False\n"}
+,{"stream_name":"stdout","time":7962.24504036,"data":"sex fit F: dbic=-7.17 break=3.0 pass=True\n"}
+,{"stream_name":"stdout","time":7962.249435248,"data":"sex fit M: dbic=-1.36 break=3.0 pass=False\n"}
+,{"stream_name":"stdout","time":7974.6637862,"data":"RESULT branch: a_incompatible\n"}
+,{"stream_name":"stdout","time":7974.663909873,"data":"RESULT: {\"dbic_full\": -4.850135755253717, \"break_full\": 3.0, \"plateau_supported\": false, \"bootstrap_pass_frac\": 0.16, \"brk_ci_lo\": 3.0, \"brk_ci_hi\": 3.0, \"ci_width_over_span\": 0.0, \"touch_edge\": false, \"inestimable\": false, \"pansci_by_age\": {\"3\": 271.75554489873235, \"6\": 296.2618494128944, \"21\": 251.8485639901381}, \"enc4_frozen_means\": {\"PND_04\": 451.95310714285716, \"PND_10\": 696.1722142857143, \"PND_14\": 632.2636785714286, \"PND_25\": 612.7842857142857, \"PND_36\": 356.01771428571425, \"PNM_02\": 427.4697857142857}, \"sex_fits\": {\"F\": {\"dbic\": -7.167604744642134, \"break\": 3.0, \"pass\": true, \"pansci_by_age\": {\"3\": 269.95500399439345, \"6\": 298.35931475625347, \"21\": 254.8410893346852}}, \"M\": {\"dbic\": -1.3571982473145567, \"break\": 3.0, \"pass\": false, \"pansci_by_age\": {\"3\": 273.15596560210713, \"6\": 294.9173203466385, \"21\": 248.79303811202163}}}, \"join\": {\"key\": \"plate|RT\", \"joined\": 918396, \"sex_agreement\": 1.0, \"unique_RT_obs\": 36703, \"unique_pkey_obs\": 918396}, \"aggregation\": {\"unit\": \"PCR_sample_name\", \"n_samples\": {\"3\": 192, \"6\": 192, \"21\": 192}}}\n"}
+,{"stream_name":"stdout","time":7974.66592615,"data":"DONE branch: a_incompatible\n"}
+,{"stream_name":"stderr","time":7987.65301244,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7987.653081779,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7988.205323746,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7988.205366076,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7991.063586769,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7992.811366477,"data":"[NbConvertApp] Writing 450616 bytes to __results__.html\n"}
+]
