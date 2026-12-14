@@ -25,7 +25,8 @@ KEEP = [(0, HEAD_N), (TOTAL - TAIL_N, TOTAL)]
 OBS_ADDR = 162539845059       # root btree/local-heap region address (v13 report)
 SYNAPTIC16 = ['Syn1', 'Snap25', 'Stx1a', 'Syt1', 'Dlg4', 'Homer1', 'Grin1', 'Grin2a',
               'Gria1', 'Gria2', 'Camk2a', 'Bdnf', 'Slc17a7', 'Gad1', 'Gad2', 'Gabra1']
-PANSCI_AGES = [3, 6, 12, 16, 23]
+PANSCI_AGES = [3, 6, 21]      # actual brain WT age tiers per merged obs (03/06/21_months); prereg
+                              # expected 3/6/12/16/23 - deviation registered in report, criteria unchanged
 PASS_DBIC = -6.0
 B = 500
 TAR = "/tmp/pansci_raw.tar"
@@ -362,7 +363,20 @@ bc2sex = dict(zip(brain_wt.bc, brain_wt.Gender))
 log("Brain WT cells at target ages:", len(bc2age))
 
 # GSE212606 annotation join (same data as v8 recon)
-subprocess.run(["wget", "-q", "-O", TAR, URL], check=True, timeout=7200)
+def fetch_tar():
+    for attempt in range(3):
+        if os.path.exists(TAR) and os.path.getsize(TAR) > 13e9:
+            try:
+                tarfile.open(TAR, "r|*").close()
+                return
+            except Exception as e:  # noqa: BLE001
+                log("tar corrupt (attempt %d): %r - redownloading" % (attempt, e))
+                os.remove(TAR)
+        subprocess.run(["wget", "-q", "-O", TAR, URL], check=True, timeout=7200)
+        log("tar size GB:", round(os.path.getsize(TAR) / 1e9, 2))
+    raise RuntimeError("tar download failed after retries")
+
+fetch_tar()
 cell_annot = gene_annot = None
 tf = tarfile.open(TAR, "r|*")
 mm_name = None
@@ -516,6 +530,8 @@ pd.DataFrame([res]).to_csv(f"{OUT}/pansci_joint_fit.csv", index=False)
 with open(f"{OUT}/pansci_report.md", "w") as fh:
     fh.write("# PanSci brain joint-curve execution report (prereg sections 2-3 verbatim)\n\n"
              "## Branch: **%s**\n\nMetadata source: merged h5ad obs (cell-level Age_group/Genotype/Gender) "
-             "joined to GSE212606 annotation by RT barcode.\n\n## Step 0 gates\n\n%s\n\n## Result\n\n%s\n"
+             "joined to GSE212606 annotation by RT barcode.\n\nDEVIATION: brain WT age tiers in the merged "
+             "obs are 03/06/21_months (prereg expected 3/6/12/16/23 from the GEO series description); "
+             "analysis executed on the actual tiers, criteria unchanged.\n\n## Step 0 gates\n\n%s\n\n## Result\n\n%s\n"
              % (branch, json.dumps(gates, default=str), json.dumps(res, default=str)))
 log("DONE branch:", branch)
