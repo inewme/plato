@@ -387,15 +387,21 @@ mm_name = None
 for m in tf:
     name = m.name.split("/")[-1]
     fo = tf.extractfile(m)
+    gz = name.endswith(".gz")
+    w = gzip.open(fo, "rb") if gz else fo
     if name.endswith("_RNA_cell_annotation.csv"):
-        cell_annot = pd.read_csv(io.TextIOWrapper(fo, "utf-8"))
+        cell_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
         log("annotation:", cell_annot.shape, list(cell_annot.columns))
     elif name.endswith("_RNA_gene_annotation.csv"):
-        gene_annot = pd.read_csv(io.TextIOWrapper(fo, "utf-8"))
+        gene_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
         log("gene_annot:", gene_annot.shape)
     elif name.endswith("_RNA_gene_count.txt"):
         mm_name = name
+        log("mm member found:", name)
 tf.close()
+if cell_annot is None or gene_annot is None:
+    write_blocker("annotation members missing (matching failed)",
+                  {"cell_annot": cell_annot is not None, "gene_annot": gene_annot is not None})
 
 ann_bc = cell_annot["sample"].astype(str).str.split(".").str[-1].str.strip()
 cell_annot["bc"] = ann_bc
