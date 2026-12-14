@@ -364,6 +364,10 @@ log("Brain WT cells at target ages:", len(bc2age))
 
 # GSE212606 annotation join (same data as v8 recon)
 def fetch_tar():
+    # NOTE: the module-level URL is the merged h5ad.gz (obs extraction); the GSE212606 RAW.tar
+    # (13.74 GB) needs its own constant - v17/v18 downloaded the 32GB gz by name shadowing.
+    url_tar = ("https://ftp.ncbi.nlm.nih.gov/geo/series/GSE212nnn/GSE212606/suppl/"
+               "GSE212606%5FRAW%2Etar")
     for attempt in range(3):
         if os.path.exists(TAR) and os.path.getsize(TAR) > 13e9:
             try:
@@ -372,7 +376,7 @@ def fetch_tar():
             except Exception as e:  # noqa: BLE001
                 log("tar corrupt (attempt %d): %r - redownloading" % (attempt, e))
                 os.remove(TAR)
-        subprocess.run(["wget", "-q", "-O", TAR, URL], check=True, timeout=7200)
+        subprocess.run(["wget", "-q", "-O", TAR, url_tar], check=True, timeout=7200)
         log("tar size GB:", round(os.path.getsize(TAR) / 1e9, 2))
     raise RuntimeError("tar download failed after retries")
 
