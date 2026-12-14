@@ -18,9 +18,9 @@ URL = ("https://ftp.ncbi.nlm.nih.gov/geo/series/GSE247nnn/GSE247719/suppl/"
 H5 = "/tmp/pansci_sparse.h5"
 TOTAL = 162539845755          # stored_eof from v12 superblock
 HEAD_N = 5 * 1024**3
-TAIL_N = 5 * 1024**3
+TAIL_N = 15 * 1024**3
 KEEP = [(0, HEAD_N), (TOTAL - TAIL_N, TOTAL)]
-OBS_ADDR = 162539845059       # obs object header address reported by v13
+OBS_ADDR = 162539845059       # root btree/local-heap region address (v13 report)
 
 def log(*a):
     print(*a, flush=True)
