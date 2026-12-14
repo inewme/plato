@@ -18,8 +18,9 @@ URL = ("https://ftp.ncbi.nlm.nih.gov/geo/series/GSE247nnn/GSE247719/suppl/"
 H5 = "/tmp/pansci_sparse.h5"
 TOTAL = 162539845755          # stored_eof from v12 superblock
 HEAD_N = 5 * 1024**3
-TAIL_N = 2 * 1024**3
+TAIL_N = 5 * 1024**3
 KEEP = [(0, HEAD_N), (TOTAL - TAIL_N, TOTAL)]
+OBS_ADDR = 162539845059       # obs object header address reported by v13
 
 def log(*a):
     print(*a, flush=True)
@@ -82,6 +83,18 @@ if sig[:4] != b"\x89HDF":
     write_blocker("superblock signature missing in head window")
 
 import h5py  # noqa: E402
+
+# byte-level diagnostics at the obs object header address
+with open(H5, "rb") as fh:
+    fh.seek(OBS_ADDR)
+    raw = fh.read(96)
+    log("bytes @OBS_ADDR:", raw[:48].hex())
+    log("version byte:", raw[0])
+    # scan a small window for a plausible v1/v2 object header signature
+    fh.seek(OBS_ADDR - 512)
+    scan = fh.read(2048)
+    hits = [OBS_ADDR - 512 + i for i, b in enumerate(scan) if b in (1, 2) and scan[i + 1] in (0, 1, 8, 16, 24, 32, 64, 128)]
+    log("plausible header offsets:", hits[:8])
 
 f = h5py.File(H5, "r")
 try:
