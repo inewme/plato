@@ -390,13 +390,13 @@ for m in tf:
     fo = tf.extractfile(m)
     gz = name.endswith(".gz")
     w = gzip.open(fo, "rb") if gz else fo
-    if name.endswith("_RNA_cell_annotation.csv"):
+    if "_RNA_cell_annotation" in name:
         cell_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
         log("annotation:", cell_annot.shape, list(cell_annot.columns))
-    elif name.endswith("_RNA_gene_annotation.csv"):
+    elif "_RNA_gene_annotation" in name:
         gene_annot = pd.read_csv(io.TextIOWrapper(w, "utf-8"))
         log("gene_annot:", gene_annot.shape)
-    elif name.endswith("_RNA_gene_count.txt"):
+    elif "_RNA_gene_count" in name:
         mm_name = name
         log("mm member found:", name)
 tf.close()
@@ -436,7 +436,7 @@ target_vals = {g: ([], []) for g in inv_rows.values()}
 tf = tarfile.open(TAR, "r|*")
 for m in tf:
     name = m.name.split("/")[-1]
-    if not name.endswith("_RNA_gene_count.txt"):
+    if "_RNA_gene_count" not in name:
         continue
     fo = tf.extractfile(m)
     w = gzip.open(fo, "rb") if name.endswith(".gz") else fo
