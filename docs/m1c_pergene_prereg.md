@@ -41,4 +41,4 @@
 
 ## 7. U8 补档重跑登记（2026-12-15，第二轮审稿 U8；判据零改动）
 
-第二轮审稿 U8 指认 v1 执行缺陷：per-gene pass flags 仅 liver 归档，其余器官只有率，预注册统计量未全量归档。补档方式：kernel `plato-m8-pergene-seg` **version 2** 重跑，数据/归一/拟合器/判据与 v1 **逐字相同**（同 commit 链、同 GSE132040 路径、同快速网格拟合器、同 ΔBIC≥+6 bulk 符号），仅输出层扩展：新增 `pergene_allorgans_pergene.csv`（全部器官 × 性别 × 逐基因 flags，含 is_aging_high/is_aging_low/is_func44）；`pergene_liver_pergene.csv` 保持同名同列输出以承接 v1 工件。**确定性自检锚点**：管线无随机性，v2 的 liver 子集必须与 v1 归档文件逐值一致——若不一致即登记为执行差异并逐行定位，不得静默覆盖。判定（P1–P3 对账）以 v1 工件为准不变；v2 只补归档与可审计性。
+第二轮审稿 U8 指认 v1 执行缺陷：per-gene pass flags 仅 liver 归档，其余器官只有率，预注册统计量未全量归档。补档方式：kernel `plato-m8-pergene-seg` 重跑（本地脚本 v2 = Kaggle **version 5**，2026-12-15 20:33 推送；v1 执行期的 v1–v4 为调试链），数据/归一/拟合器/判据与 v1 **逐字相同**（同 commit 链、同 GSE132040 路径、同快速网格拟合器、同 ΔBIC≥+6 bulk 符号），仅输出层扩展：新增 `pergene_allorgans_pergene.csv`（全部器官 × 性别 × 逐基因 flags，含 is_aging_high/is_aging_low/is_func44）；`pergene_liver_pergene.csv` 保持同名同列输出以承接 v1 工件。**确定性自检锚点**：管线无随机性，v2 的 liver 子集必须与 v1 归档文件逐值一致——若不一致即登记为执行差异并逐行定位，不得静默覆盖。判定（P1–P3 对账）以 v1 工件为准不变；v2 只补归档与可审计性。
