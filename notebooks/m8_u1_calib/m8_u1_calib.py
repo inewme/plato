@@ -32,8 +32,8 @@ from scipy import sparse
 OUT = "/kaggle/working"
 os.makedirs(OUT, exist_ok=True)
 LOG = open(f"{OUT}/kernel_log.txt", "w")
-def log(m):
-    s = f"[{time.strftime('%H:%M:%S')}] {m}"
+def log(*m):
+    s = f"[{time.strftime('%H:%M:%S')}] " + " ".join(str(a) for a in m)
     print(s, flush=True)
     LOG.write(s + "\n")
     LOG.flush()
@@ -303,7 +303,7 @@ PANSCI_AGES = [3, 6, 21]
 TAR = "/tmp/pansci_raw.tar"
 
 def write_blocker(msg, extra=None):
-    log("BLOCKER:", msg)
+    log(f"BLOCKER: {msg}")
     row = {"blocker": msg}
     if extra:
         row.update(extra)
@@ -315,7 +315,7 @@ def write_blocker(msg, extra=None):
 log("creating sparse file (logical %d GB)..." % (TOTAL // 1024**3))
 with open(H5, "wb") as f:
     f.truncate(TOTAL)
-log("on-disk size:", round(os.path.getsize(H5) / 1e9, 2), "(sparse)")
+log(f"on-disk size: {round(os.path.getsize(H5) / 1e9, 2)} GB (sparse)")
 log("single-pass curl|zcat sparse write...")
 p1 = subprocess.Popen(["curl", "-sS", "-L", URL], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
 p2 = subprocess.Popen(["zcat"], stdin=p1.stdout, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
@@ -342,12 +342,12 @@ with open(H5, "r+b") as fout:
                     written += e - s
                 if end >= ke:
                     ki += 1
-                    log("window done:", ks // 1024**3, "-", ke // 1024**3, "GB")
+                    log(f"window done: {ks // 1024**3} - {ke // 1024**3} GB")
         pos = end
         if pos % (20 * 1024**3) < CH:
-            log("stream pos GB:", round(pos / 1e9, 1), "written GB:", round(written / 1e9, 2))
+            log(f"stream pos GB: {round(pos / 1e9, 1)} written GB: {round(written / 1e9, 2)}")
 p1.kill(); p2.kill()
-log("total stream GB:", round(pos / 1e9, 1), "| written GB:", round(written / 1e9, 2))
+log(f"total stream GB: {round(pos / 1e9, 1)} | written GB: {round(written / 1e9, 2)}")
 if pos < TOTAL - (50 * 1024**3):
     write_blocker("stream ended far short of expected EOF", {"pos": pos})
 with open(H5, "rb") as f:
@@ -373,7 +373,7 @@ try:
             try:
                 recs[k] = g[:]
             except Exception as e:  # noqa: BLE001
-                log("col unreadable:", k, repr(e))
+                log(f"col unreadable: {k} {e!r}")
     idx = None
     if "_index" in obs:
         idx = [c.decode() if isinstance(c, bytes) else str(c) for c in obs["_index"][:]]

@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":5.442965218,"data":"[12:26:23] parse libs for 3 tissues: 602 rows, 602 unique bundles\n"}
+,{"stream_name":"stdout","time":5.579015992,"data":"[12:26:23] download 602 bundles (6 workers), process serially...\n"}
+,{"stream_name":"stdout","time":76.295478425,"data":"[12:27:33] downloads done; processing serially...\n"}
+,{"stream_name":"stderr","time":76.297410062,"data":"/kaggle/src/script.py:128: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":76.297439537,"data":"  tf.extractall(ex)\n"}
+,{"stream_name":"stdout","time":3004.507145183,"data":"[13:16:22]   100/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":5974.381487455,"data":"[14:05:52]   200/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":8938.050102847,"data":"[14:55:15]   300/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":11937.132489279,"data":"[15:45:14]   400/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":15019.414125772,"data":"[16:36:37]   500/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":18153.215475725,"data":"[17:28:50]   600/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":18212.555586429,"data":"[17:29:50] ENCODE4 done: 602 bundles ok, 0 failed ([]...)\n"}
+,{"stream_name":"stdout","time":18212.668200655,"data":"[17:29:50] panel-detected k per tissue: {'Gastrocnemius': 1.92, 'Cortex': 2.02, 'Hippocampus': 2.17}\n"}
+,{"stream_name":"stdout","time":18217.600421994,"data":"[17:29:55] S1 Gastrocnemius: dbic=1.95 brk=0.333 pass=False pass_frac=0.00 CI=[0.333,0.333] wr=0.000 touch=True | frozen dbic=-12.9 brk=0.833\n"}
+,{"stream_name":"stdout","time":18221.232589832,"data":"[17:29:58] S1 Cortex: dbic=1.95 brk=0.333 pass=False pass_frac=0.00 CI=[0.333,0.333] wr=0.000 touch=True | frozen dbic=-0.34 brk=1.2\n"}
+,{"stream_name":"stdout","time":18224.150358505,"data":"[17:30:01] S1 Hippocampus: dbic=1.79 brk=0.467 pass=False pass_frac=0.00 CI=[0.467,0.467] wr=0.000 touch=True | frozen dbic=1.36 brk=0.467\n"}
+,{"stream_name":"stdout","time":18224.154348597,"data":"[17:30:01] creating sparse file (logical 151 GB)...\n"}
+,{"stream_name":"stderr","time":18224.322487401,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":18224.322954824,"data":"  File \"/kaggle/src/script.py\", line 318, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":18224.322971833,"data":"    log(\"on-disk size:\", round(os.path.getsize(H5) / 1e9, 2), \"(sparse)\")\n"}
+,{"stream_name":"stderr","time":18224.322983629,"data":"    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18224.322987778,"data":"TypeError: log() takes 1 positional argument but 3 were given\n"}
+,{"stream_name":"stderr","time":18228.75115493,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18228.751207396,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18229.279080919,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18229.279138326,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":18233.073182566,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":18234.881914772,"data":"[NbConvertApp] Writing 465006 bytes to __results__.html\n"}
+]

@@ -1,0 +1,4 @@
+tissue,scoring,dbic_full,break_full,plateau_supported,bootstrap_pass_frac,boot_dbic_median,frozen_dbic,frozen_break,frozen_supported,verdict_flip_vs_frozen
+Gastrocnemius,panel_internal_rank,1.95,0.333,False,0.0,1.95,-12.9,0.833,True,True
+Cortex,panel_internal_rank,1.95,0.333,False,0.0,1.95,-0.34,1.2,False,False
+Hippocampus,panel_internal_rank,1.79,0.467,False,0.0,1.79,1.36,0.467,False,False

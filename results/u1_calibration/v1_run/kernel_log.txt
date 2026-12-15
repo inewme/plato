@@ -1,0 +1,15 @@
+[12:26:23] parse libs for 3 tissues: 602 rows, 602 unique bundles
+[12:26:23] download 602 bundles (6 workers), process serially...
+[12:27:33] downloads done; processing serially...
+[13:16:22]   100/602 processed, failed=0
+[14:05:52]   200/602 processed, failed=0
+[14:55:15]   300/602 processed, failed=0
+[15:45:14]   400/602 processed, failed=0
+[16:36:37]   500/602 processed, failed=0
+[17:28:50]   600/602 processed, failed=0
+[17:29:50] ENCODE4 done: 602 bundles ok, 0 failed ([]...)
+[17:29:50] panel-detected k per tissue: {'Gastrocnemius': 1.92, 'Cortex': 2.02, 'Hippocampus': 2.17}
+[17:29:55] S1 Gastrocnemius: dbic=1.95 brk=0.333 pass=False pass_frac=0.00 CI=[0.333,0.333] wr=0.000 touch=True | frozen dbic=-12.9 brk=0.833
+[17:29:58] S1 Cortex: dbic=1.95 brk=0.333 pass=False pass_frac=0.00 CI=[0.333,0.333] wr=0.000 touch=True | frozen dbic=-0.34 brk=1.2
+[17:30:01] S1 Hippocampus: dbic=1.79 brk=0.467 pass=False pass_frac=0.00 CI=[0.467,0.467] wr=0.000 touch=True | frozen dbic=1.36 brk=0.467
+[17:30:01] creating sparse file (logical 151 GB)...
