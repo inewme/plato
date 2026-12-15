@@ -1,0 +1,54 @@
+# U1 同队列尺度校准敏感性预注册：面板内秩方案（post-review registered; one-shot）
+
+日期：2026-12-15。状态：**预注册冻结，早于 kernel 推送与任何结果查看**。对应第二轮审稿意见 U1（第一轮 M3 遗留）："ENCODE4+TMS 的 rank-centering 断裂仍无同队列内校准敏感性（面板内秩、按检测深度分层、模态内 z-score 任选其一，预指定一次）"。用户裁决（2026-12-15）：**面板内秩方案**，一次预指定。执行路线：Kaggle kernel `plato-m8-u1-calib`（单脚本 Save & Run All 同纪律；PanSci 侧复用 m8_pansci_obs_probe.py v24 骨架：obs 稀疏文件提取 + plate|RT 全键 join）。
+
+## 1. 目的与边界
+
+第一例跨源失败（ENCODE4+TMS-FACS，秩中心化偏移 +81% 跳变）与第二例（PanSci branch (a)，g1 检出深度 FAIL）共用的评分管线是**全转录组核级秩中心化**（面板均值秩 − (ndet+1)/2）：该分数的尺度依赖核级检出基因数，跨队列检出深度落差直接映射为分数尺度落差。本敏感性以**面板内秩**评分（检出深度不变量）对两侧同口径重评分，回答单一问题：**跨源拼接失败（占位/接缝门槛与联合拟合）在多大程度上是评分方案的伪影，而非数据属性**。
+
+**本分析不改变任何冻结判定**——判据、数值、裁决零改动纪律同 m1c；本模块只登记敏感性结果。若结果与冻结判定存在裁决级张力（例如面板内秩下联合拟合过线且 CI 可估），登记为"评分方案敏感性结果"，**不执行任何 verdict 回调**——是否据此修订脑侧 estimability 属用户裁决项，不在本预注册范围内。
+
+## 2. 评分方案（冻结）
+
+- **面板内秩核级分数**：对每个核，取面板基因中被检出者（k 个；检出 = 矩阵显式条目且计数 > 0），对这 k 个 log1p-CP10K 值在**面板内部**排序得秩 1..k，score = mean(秩) − (k+1)/2；k < 5 计 NaN（镜像冻结 ≥5 规则）。该分数只依赖面板内部表达序，与 ndet 无关——两队列用同一冻结面板 + 同一方案时分数**同量纲 by construction**。
+- **ENCODE4 侧**：Parse 束矩阵，归一 log1p CP10K 同 enc4_maturity_v1 逐字；面板 = 冻结面板（Gastrocnemius 14 基因；Cortex/Hippocampus synaptic 16 基因，enc4_maturity_v1.py 冻结行，一字不改）。束元数据同源（enc4_mouse_metadata_fixed.csv，technology=Parse）。
+- **PanSci 侧**：GSE247719 合并 h5ad obs 稀疏文件提取（v24 参数逐字：头 5 GB + 尾 15 GB）+ GSE212606 RAW.tar annotation 按 **plate|RT 全键** join（Sex 交叉验证 < 0.90 → blocker）；脑 WT（Organ_name=Brain 且 Genotype=WT）实际年龄档 **3/6/21 月**（v24 实测；预期 3/6/12/16/23 的 deviation 已登记，判据不变）；面板 = 同一 synaptic 16 基因冻结集；MatrixMarket 单遍流式扫描只收集面板行条目（raw counts，检出 = 显式条目且值 > 0）。
+
+## 3. 两个子分析（判据冻结）
+
+### S1 同队列（ENCODE4 内部）：评分方案敏感性
+
+- 组织：**Gastrocnemius、Cortex、Hippocampus**（肌 + 脑两翼；脑侧覆盖 E3 全部两个组织）。
+- 聚合：束级（bundle/sublibrary）核均值 → 时点均值（同冻结管线）；两性别分别与合并。
+- 拟合：线性 vs 单断点 plateau，ΔBIC = BIC(structured) − BIC(linear)，**过线 ≤ −6**（ENCODE4 内核符号，一次性披露）；断点网格 = 内部时点 x[1:-1]；BIC 公式 `n·ln(SSR/n) + k·ln(n)`。
+- bootstrap：核级 B=500（种子 20261215），逐束全量有放回重采样后按时点池化；break CI = 2.5/97.5 分位；**宽度比 = CI 宽 / 断点候选域跨度**（候选域 = 内部时点跨度，§1.5 更正后口径），**严格 > 0.6** 判过宽；触候选域边缘 → 网格删失/inestimable；CI-only 纪律同全文。
+- 对比对象：results/m6_radar/encode4_maturity/ 冻结工件（全转录组秩口径）——ΔBIC/break/CI 并列展示，只作描述性对照，不构成任何回调。
+
+### S2 跨源（ENCODE4 cortex vs PanSci 脑）：同口径重评分校准
+
+- 门槛（语义沿用 pansci_prereg §2，作用于面板内秩分数）：
+  - **g1 检出深度**：annotation Gene_count 中位数 vs 1500 阈（= ENCODE4 下四分位 2 倍）——**照报，但不作为本敏感性的分支判据**（数据属性、评分方案不变量，v24 已判 FAIL）；登记为解释上下文。
+  - **g2′ 面板内秩占位**：两侧 per-sample 均值的跨源中位差 vs 池化 per-sample 均值跨度；中位差 > 跨度 → 量纲不可比。
+  - **g3′ 拼接跳变**：|enc 2.0 月 − pansci 3.0 月| vs 3 × max(各源内部最大相邻步长)。
+- 联合拟合（g2′/g3′ 全过才进入解释）：enc cortex 6 点（0.133–2.0）+ pansci 3 点（3/6/21）；合并 + 两性别；判据同 S1（ΔBIC ≤ −6、断点网格 = 联合曲线内部时点、候选域 = 内部时点跨度、CI 宽度比严格 > 0.6 / 触边 → inestimable）。
+- bootstrap（源分层）：ENCODE4 核级 B=500（束内）+ PanSci 核级 B=500（(age, sample) 内，聚合保持）各自独立后合并——v24 deviation ②（enc 侧降为样本级，因冻结工件无核级分布）在本内核自然解除（本内核自算 enc 核级分数）。
+- **分支定义**（语义沿用 pansci_prereg §1 四分支，作用于本敏感性）：
+  - **(a′) calibration_robust**：g2′/g3′ 任一失败或联合拟合不过线 → 跨源拼接失败对面板内秩评分**稳健**——第二例失败的"不可校准份额"为主，失败非评分伪影。
+  - **(b′) calibration_sensitive**：g2′/g3′ 全过且联合拟合过线 → 先例接缝失败可归因于秩中心化评分方案（登记"尺度断裂存在可校准的评分方案份额"）；CI 报告为 **sensitivity-grade 条件区间**，其交付地位（是否据此改变脑侧 estimability / branch (a) 登记）**不自动生效**，列用户裁决。
+  - 分支标签只登记，不改稿。
+
+## 4. 预注册预期（先于结果查看冻结）
+
+- **P1（S1）**：面板内秩分数下成熟曲线的形状与冻结工件同向（发育期上行、平台后平坦）；若任一组织的平台判定或断点位置相对冻结工件翻转，如实登记为"评分方案敏感"——这正是敏感性分析要暴露的量。
+- **P2（S2）**：g1 检出深度照报不变（预期中位数 ~549，仍 FAIL）——本敏感性不预期改变数据属性；问题的答案集中在 g2′/g3′ 与联合拟合。
+- **P3（S2）**：v24 全转录组秩口径下 g2 曾 pass 而 g1 FAIL；面板内秩下若 g2′/g3′ 全过，则跨源失败被分解为"评分方案项（可校准）+ 检出深度项（不可校准）"两部分，如实登记分解；若 g2′/g3′ 仍失败，则接缝失败与评分方案无关（纯深度/生物学落差）。
+- 任何不符按 as-is 纪律报告，不迭代调参。
+
+## 5. 输出
+
+- `results/u1_calibration/{enc4_panelrank_bundle_means.csv, enc4_panelrank_verdicts.csv, enc4_panelrank_ci.csv, calib_gates_pansci.csv, calib_joint_fit.csv, calib_report.md, kernel 日志}`
+- 本文件追加 §6 执行记录（deviation 清单同纪律：判据一字不改，偏差逐条登记）。
+
+## 6. 执行记录
+
+（kernel 推送后追加）
