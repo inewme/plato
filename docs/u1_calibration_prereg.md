@@ -51,4 +51,4 @@
 
 ## 6. 执行记录
 
-（kernel 推送后追加）
+- **2026-12-15 20:26（UTC+8）**：预注册 commit dfcfd2f 冻结后，kernel `plato-m8-u1-calib` **version 1 推送**（Kaggle，Save & Run All）。脚本 notebooks/m8_u1_calib/m8_u1_calib.py：Part A = ENCODE4 三组织（Gastrocnemius/Cortex/Hippocampus）束级面板内秩重评分 + S1 判据（冻结工件数值内嵌对照）；Part B = PanSci v24 骨架逐字（obs 稀疏文件提取 + plate|RT join + Sex 交叉验证 0.90 门槛）+ 面板行-only MatrixMarket 扫描（检出 = 显式条目且 >0）+ S2 门槛/联合拟合/源分层核级 bootstrap。预计运行 ~3 小时（v24 实测 2.2 h + ENCODE4 束处理 ~25 min）。结果查看与工件归档在运行完成后进行（不轮询）；deviation 若发生逐条登记于本节，判据一字不改。

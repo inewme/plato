@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m8-u1-calib",
+  "title": "plato-m8-u1-calib",
+  "code_file": "m8_u1_calib.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
