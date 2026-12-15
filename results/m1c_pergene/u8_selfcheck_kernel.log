@@ -1,0 +1,17 @@
+[{"stream_name":"stdout","time":3.824576959,"data":"mounted files: ['__output__.json', '__results__.html', '__script__.ipynb', '__script__.py', 'custom.css', 'pergene_allorgans_pergene.csv', 'pergene_break_distribution.csv', 'pergene_liver_pergene.csv', 'pergene_sanity.csv', 'pergene_segsummary.csv']\n"}
+,{"stream_name":"stdout","time":14.300261953,"data":"all-organs rows: 1466874 organs: 17\n"}
+,{"stream_name":"stdout","time":15.954234203,"data":"                                                           check                                                                v2                                                                                   v1 v2_rows v1_rows          match\n"}
+,{"stream_name":"stdout","time":15.954290285,"data":"0                                 liver_canonical_from_allorgans  7922832f85a87e24b3d3f12a00b0b4013d2ed91646a395ad1d39fc13e9748ca2                     7922832f85a87e24b3d3f12a00b0b4013d2ed91646a395ad1d39fc13e9748ca2   79599   79599           True\n"}
+,{"stream_name":"stdout","time":15.954302516,"data":"1                               liver_canonical_from_direct_file  7922832f85a87e24b3d3f12a00b0b4013d2ed91646a395ad1d39fc13e9748ca2                     7922832f85a87e24b3d3f12a00b0b4013d2ed91646a395ad1d39fc13e9748ca2   79599   79599           True\n"}
+,{"stream_name":"stdout","time":15.954307968,"data":"2  liver_file_bytes_vs_v1 (expected False: v2 adds organ column)  8623b7b0379e03cfa16b59aca8381fe9b791e957b1a2f259782dbc5f278c9382  c60d862067fba4e0b254d398fbf88c19c0f7f4bfb8f53624fa75067a649b89f8 (v1 column layout)   79599   79599  expected-diff\n"}
+,{"stream_name":"stdout","time":15.954313131,"data":"3                             pergene_segsummary.csv_bytes_vs_v1  bad1e8b4ef7b60d98a121595cd20fc32e493db51c62906c93327b3ffc0cbf6d6                     bad1e8b4ef7b60d98a121595cd20fc32e493db51c62906c93327b3ffc0cbf6d6                           True\n"}
+,{"stream_name":"stdout","time":15.954318126,"data":"4                     pergene_break_distribution.csv_bytes_vs_v1  018e059b66e0647921c65227578a0f68c96a5fdbec28c06a2a7f533d9731bd71                     018e059b66e0647921c65227578a0f68c96a5fdbec28c06a2a7f533d9731bd71                           True\n"}
+,{"stream_name":"stdout","time":15.954322928,"data":"5                                 pergene_sanity.csv_bytes_vs_v1  daacc077f21d46cd5404e689ef2e6a4d9c82ddc6d068cddd98e71bfac8856fde                     daacc077f21d46cd5404e689ef2e6a4d9c82ddc6d068cddd98e71bfac8856fde                           True\n"}
+,{"stream_name":"stdout","time":15.954328145,"data":"U8 SELF-CHECK: ALL MATCH (modulo expected organ-column diff)\n"}
+,{"stream_name":"stderr","time":19.782210245999998,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19.782290813,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.157422301,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.157458216,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":22.361428295,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23.816101561,"data":"[NbConvertApp] Writing 295370 bytes to __results__.html\n"}
+]

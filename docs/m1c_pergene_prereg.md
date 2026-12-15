@@ -42,3 +42,13 @@
 ## 7. U8 补档重跑登记（2026-12-15，第二轮审稿 U8；判据零改动）
 
 第二轮审稿 U8 指认 v1 执行缺陷：per-gene pass flags 仅 liver 归档，其余器官只有率，预注册统计量未全量归档。补档方式：kernel `plato-m8-pergene-seg` 重跑（本地脚本 v2 = Kaggle **version 5**，2026-12-15 20:33 推送；v1 执行期的 v1–v4 为调试链），数据/归一/拟合器/判据与 v1 **逐字相同**（同 commit 链、同 GSE132040 路径、同快速网格拟合器、同 ΔBIC≥+6 bulk 符号），仅输出层扩展：新增 `pergene_allorgans_pergene.csv`（全部器官 × 性别 × 逐基因 flags，含 is_aging_high/is_aging_low/is_func44）；`pergene_liver_pergene.csv` 保持同名同列输出以承接 v1 工件。**确定性自检锚点**：管线无随机性，v2 的 liver 子集必须与 v1 归档文件逐值一致——若不一致即登记为执行差异并逐行定位，不得静默覆盖。判定（P1–P3 对账）以 v1 工件为准不变；v2 只补归档与可审计性。
+
+### 7.1 自检执行与结果（2026-12-15，Kaggle 侧自检 kernel plato-m8-u8-archive v3）
+
+自检在 **Kaggle 侧执行**（本机→Kaggle blob 直连被限速，114 MB 全器官 CSV 本地拉取不可行；kernel_sources 挂载 v5 输出，只回传小工件——v1 锚点哈希本地预计算内嵌）。结果（results/m1c_pergene/u8_selfcheck.{csv,txt}）：
+
+- **锚点通过**：v2 全器官文件 liver 子集（79,599 行，17 器官全表 1,466,874 行）与 v1 归档逐值一致（canonical sha256 `7922832f…` 双侧相同）；v5 直接 liver 文件与全器官衍生 liver 子集 canonical 一致。
+- **管线确定性确认**：`pergene_segsummary.csv`、`pergene_break_distribution.csv`、`pergene_sanity.csv` 三件与 v1 **字节级一致**。
+- **deviation ⑥（列布局，非内容）**：v2 的 `pergene_liver_pergene.csv` 输出比 v1 多前置 `organ` 列（输出层扩展副作用），字节哈希因此不同——值恒等已由 canonical 校验证明；承接 v1 列布局的副本为 `liver_v2_canonical.csv`（v1 列序，7.0 MB，已归档）。预注册文字"同名同列"按此更正登记，不重跑 v6（列序为外观项）。
+- **归档位置**：全器官 CSV（114 MB，1,466,874 行）以 Kaggle kernel 输出为持久归档（plato-m8-pergene-seg version 5 + 自检 kernel plato-m8-u8-archive version 3，后者含逐文件哈希对照表）；超出 GitHub 单文件 100 MB 限制不入 git 仓库，本地全量副本可在链路恢复后经 `kaggle kernels output` 补拉。本仓库归档：u8_selfcheck.{csv,txt}、liver_v2_canonical.csv、自检 kernel 日志。
+- 自检 kernel v1（挂载路径名探测缺失）与 v2（hash 对象漏 .hexdigest() 致一行恒 False）失败链如实登记；v3 干净通过。
