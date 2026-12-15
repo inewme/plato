@@ -1,4 +1,8 @@
 # M1c per-gene segmented-regression alternative analysis (prereg docs/m1c_pergene_prereg.md, commit 13b796c, frozen before push)
+# v2 (U8 remediation, second-round review; criteria unchanged): per-gene flags archived for ALL
+# organs x sexes (v1 archived liver only - preregistration-statistic archiving defect registered in
+# the v1 execution record). Same data / normalization / fitter / criteria as v1 verbatim; only the
+# output layer is extended.
 # GSE132040 bulk counts; per-organ per-sex per-gene linear vs 1-brk vs 2-brk
 # Fast grid fitter: breakpoint grid = interior age levels x[1:-1] (same convention as M3/ENCODE4 kernels);
 # BIC formula identical to M2 method registration: n*ln(SSR/n) + k*ln(n), k = 2 / 3 / 5.
@@ -150,7 +154,7 @@ def analyze_organ(Y, x):
     return dbic1, dbic2, best_c1, s1, s2, ux
 
 
-summary_rows, brk_rows, liver_rows = [], [], []
+summary_rows, brk_rows, liver_rows, pergene_rows = [], [], [], []
 sanity_rows = []
 
 for tissue_str, organ in sorted(ORGAN_OF_TISSUE.items()):
@@ -191,13 +195,16 @@ for tissue_str, organ in sorted(ORGAN_OF_TISSUE.items()):
         if pass1.any():
             for age_val, cntv in zip(*np.unique(c1[pass1], return_counts=True)):
                 brk_rows.append({"organ": organ, "sex": sex_tag, "break_months": float(age_val), "n_genes": int(cntv)})
-        if organ == "liver":
-            for i_, gname in enumerate(gn):
-                liver_rows.append({"gene": gname, "sex": sex_tag, "dbic_1brk": round(float(dbic1[i_]), 2),
-                                   "dbic_2brk": round(float(dbic2[i_]), 2), "brk_1brk": float(c1[i_]),
-                                   "s1": float(s1[i_]), "s2": float(s2[i_]),
-                                   "is_aging_high": gname in ag_hi, "is_aging_low": gname in ag_lo,
-                                   "is_func44": gname in func44})
+        # U8 v2: per-gene flags for ALL organs (v1 archived liver only)
+        for i_, gname in enumerate(gn):
+            r_ = {"organ": organ, "sex": sex_tag, "gene": gname,
+                  "dbic_1brk": round(float(dbic1[i_]), 2), "dbic_2brk": round(float(dbic2[i_]), 2),
+                  "brk_1brk": float(c1[i_]), "s1": float(s1[i_]), "s2": float(s2[i_]),
+                  "is_aging_high": gname in ag_hi, "is_aging_low": gname in ag_lo,
+                  "is_func44": gname in func44}
+            pergene_rows.append(r_)
+            if organ == "liver":
+                liver_rows.append(r_)
         print(f"{organ} {sex_tag}: tested={keep.sum()} pass1={pass1.sum()} ({pass1.mean():.3f}) "
               f"pass2={pass2.sum()} ({pass2.mean():.3f})", flush=True)
 
@@ -217,6 +224,8 @@ print("sanity:", sanity_rows, flush=True)
 
 pd.DataFrame(summary_rows).to_csv(f"{OUT}/pergene_segsummary.csv", index=False)
 pd.DataFrame(brk_rows).to_csv(f"{OUT}/pergene_break_distribution.csv", index=False)
+pd.DataFrame(pergene_rows).to_csv(f"{OUT}/pergene_allorgans_pergene.csv", index=False)
 pd.DataFrame(liver_rows).to_csv(f"{OUT}/pergene_liver_pergene.csv", index=False)
 pd.DataFrame(sanity_rows).to_csv(f"{OUT}/pergene_sanity.csv", index=False)
+print(f"per-gene rows: {len(pergene_rows)} (all organs x sexes), liver subset: {len(liver_rows)}", flush=True)
 print("DONE", flush=True)
