@@ -88,6 +88,9 @@ plt.close(fig)
 print("fig2 saved", flush=True)
 
 # ---------------------------------------------------------------- Fig 3: M4 GTEx 13 组织阵列
+# N4 (second-round review) redraw: the PNG had silently dropped the 74.5 bin (all 13 tissues have
+# n>=4 there and the M4 fits used all six bins, verdicts n_bins=6) - points now show all six bins;
+# kidney 24.5 (n=1) displayed as open marker, excluded from the fit line (BIN_MIN_N=3 discipline).
 g4 = pd.read_csv(os.path.join(ROOT, "results", "m4_gtex", "m4_gtex_scores_per_sample.csv"))
 V4 = pd.read_csv(os.path.join(ROOT, "results", "m4_gtex", "m4_gtex_verdicts.csv")).set_index("organ")
 order = (g4.groupby("organ")["aging_score"].mean().sort_values().index.tolist())
@@ -96,10 +99,16 @@ axes = axes.ravel()
 MID = [24.5, 34.5, 44.5, 54.5, 64.5, 74.5]
 for ax, organ in zip(axes, order):
     g = g4[g4.organ == organ]
-    agg = g.groupby("age_bin_mid")["aging_score"].agg(["mean", "sem"])
-    ax.errorbar(agg.index, agg["mean"], yerr=agg["sem"], fmt="o-", ms=3, lw=1,
+    agg = g.groupby("age_bin_mid")["aging_score"].agg(["mean", "sem", "count"])
+    solid = agg[agg["count"] >= 3]
+    hollow = agg[agg["count"] < 3]
+    ax.errorbar(solid.index, solid["mean"], yerr=solid["sem"], fmt="o-", ms=3, lw=1,
                 color="#2c7fb8", ecolor="#a6cee3", capsize=2)
-    slope, inter = np.polyfit(g.age_bin_mid, g.aging_score, 1)
+    if len(hollow):
+        ax.errorbar(hollow.index, hollow["mean"], yerr=hollow["sem"], fmt="o", ms=4,
+                    mfc="white", mec="#2c7fb8", ecolor="#a6cee3", capsize=2)
+    fit_src = g[g.age_bin_mid.isin(solid.index)]
+    slope, inter = np.polyfit(fit_src.age_bin_mid, fit_src.aging_score, 1)
     xs = np.array([24.5, 74.5])
     ax.plot(xs, inter + slope * xs, "--", lw=0.8, color="#c0392b")
     dbic = V4.loc[organ, "delta_bic_1brk"]
@@ -111,8 +120,9 @@ for ax in (axes[0], axes[5], axes[10]):
     ax.set_ylabel("aging-axis score")
 for ax in axes[len(order):]:
     ax.axis("off")
-fig.suptitle("Human adult aging-axis trajectories, 13 GTEx tissues (24.5-74.5 y; "
-             "all near-linear: ΔBIC_1brk<6 in 13/13, panel titles show values; red dashed = linear fit)",
+fig.suptitle("Human adult aging-axis trajectories, 13 GTEx tissues (24.5-74.5 y, six 10-year bins; "
+             "all near-linear: ΔBIC_1brk<6 in 13/13, panel titles show values; red dashed = per-sample "
+             "linear fit over bins with n≥3; open marker = bin with n<3 displayed but excluded from fits)",
              fontsize=9)
 fig.tight_layout(rect=[0, 0, 1, 0.94])
 fig.savefig(os.path.join(FIGDIR, "fig3_m4_gtex_13tissue_trajectories.png"))

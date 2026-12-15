@@ -1,0 +1,15 @@
+## Figures
+
+![Graphical abstract: four panels — (1) three-layer structure of the first-generation localization (completion point, conservative band, puberty landmark) with the tail-W pattern across four measured species (rhesus estimate-grade), stated as a hypothesis-level observable; (2) two wing-level measured CIs as consistency checks — liver [0.016, 0.411] months, muscle onset ≤ 2.0 months (grid-censored; lower bound 0.833 months) — and cortex rising again after its PND36 trough through 2 months (post-trough rise), converging on ≈ 2 months; (3) the preregistered audit — four gates (signal-to-noise 23× single-cell pilot / 5.8× bulk, structure, explanation, human design: no per-donor exact-age anchor below 30 years) plus the five-sweep radar close-out and the cross-cohort scale jump; (4) the minimal dual-marker specification that would convert conditional intervals into true intervals.](graphical_abstract.png){width=6.5in}
+
+**Figure 1.** Male bulk aging-axis trajectories across 17 mouse organs (GSE132040, ages 1–27 months, n = 4/age; error bars = SEM). Dual breakpoints are supported in 0/17 organs; a single breakpoint passes ΔBIC ≥ 6 only in liver (ΔBIC 8.6, deceleration, slope ratio 0.396) — downgraded to exploratory. Panel titles show per-organ ΔBIC(1-brk vs linear) from results/m3_atlas_batch/atlas_structure_verdicts.csv; a power simulation (results/m7_power_sim/) bounds the design's minimum detectable effect at ≈ 4σ terminal deviation. Scores are per-organ rank-centered rank units: absolute values are not comparable across organs, and liver's negative baseline reflects its rank occupancy, not aging direction. This structure audit is the precision-boundary argument for the first-generation localization.
+
+![Figure 1](fig1_m3_17organ_trajectories.png){width=6.5in}
+
+**Figure 2.** Composition evidence pair: pooled hepatocyte functional scores are flat across 1–21 months while Kupffer and NK compartments fall sharply (sparse series plotted as markers only); bulk func shows no net change (oscillating around ~12,000) — cell-type-level decline is masked by the dominant flat hepatocyte signal and composition drift at the bulk level.
+
+![Figure 2](fig2_liver_composition_pair.png){width=6.5in}
+
+**Figure 3.** Human adult aging axes (GTEx v8, 13 tissues, 24.5–74.5 years, six 10-year bins; points show bin means ± SEM across samples while fits are per-sample; panel titles show per-tissue ΔBIC(1-brk) from results/m4_gtex/m4_gtex_verdicts.csv). Near-linear in 13/13 tissues (ΔBIC_1brk < 6; a power simulation bounds the minimum detectable effect at 1.5–3σ terminal deviation). Fits use bins with n ≥ 3 per tissue (BIN_MIN_N); one tissue-bin (kidney, 20–29-year bin, n = 1) is displayed as an open marker but excluded from fits. No per-donor anchor below 30 years exists (ages protected in 10-year bins; BrainSpan rejected at the replicate gate, Appendix B), so the human maturity-completion point is inestimable on public data under the frozen gates.
+
+![Figure 3](fig3_m4_gtex_13tissue_trajectories.png){width=6.5in}
