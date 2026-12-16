@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-m8-u1-tar-peek",
+  "title": "plato-m8-u1-tar-peek",
+  "code_file": "m8_u1_tar_peek.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,55 @@
+[{"stream_name":"stdout","time":5.060227048,"data":"[15:31:12] parse libs for 3 tissues: 602 rows, 602 unique bundles\n"}
+,{"stream_name":"stdout","time":5.162235701,"data":"[15:31:12] download 602 bundles (6 workers), process serially...\n"}
+,{"stream_name":"stdout","time":162.195531494,"data":"[15:33:49] downloads done; processing serially...\n"}
+,{"stream_name":"stderr","time":162.197556839,"data":"/kaggle/src/script.py:146: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":162.197586797,"data":"  tf.extractall(ex)\n"}
+,{"stream_name":"stdout","time":3246.469176797,"data":"[16:25:13]   100/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":6368.439473239,"data":"[17:17:15]   200/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":9467.836013909,"data":"[18:08:55]   300/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":12607.702739441,"data":"[19:01:15]   400/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":15783.824043993,"data":"[19:54:11]   500/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":18994.293361627,"data":"[20:47:41]   600/602 processed, failed=0\n"}
+,{"stream_name":"stdout","time":19059.025323909,"data":"[20:48:46] ENCODE4 done: 602 bundles ok, 0 failed ([]...)\n"}
+,{"stream_name":"stdout","time":19059.06135502,"data":"[20:48:46] panel-detected k per tissue: {'Gastrocnemius': 1.92, 'Cortex': 2.02, 'Hippocampus': 2.17}\n"}
+,{"stream_name":"stdout","time":19064.03532187,"data":"[20:48:51] S1 Gastrocnemius: dbic=4.28 brk=2.0 pass=False pass_frac=0.00 CI=[2.000,2.000] wr=0.000 touch=True | frozen dbic=-12.9 brk=0.833\n"}
+,{"stream_name":"stdout","time":19067.630766379,"data":"[20:48:55] S1 Cortex: dbic=-19.33 brk=0.333 pass=True pass_frac=1.00 CI=[0.333,0.467] wr=0.080 touch=True | frozen dbic=-0.34 brk=1.2\n"}
+,{"stream_name":"stdout","time":19070.578708158,"data":"[20:48:58] S1 Hippocampus: dbic=-13.45 brk=0.833 pass=True pass_frac=0.82 CI=[0.833,1.200] wr=0.239 touch=False | frozen dbic=1.36 brk=0.467\n"}
+,{"stream_name":"stdout","time":19070.582019623,"data":"[20:48:58] S1 determinism check vs v3: Gastrocnemius MATCH\n"}
+,{"stream_name":"stdout","time":19070.582049466,"data":"[20:48:58] S1 determinism check vs v3: Cortex MATCH\n"}
+,{"stream_name":"stdout","time":19070.582056134,"data":"[20:48:58] S1 determinism check vs v3: Hippocampus MATCH\n"}
+,{"stream_name":"stdout","time":19070.582061828,"data":"[20:48:58] creating sparse file (logical 151 GB)...\n"}
+,{"stream_name":"stdout","time":19070.61027559,"data":"[20:48:58] on-disk size: 162.54 GB (sparse)\n"}
+,{"stream_name":"stdout","time":19070.610308925,"data":"[20:48:58] single-pass curl|zcat sparse write...\n"}
+,{"stream_name":"stdout","time":19111.461757898,"data":"[20:49:38] window done: 0 - 5 GB\n"}
+,{"stream_name":"stdout","time":19209.797131195,"data":"[20:51:17] stream pos GB: 21.5 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":19355.625776501,"data":"[20:53:43] stream pos GB: 42.9 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":19548.517037272,"data":"[20:56:55] stream pos GB: 64.4 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":19790.247595018,"data":"[21:00:57] stream pos GB: 85.9 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":20047.315740126,"data":"[21:05:14] stream pos GB: 107.4 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":20357.055379776,"data":"[21:10:24] stream pos GB: 128.8 written GB: 5.37\n"}
+,{"stream_name":"stdout","time":20655.957773104,"data":"[21:15:23] stream pos GB: 150.3 written GB: 9.26\n"}
+,{"stream_name":"stdout","time":20828.332329324,"data":"[21:18:15] window done: 136 - 151 GB\n"}
+,{"stream_name":"stdout","time":20828.338324041,"data":"[21:18:15] total stream GB: 162.5 | written GB: 21.47\n"}
+,{"stream_name":"stdout","time":20828.88214618,"data":"[21:18:16] root keys: ['X', 'layers', 'obs', 'obsm', 'obsp', 'uns', 'var', 'varm', 'varp']\n"}
+,{"stream_name":"stdout","time":20828.882997161,"data":"[21:18:16] obs columns: ['Age_group', 'Cell_name', 'Gender', 'Gene_count', 'Genotype', 'Lineage', 'Main_cell_type', 'Main_umap_1', 'Main_umap_2', 'Organ_name', 'Sub_cell_type', 'Sub_umap_1', 'Sub_umap_2', 'UMI_count', 'sample']\n"}
+,{"stream_name":"stdout","time":20929.610159095,"data":"[21:19:57] obs shape: (21786931, 15)\n"}
+,{"stream_name":"stdout","time":21100.806125122,"data":"[21:22:48] Brain WT cells in merged obs: 918396\n"}
+,{"stream_name":"stdout","time":21100.843091447,"data":"[21:22:48] Age_group values: ['03_months', '06_months', '21_months']\n"}
+,{"stream_name":"stdout","time":21101.480530052,"data":"[21:22:48] join diagnostics: unique RT: 36703 unique plate|RT: 918396\n"}
+,{"stream_name":"stdout","time":21105.910681795,"data":"[21:22:53] pkey age conflicts: 0\n"}
+,{"stream_name":"stdout","time":21107.017743416,"data":"[21:22:54] Brain WT cells at target ages: 918396 | unique pkey: 918396\n"}
+,{"stream_name":"stdout","time":21407.475473271,"data":"[21:27:54] tar size GB: 13.74\n"}
+,{"stream_name":"stdout","time":21415.126156257,"data":"[21:28:02] annotation: (1469111, 17) ['sample', 'UMI_count', 'Gene_count', 'PCR_sample_name', 'Ligation_barcode', 'RT_barcode', 'umap_1', 'umap_2', 'Louvain_cluster', 'Type', 'Sex', 'Replicate_ID', 'Main_cluster_name', 'Subcluster_id', 'Subcluster_umap_1', 'Subcluster_umap_2', 'Sub_cluster_num']\n"}
+,{"stream_name":"stdout","time":21430.556553678,"data":"[21:28:17] gene_annot: (55416, 3)\n"}
+,{"stream_name":"stdout","time":21495.55757949,"data":"[21:29:22] annotation cells joined (plate|RT key): 918396 of 1469111\n"}
+,{"stream_name":"stdout","time":21496.810420191,"data":"[21:29:24] Sex cross-validation (annotation.Sex vs obs Gender): 1.0000\n"}
+,{"stream_name":"stdout","time":21497.857022014,"data":"[21:29:25] kept nuclei: 918396 | per-age: {'3': 354842, '6': 306537, '21': 257017} | sample key: PCR_sample_name | samples per age: {'3': 192, '6': 192, '21': 192}\n"}
+,{"stream_name":"stdout","time":21497.887483162,"data":"[21:29:25] target rows: {3862: 'Gad2', 3952: 'Grin1', 4756: 'Gad1', 5633: 'Bdnf', 6216: 'Snap25', 8319: 'Gria2', 15697: 'Stx1a', 21329: 'Slc17a7', 31529: 'Syt1', 32636: 'Gabra1', 32967: 'Gria1', 33392: 'Dlg4', 39571: 'Homer1', 44531: 'Grin2a', 49242: 'Camk2a', 51466: 'Syn1'}\n"}
+,{"stream_name":"stdout","time":21515.225444953,"data":"[21:29:42] BLOCKER: MM file sample has no annotation block\n"}
+,{"stream_name":"stderr","time":21523.007008314,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21523.007051408,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21523.564509335,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21523.564547269,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21527.03485288,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21529.142941373,"data":"[NbConvertApp] Writing 490258 bytes to __results__.html\n"}
+]
