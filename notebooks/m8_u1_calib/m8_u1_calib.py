@@ -103,37 +103,6 @@ def fractional_rank_score(vals, panel_mask):
     mid = lo + (hi - lo + 1) / 2.0
     return float(np.mean(mid[panel_mask])) / ndet - 0.5, k
 
-
-def pansci_cell_scores(cols_sorted, vals_sorted, ispanel_sorted, ndet_by_cell):
-    """Vectorized per-cell fractional rank scores from one plate's buffered entries.
-
-    cols_sorted/vals_sorted/ispanel_sorted: entries sorted by (cell, value).
-    Returns (scores ndarray [n_sel], kdet ndarray [n_sel]) over the plate's selected cells.
-    """
-    n_sel_total = len(ndet_by_cell)
-    scores = np.full(n_sel_total, np.nan, dtype=np.float64)
-    kdet = np.zeros(n_sel_total, dtype=np.int32)
-    if len(cols_sorted) == 0:
-        return scores, kdet
-    # segment boundaries per cell
-    bounds = np.flatnonzero(np.diff(cols_sorted, prepend=cols_sorted[0] - 1,
-                                    append=cols_sorted[-1] + 1))
-    for bi in range(len(bounds) - 1):
-        lo_, hi_ = int(bounds[bi]), int(bounds[bi + 1])
-        c = int(cols_sorted[lo_])
-        v = vals_sorted[lo_:hi_]
-        ndet = hi_ - lo_
-        pm = ispanel_sorted[lo_:hi_]
-        k = int(pm.sum())
-        kdet[c] = k
-        if k < 5:
-            continue
-        lo_s = np.searchsorted(v, v, side="left")
-        hi_s = np.searchsorted(v, v, side="right")
-        mid = lo_s + (hi_s - lo_s + 1) / 2.0
-        scores[c] = float(np.mean(mid[pm])) / ndet - 0.5
-    return scores, kdet
-
 # =============================================================================
 # PART A - ENCODE4 side (enc4_maturity_v1 skeleton, panel-internal rescoring)
 # =============================================================================
@@ -338,6 +307,20 @@ for tis in TISSUES_U1:
 pd.DataFrame(s1_rows).to_csv(f"{OUT}/enc4_panelrank_verdicts.csv", index=False)
 pd.DataFrame(s1_ci_rows).to_csv(f"{OUT}/enc4_panelrank_ci.csv", index=False)
 
+# S1 determinism self-check vs v3 archived run (same code path, fixed seed; v3 artifacts
+# results/u1_calibration/v3_s1_valid/) - any mismatch is registered, not silently ignored
+V3_S1 = {"Gastrocnemius": (4.28, 2.0, 0.0, 2.0, 2.0),
+         "Cortex": (-19.33, 0.333, 1.0, 0.333, 0.467),
+         "Hippocampus": (-13.45, 0.833, 0.824, 0.833, 1.2)}
+for row, crow in zip(s1_rows, s1_ci_rows):
+    exp = V3_S1[row["tissue"]]
+    got = (row["dbic_full"], row["break_full"], row["bootstrap_pass_frac"],
+           crow["brk_ci_lo"], crow["brk_ci_hi"])
+    okv = (abs(got[0] - exp[0]) < 0.01 and abs(got[1] - exp[1]) < 1e-9
+           and abs(got[2] - exp[2]) < 0.005 and abs(got[3] - exp[3]) < 1e-9
+           and abs(got[4] - exp[4]) < 1e-9)
+    log("S1 determinism check vs v3:", row["tissue"], "MATCH" if okv else f"MISMATCH got={got} exp={exp}")
+
 # =============================================================================
 # PART B - PanSci side (m8_pansci_obs_probe.py v24 skeleton verbatim)
 # =============================================================================
@@ -540,69 +523,117 @@ for i, s in enumerate(gene_annot[sym_col].astype(str)):
 log("target rows:", {k: SYNAPTIC16[v] for k, v in panel_row_map.items()})
 panel_rows0 = np.array(sorted(panel_row_map.keys()), dtype=np.int64) - 1
 
-# single MatrixMarket scan (v3) - accumulate ALL entries of selected nuclei (raw counts > 0),
-# buffered PER PLATE, to compute exact per-nucleus panel midranks among ndet; the panel flag is
-# carried alongside so panel entries are identified exactly as in v1/v2
-colmap = np.full(len(cell_annot) + 2, -1, dtype=np.int64)
-colmap[sel_idx + 1] = np.arange(n_sel)
+# single MatrixMarket scan (v4) - PER-FILE column mapping + STREAMING per-cell scoring.
+# v3 defects fixed here (prereg sec 6 deviation 3): (a) v3 buffered all entries of a whole MM
+# file -> OOM-killed at ~1.2B lines; (b) v3 mapped MM columns to annotation rows with one GLOBAL
+# colmap, but each per-sample MM file numbers its columns 1..n_cols internally - the correct
+# mapping is the file sample's annotation block plus the file-internal offset. v4 validations:
+# annotation block contiguous AND length == MM header n_cols; header n_rows == gene_annot rows;
+# per-column matrix nnz vs annotation Gene_count agreement (blocker < 0.85); column-major guard.
+pos_by_ann = np.full(len(cell_annot), -1, dtype=np.int64)
+pos_by_ann[sel_idx] = np.arange(n_sel)
+ann_pcrs = cell_annot["PCR_sample_name"].astype(str).values
+ann_gc = pd.to_numeric(cell_annot["Gene_count"], errors="coerce").values
 del cell_annot, sel_all
 import gc; gc.collect()
-from array import array
 pset = set(int(r) for r in panel_rows0)
 sc_pansci = np.full(n_sel, np.nan, dtype=np.float64)
 kdet_p = np.zeros(n_sel, dtype=np.int32)
-nndet_p = np.zeros(n_sel, dtype=np.int64)   # per-nucleus detected-gene count from matrix
-ndet_ref = pd.to_numeric(pd.Series(sel_det), errors="coerce").values  # annotation Gene_count
+cnt = {"mm": 0, "compared": 0, "mismatch": 0, "files": 0}
 tf = tarfile.open(TAR, "r|*")
-n = 0
-plate_i = 0
 for m in tf:
     name = m.name.split("/")[-1]
     if "_RNA_gene_count" not in name:
         continue
+    fsample = name.split("_RNA_gene_count")[0]
     fo = tf.extractfile(m)
     w = gzip.open(fo, "rb") if name.endswith(".gz") else fo
-    B_c = array("i"); B_v = array("f"); B_p = bytearray()
+    rows_of_sample = np.where(ann_pcrs == fsample)[0]
+    if len(rows_of_sample) == 0:
+        write_blocker("MM file sample has no annotation block", {"file": name})
+    if rows_of_sample.max() - rows_of_sample.min() + 1 != len(rows_of_sample):
+        write_blocker("annotation block not contiguous for MM file sample", {"file": name})
+    colmap_local = pos_by_ann[rows_of_sample]     # MM col c (1-based) -> pos (or -1)
+    gc_local = ann_gc[rows_of_sample]
+    seen = set()
+    state = {"cur": -1, "vals": [], "pans": []}
+
+    def flush(c, colmap_local=colmap_local, gc_local=gc_local, state=state):
+        vals = state["vals"]; pans = state["pans"]
+        state["vals"] = []; state["pans"] = []
+        if c < 0 or c > len(colmap_local) or not vals:
+            return
+        pos = int(colmap_local[c - 1])
+        if pos < 0:
+            return
+        arr = np.asarray(vals, dtype=np.float64)
+        pan = np.asarray(pans, dtype=bool)
+        ndet = len(arr)
+        k = int(pan.sum())
+        kdet_p[pos] = k
+        gcv = gc_local[c - 1]
+        if not np.isnan(gcv):
+            cnt["compared"] += 1
+            if int(gcv) != ndet:
+                cnt["mismatch"] += 1
+        if k < 5:
+            return
+        order = np.argsort(arr, kind="stable")
+        sv = arr[order]
+        lo_ = np.searchsorted(sv, sv, side="left")
+        hi_ = np.searchsorted(sv, sv, side="right")
+        mid = lo_ + (hi_ - lo_ + 1) / 2.0
+        sc_pansci[pos] = float(np.mean(mid[pan])) / ndet - 0.5
+
+    first = True
     for raw in io.TextIOWrapper(w, "utf-8"):
-        if raw.startswith("%") or n == 0:
-            n += 1
+        if raw.startswith("%"):
             continue
-        n += 1
+        cnt["mm"] += 1
         a = raw.split()
+        if first:
+            first = False
+            if len(a) != 3 or int(a[0]) != len(gene_annot):
+                write_blocker("MM header rows mismatch vs gene_annot", {"file": name, "header": a})
+            if int(a[1]) != len(rows_of_sample):
+                write_blocker("MM header n_cols != annotation block length",
+                              {"file": name, "n_cols": int(a[1]), "block": len(rows_of_sample)})
+            continue
         if len(a) < 3:
             continue
-        pos = colmap[int(a[1])]
+        c = int(a[1])
+        if c != state["cur"]:
+            if state["cur"] in seen:
+                write_blocker("MM not column-major; streaming per-cell invalid",
+                              {"file": name, "col": state["cur"]})
+            seen.add(state["cur"])
+            flush(state["cur"])
+            state["cur"] = c
         v = float(a[2])
-        if pos >= 0 and v > 0:
-            B_c.append(pos)
-            B_v.append(v)
-            B_p.append(1 if (int(a[0]) - 1) in pset else 0)
-        if n % 20000000 == 0:
-            log("mm lines:", n)
-    plate_i += 1
-    cols_np = np.frombuffer(B_c, dtype=np.int32).astype(np.int64)
-    vals_np = np.frombuffer(B_v, dtype=np.float32).astype(np.float64)
-    pan_np = np.frombuffer(bytes(B_p), dtype=np.uint8).astype(bool)
-    order = np.lexsort((vals_np, cols_np))
-    s_c, k_p = pansci_cell_scores(cols_np[order], vals_np[order], pan_np[order], ndet_ref)
-    fin = np.isfinite(s_c)
-    sc_pansci[fin] = s_c[fin]
-    kdet_p[fin] = k_p[fin]
-    nndet_p[fin] = np.bincount(cols_np[fin].astype(np.int64), minlength=n_sel)[fin]
-    if plate_i % 10 == 0:
-        log(f"plate files processed: {plate_i} | mm lines so far: {n} | scored so far: {int(np.isfinite(sc_pansci).sum())}")
-    del cols_np, vals_np, pan_np, B_c, B_v, B_p, s_c, k_p
+        if v > 0 and colmap_local[c - 1] >= 0:
+            state["vals"].append(v)
+            state["pans"].append((int(a[0]) - 1) in pset)
+        if cnt["mm"] % 50000000 == 0:
+            log("mm lines:", cnt["mm"])
+    flush(state["cur"])
+    cnt["files"] += 1
+    if cnt["files"] % 50 == 0:
+        log(f"gene_count files processed: {cnt['files']} | mm lines: {cnt['mm']} | "
+            f"scored so far: {int(np.isfinite(sc_pansci).sum())}")
 tf.close()
-del colmap
-log("total mm lines:", n, "| plates with gene_count members:", plate_i)
+log("total mm lines:", cnt["mm"], "| gene_count files:", cnt["files"])
+mm_agree = 1.0 - cnt["mismatch"] / cnt["compared"] if cnt["compared"] else float("nan")
+log("matrix nnz vs annotation Gene_count per-column agreement:", round(mm_agree, 6),
+    f"(compared {cnt['compared']}, mismatched {cnt['mismatch']})")
+if cnt["compared"] > 1000 and mm_agree < 0.85:
+    write_blocker("per-column nnz vs Gene_count agreement too low - column mapping suspect",
+                  {"agreement": mm_agree})
 log("panel-entry nuclei scored:", int(np.isfinite(sc_pansci).sum()), "of", n_sel)
 mm_ok = np.isfinite(sc_pansci)
-mm_det_agree = float((nndet_p[mm_ok] == ndet_ref[mm_ok]).mean()) if mm_ok.any() else float("nan")
-log("matrix ndet vs annotation Gene_count agreement (scored nuclei):", round(mm_det_agree, 6))
 log("PanSci fractional-rank score mean/median/n:", float(np.nanmean(sc_pansci)),
     float(np.nanmedian(sc_pansci)), int(np.isfinite(sc_pansci).sum()))
 log("PanSci panel-detected k median:", float(np.median(kdet_p[kdet_p > 0])) if (kdet_p > 0).any() else 0)
-log("PanSci ndet (annotation Gene_count) median:", float(np.nanmedian(ndet_ref[mm_ok])) if mm_ok.any() else float("nan"))
+log("PanSci ndet (annotation Gene_count) median:", float(np.nanmedian(ann_gc[mm_ok])) if mm_ok.any() else float("nan"))
 
 sel["score"] = sc_pansci
 ok_cells = sel[np.isfinite(sel.score)]

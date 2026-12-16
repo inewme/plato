@@ -1,0 +1,4 @@
+tissue,brk_ci_lo,brk_ci_hi,cand_span,ci_width_over_span,touch_edge,inestimable,censored,boot_pass_frac,frozen_ci_lo,frozen_ci_hi,frozen_boot_pass_frac
+Gastrocnemius,2.0,2.0,1.667,0.0,True,True,True,0.0,0.833,2.0,1.0
+Cortex,0.333,0.467,1.667,0.08038392321535694,True,True,True,1.0,0.333,1.2,0.0
+Hippocampus,0.833,1.2,1.533,0.23939986953685585,False,False,False,0.824,0.467,2.0,0.0

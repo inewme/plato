@@ -1,0 +1,102 @@
+[07:48:01] parse libs for 3 tissues: 602 rows, 602 unique bundles
+[07:48:02] download 602 bundles (6 workers), process serially...
+[07:49:49] downloads done; processing serially...
+[08:40:11]   100/602 processed, failed=0
+[09:31:40]   200/602 processed, failed=0
+[10:23:01]   300/602 processed, failed=0
+[11:14:12]   400/602 processed, failed=0
+[12:05:23]   500/602 processed, failed=0
+[12:56:56]   600/602 processed, failed=0
+[12:57:59] ENCODE4 done: 602 bundles ok, 0 failed ([]...)
+[12:57:59] panel-detected k per tissue: {'Gastrocnemius': 1.92, 'Cortex': 2.02, 'Hippocampus': 2.17}
+[12:58:03] S1 Gastrocnemius: dbic=4.28 brk=2.0 pass=False pass_frac=0.00 CI=[2.000,2.000] wr=0.000 touch=True | frozen dbic=-12.9 brk=0.833
+[12:58:07] S1 Cortex: dbic=-19.33 brk=0.333 pass=True pass_frac=1.00 CI=[0.333,0.467] wr=0.080 touch=True | frozen dbic=-0.34 brk=1.2
+[12:58:10] S1 Hippocampus: dbic=-13.45 brk=0.833 pass=True pass_frac=0.82 CI=[0.833,1.200] wr=0.239 touch=False | frozen dbic=1.36 brk=0.467
+[12:58:10] creating sparse file (logical 151 GB)...
+[12:58:10] on-disk size: 162.54 GB (sparse)
+[12:58:10] single-pass curl|zcat sparse write...
+[12:59:06] window done: 0 - 5 GB
+[13:01:13] stream pos GB: 21.5 written GB: 5.37
+[13:04:15] stream pos GB: 42.9 written GB: 5.37
+[13:08:15] stream pos GB: 64.4 written GB: 5.37
+[13:15:30] stream pos GB: 85.9 written GB: 5.37
+[13:21:58] stream pos GB: 107.4 written GB: 5.37
+[13:29:23] stream pos GB: 128.8 written GB: 5.37
+[13:36:34] stream pos GB: 150.3 written GB: 9.26
+[13:39:48] window done: 136 - 151 GB
+[13:39:48] total stream GB: 162.5 | written GB: 21.47
+[13:39:48] root keys: ['X', 'layers', 'obs', 'obsm', 'obsp', 'uns', 'var', 'varm', 'varp']
+[13:39:48] obs columns: ['Age_group', 'Cell_name', 'Gender', 'Gene_count', 'Genotype', 'Lineage', 'Main_cell_type', 'Main_umap_1', 'Main_umap_2', 'Organ_name', 'Sub_cell_type', 'Sub_umap_1', 'Sub_umap_2', 'UMI_count', 'sample']
+[13:41:28] obs shape: (21786931, 15)
+[13:44:17] Brain WT cells in merged obs: 918396
+[13:44:17] Age_group values: ['03_months', '06_months', '21_months']
+[13:44:18] join diagnostics: unique RT: 36703 unique plate|RT: 918396
+[13:44:22] pkey age conflicts: 0
+[13:44:23] Brain WT cells at target ages: 918396 | unique pkey: 918396
+[13:50:13] tar size GB: 13.74
+[13:50:19] annotation: (1469111, 17) ['sample', 'UMI_count', 'Gene_count', 'PCR_sample_name', 'Ligation_barcode', 'RT_barcode', 'umap_1', 'umap_2', 'Louvain_cluster', 'Type', 'Sex', 'Replicate_ID', 'Main_cluster_name', 'Subcluster_id', 'Subcluster_umap_1', 'Subcluster_umap_2', 'Sub_cluster_num']
+[13:50:33] gene_annot: (55416, 3)
+[13:51:27] annotation cells joined (plate|RT key): 918396 of 1469111
+[13:51:28] Sex cross-validation (annotation.Sex vs obs Gender): 1.0000
+[13:51:29] kept nuclei: 918396 | per-age: {'3': 354842, '6': 306537, '21': 257017} | sample key: PCR_sample_name | samples per age: {'3': 192, '6': 192, '21': 192}
+[13:51:29] target rows: {3862: 'Gad2', 3952: 'Grin1', 4756: 'Gad1', 5633: 'Bdnf', 6216: 'Snap25', 8319: 'Gria2', 15697: 'Stx1a', 21329: 'Slc17a7', 31529: 'Syt1', 32636: 'Gabra1', 32967: 'Gria1', 33392: 'Dlg4', 39571: 'Homer1', 44531: 'Grin2a', 49242: 'Camk2a', 51466: 'Syn1'}
+[13:52:22] mm lines: 20000000
+[13:53:03] mm lines: 40000000
+[13:53:43] mm lines: 60000000
+[13:54:23] mm lines: 80000000
+[13:55:04] mm lines: 100000000
+[13:55:45] mm lines: 120000000
+[13:56:25] mm lines: 140000000
+[13:57:08] mm lines: 160000000
+[13:57:49] mm lines: 180000000
+[13:58:29] mm lines: 200000000
+[13:59:10] mm lines: 220000000
+[13:59:51] mm lines: 240000000
+[14:00:32] mm lines: 260000000
+[14:01:12] mm lines: 280000000
+[14:01:54] mm lines: 300000000
+[14:02:35] mm lines: 320000000
+[14:03:15] mm lines: 340000000
+[14:03:56] mm lines: 360000000
+[14:04:37] mm lines: 380000000
+[14:05:16] mm lines: 400000000
+[14:05:57] mm lines: 420000000
+[14:06:37] mm lines: 440000000
+[14:07:18] mm lines: 460000000
+[14:07:59] mm lines: 480000000
+[14:08:40] mm lines: 500000000
+[14:09:20] mm lines: 520000000
+[14:10:01] mm lines: 540000000
+[14:10:41] mm lines: 560000000
+[14:11:21] mm lines: 580000000
+[14:12:02] mm lines: 600000000
+[14:12:41] mm lines: 620000000
+[14:13:21] mm lines: 640000000
+[14:14:01] mm lines: 660000000
+[14:14:41] mm lines: 680000000
+[14:15:21] mm lines: 700000000
+[14:16:01] mm lines: 720000000
+[14:16:41] mm lines: 740000000
+[14:17:24] mm lines: 760000000
+[14:18:04] mm lines: 780000000
+[14:18:44] mm lines: 800000000
+[14:19:24] mm lines: 820000000
+[14:20:04] mm lines: 840000000
+[14:20:46] mm lines: 860000000
+[14:21:27] mm lines: 880000000
+[14:22:11] mm lines: 900000000
+[14:22:53] mm lines: 920000000
+[14:23:34] mm lines: 940000000
+[14:24:15] mm lines: 960000000
+[14:24:57] mm lines: 980000000
+[14:25:38] mm lines: 1000000000
+[14:26:19] mm lines: 1020000000
+[14:27:00] mm lines: 1040000000
+[14:27:42] mm lines: 1060000000
+[14:28:23] mm lines: 1080000000
+[14:29:05] mm lines: 1100000000
+[14:29:46] mm lines: 1120000000
+[14:30:28] mm lines: 1140000000
+[14:31:10] mm lines: 1160000000
+[14:31:51] mm lines: 1180000000
+[14:32:32] mm lines: 1200000000
