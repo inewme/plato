@@ -1,0 +1,52 @@
+[23:42:04] parse libs for 3 tissues: 602 rows, 602 unique bundles
+[23:42:04] download 602 bundles (6 workers), process serially...
+[23:43:23] downloads done; processing serially...
+[00:37:05]   100/602 processed, failed=0
+[01:32:11]   200/602 processed, failed=0
+[02:26:30]   300/602 processed, failed=0
+[03:20:31]   400/602 processed, failed=0
+[04:14:37]   500/602 processed, failed=0
+[05:03:48] ENCODE4 done: 591 bundles ok, 11 failed (['ENCFF836RUO', 'ENCFF525UPS', 'ENCFF775CPD', 'ENCFF265KOL', 'ENCFF224MCT', 'ENCFF665JYR', 'ENCFF405UNN', 'ENCFF614ODM']...)
+[05:03:48] panel-detected k per tissue: {'Gastrocnemius': 1.92, 'Cortex': 2.02, 'Hippocampus': 2.17}
+[05:03:53] S1 Gastrocnemius: dbic=1.95 brk=0.333 pass=False pass_frac=0.00 CI=[0.333,0.333] wr=0.000 touch=True | frozen dbic=-12.9 brk=0.833
+[05:03:57] S1 Cortex: dbic=1.95 brk=0.333 pass=False pass_frac=0.00 CI=[0.333,0.333] wr=0.000 touch=True | frozen dbic=-0.34 brk=1.2
+[05:03:59] S1 Hippocampus: dbic=1.79 brk=0.467 pass=False pass_frac=0.00 CI=[0.467,0.467] wr=0.000 touch=True | frozen dbic=1.36 brk=0.467
+[05:03:59] creating sparse file (logical 151 GB)...
+[05:03:59] on-disk size: 162.54 GB (sparse)
+[05:03:59] single-pass curl|zcat sparse write...
+[05:05:29] window done: 0 - 5 GB
+[05:09:05] stream pos GB: 21.5 written GB: 5.37
+[05:14:40] stream pos GB: 42.9 written GB: 5.37
+[05:23:06] stream pos GB: 64.4 written GB: 5.37
+[05:34:47] stream pos GB: 85.9 written GB: 5.37
+[05:48:07] stream pos GB: 107.4 written GB: 5.37
+[06:01:26] stream pos GB: 128.8 written GB: 5.37
+[06:13:17] stream pos GB: 150.3 written GB: 9.26
+[06:18:17] window done: 136 - 151 GB
+[06:18:17] total stream GB: 162.5 | written GB: 21.47
+[06:18:17] root keys: ['X', 'layers', 'obs', 'obsm', 'obsp', 'uns', 'var', 'varm', 'varp']
+[06:18:17] obs columns: ['Age_group', 'Cell_name', 'Gender', 'Gene_count', 'Genotype', 'Lineage', 'Main_cell_type', 'Main_umap_1', 'Main_umap_2', 'Organ_name', 'Sub_cell_type', 'Sub_umap_1', 'Sub_umap_2', 'UMI_count', 'sample']
+[06:19:50] obs shape: (21786931, 15)
+[06:22:33] Brain WT cells in merged obs: 918396
+[06:22:33] Age_group values: ['03_months', '06_months', '21_months']
+[06:22:33] join diagnostics: unique RT: 36703 unique plate|RT: 918396
+[06:22:37] pkey age conflicts: 0
+[06:22:38] Brain WT cells at target ages: 918396 | unique pkey: 918396
+[06:29:56] tar size GB: 13.74
+[06:30:03] annotation: (1469111, 17) ['sample', 'UMI_count', 'Gene_count', 'PCR_sample_name', 'Ligation_barcode', 'RT_barcode', 'umap_1', 'umap_2', 'Louvain_cluster', 'Type', 'Sex', 'Replicate_ID', 'Main_cluster_name', 'Subcluster_id', 'Subcluster_umap_1', 'Subcluster_umap_2', 'Sub_cluster_num']
+[06:30:15] gene_annot: (55416, 3)
+[06:31:09] annotation cells joined (plate|RT key): 918396 of 1469111
+[06:31:10] Sex cross-validation (annotation.Sex vs obs Gender): 1.0000
+[06:31:11] kept nuclei: 918396 | per-age: {'3': 354842, '6': 306537, '21': 257017} | sample key: PCR_sample_name | samples per age: {'3': 192, '6': 192, '21': 192}
+[06:31:11] target rows: {3862: 'Gad2', 3952: 'Grin1', 4756: 'Gad1', 5633: 'Bdnf', 6216: 'Snap25', 8319: 'Gria2', 15697: 'Stx1a', 21329: 'Slc17a7', 31529: 'Syt1', 32636: 'Gabra1', 32967: 'Gria1', 33392: 'Dlg4', 39571: 'Homer1', 44531: 'Grin2a', 49242: 'Camk2a', 51466: 'Syn1'}
+[06:42:54] mm lines: 540000000
+[06:57:54] mm nnz: 1217134369
+[06:58:21] panel-entry nnz: 3795070
+[06:58:30] PanSci panel-internal score mean/median/n: 0.0 0.0 345945
+[06:58:30] PanSci panel-detected k median: 4.0
+[06:58:31] PanSci per-sample means n: 576 | sample-mean age points: {'3': 0.0, '6': 0.0, '21': 0.0}
+[06:58:31] STEP0 (g1 context-only): {"g1_detection_depth_context": {"pansci_median_ndet": 549.0, "threshold": 1500.0, "v24_verdict": "FAIL (scheme-invariant data property; context only - not a branch criterion)", "pass": false}, "g2_panel_internal_occupancy": {"median_pansci_samplemeans": 0.0, "median_enc4_bundlemeans": 0.0, "abs_median_diff": 0.0, "span": 0.0, "pass": true}, "g3_seam_jump": {"v_enc4_2mo_panelrank": 0.0, "v_pansci_3mo_panelrank": 0.0, "seam_abs": 0.0, "max_internal_step": 0.0, "threshold_3x": 0.0, "pass": true}}
+[06:58:31] joint fit: dbic=2.30 break=0.333 pass=False
+[06:58:46] RESULT branch: a_calibration_robust
+[06:58:46] RESULT: {"branch": "a_calibration_robust", "g2_pass": true, "g3_pass": true, "dbic_full": 2.302585092994093, "break_full": 0.333, "joint_pass": false, "bootstrap_pass_frac": 0.0, "brk_ci_lo": 0.333, "brk_ci_hi": 0.333, "cand_span": 17.667, "ci_width_over_span": 0.0, "touch_edge": true, "inestimable": true, "censored": true, "ci_grade": "n/a", "g1_context": {"pansci_median_ndet": 549.0, "threshold": 1500.0, "v24_verdict": "FAIL (scheme-invariant data property; context only - not a branch criterion)", "pass": false}, "pansci_by_age": {"3": 0.0, "6": 0.0, "21": 0.0}, "enc4_panelrank_tp_means": {"PND_04": 0.0, "PND_10": 0.0, "PND_14": 0.0, "PND_25": 0.0, "PND_36": 0.0, "PNM_02": 0.0, "PNM_18": 0.0}, "sex_fits": {"Female": {"skipped": "insufficient pansci samples"}, "Male": {"skipped": "insufficient pansci samples"}}, "join": {"key": "plate|RT", "joined": 918396, "sex_agreement": 1.0}, "scoring": "panel-internal nuclear ranks, identical 16-gene synaptic panel both sides"}
+[06:58:48] DONE branch: a_calibration_robust

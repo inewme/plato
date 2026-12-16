@@ -1,9 +1,12 @@
 # U1 same-cohort scale-calibration sensitivity kernel (prereg docs/u1_calibration_prereg.md,
-# commit dfcfd2f, frozen BEFORE this push; one-shot discipline).
-# Scoring: PANEL-INTERNAL nuclear ranks - among the k detected panel genes per nucleus, rank their
-# log1p-CP10K values 1..k, score = mean(ranks) - (k+1)/2, NaN if k < 5. Detection-depth invariant
-# (depends only on the panel-internal ordering, never on ndet) - the preregistered alternative to
-# the frozen full-transcriptome rank centering (mean rank - (ndet+1)/2).
+# commit dfcfd2f, frozen BEFORE this push; one-shot discipline; deviations registered in prereg 6).
+# Scoring (v3, user-adjudicated 2026-12-16 after prereg sec 2 formula was found mathematically
+# degenerate - mean of panel-internal ranks 1..k is identically (k+1)/2): DEPTH-NORMALIZED
+# FRACTIONAL RANK score = mean(rank of detected panel genes among ALL detected genes of the
+# nucleus) / ndet - 0.5, NaN if detected panel genes < 5. Midranks for ties; log1p-CP10K values;
+# identical formula both sides. This is the frozen enc4_maturity score normalized by ndet - the
+# preregistered calibration question (does depth normalization remove the cross-source scale
+# jump) applied verbatim to the frozen statistic.
 # S1: ENCODE4 within-cohort rescoring (Gastrocnemius/Cortex/Hippocampus), frozen criteria verbatim
 #     (dBIC <= -6 kernel sign, breakpoint grid = internal timepoints, CI width ratio STRICT > 0.6 on
 #     the candidate domain, edge-touch -> grid-censored/inestimable).
@@ -11,7 +14,9 @@
 #     CONTEXT ONLY (scheme-invariant data property, v24 already FAILed; NOT a branch criterion),
 #     g2'/g3' gates with pansci-prereg sec 2 semantics, joint fit, source-stratified NUCLEAR-level
 #     bootstrap on both sides (resolves v24 deviation 2 - enc nuclear scores computed in-kernel).
-# PanSci skeleton verbatim from m8_pansci_obs_probe.py v24 (sparse obs + plate|RT full-key join).
+# PanSci skeleton verbatim from m8_pansci_obs_probe.py v24 (sparse obs + plate|RT full-key join);
+# v3 additionally accumulates ALL entries of selected nuclei during the same single tar pass to
+# compute exact per-nucleus panel midranks (per-plate buffered, memory-safe).
 # Branch labels: a_calibration_robust / b_calibration_sensitive (prereg sec 3 S2); verdict changes
 # explicitly out of scope - user adjudication only.
 import gzip
@@ -75,15 +80,59 @@ def fit_dbic(x, y):
             best = (b2, float(c))
     return best[0] - b_lin, best[1]
 
-def panel_internal_score(vals):
-    """vals: 1-D array of detected panel-gene values (>0), len k. Returns score or NaN if k<5."""
-    k = len(vals)
+def fractional_rank_score(vals, panel_mask):
+    """Depth-normalized fractional rank score (v3, user-adjudicated 2026-12-16).
+
+    vals: 1-D array of ALL detected-gene values of one nucleus (>0, log1p-CP10K, len = ndet).
+    panel_mask: boolean mask over vals marking detected panel genes.
+    score = mean(midrank of detected panel genes among all ndet) / ndet - 0.5; NaN if panel k < 5.
+    """
+    ndet = len(vals)
+    if ndet == 0:
+        return np.nan, 0
+    k = int(panel_mask.sum())
     if k < 5:
         return np.nan, k
     order = np.argsort(vals, kind="stable")
-    rr = np.empty(k, dtype=np.float32)
-    rr[order] = np.arange(1, k + 1, dtype=np.float32)
-    return float(np.mean(rr)) - (k + 1) / 2.0, k
+    ranks = np.empty(ndet, dtype=np.float64)
+    ranks[order] = np.arange(1, ndet + 1, dtype=np.float64)
+    sv = vals[order]
+    # ties -> midranks: for each entry, (1 + #below + #above_and_equal) / 2 = #below + (#ties+1)/2
+    lo = np.searchsorted(sv, sv, side="left")
+    hi = np.searchsorted(sv, sv, side="right")
+    mid = lo + (hi - lo + 1) / 2.0
+    return float(np.mean(mid[panel_mask])) / ndet - 0.5, k
+
+
+def pansci_cell_scores(cols_sorted, vals_sorted, ispanel_sorted, ndet_by_cell):
+    """Vectorized per-cell fractional rank scores from one plate's buffered entries.
+
+    cols_sorted/vals_sorted/ispanel_sorted: entries sorted by (cell, value).
+    Returns (scores ndarray [n_sel], kdet ndarray [n_sel]) over the plate's selected cells.
+    """
+    n_sel_total = len(ndet_by_cell)
+    scores = np.full(n_sel_total, np.nan, dtype=np.float64)
+    kdet = np.zeros(n_sel_total, dtype=np.int32)
+    if len(cols_sorted) == 0:
+        return scores, kdet
+    # segment boundaries per cell
+    bounds = np.flatnonzero(np.diff(cols_sorted, prepend=cols_sorted[0] - 1,
+                                    append=cols_sorted[-1] + 1))
+    for bi in range(len(bounds) - 1):
+        lo_, hi_ = int(bounds[bi]), int(bounds[bi + 1])
+        c = int(cols_sorted[lo_])
+        v = vals_sorted[lo_:hi_]
+        ndet = hi_ - lo_
+        pm = ispanel_sorted[lo_:hi_]
+        k = int(pm.sum())
+        kdet[c] = k
+        if k < 5:
+            continue
+        lo_s = np.searchsorted(v, v, side="left")
+        hi_s = np.searchsorted(v, v, side="right")
+        mid = lo_s + (hi_s - lo_s + 1) / 2.0
+        scores[c] = float(np.mean(mid[pm])) / ndet - 0.5
+    return scores, kdet
 
 # =============================================================================
 # PART A - ENCODE4 side (enc4_maturity_v1 skeleton, panel-internal rescoring)
@@ -163,8 +212,9 @@ def process_bundle(acc, path):
             m = np.isin(rows_, hi_arr) & (vals > 0)
             k = int(m.sum())
             kdet[j] = k
-            if k:
-                sc, _ = panel_internal_score(vals[m])
+            good = vals > 0
+            if good.sum():
+                sc, _ = fractional_rank_score(vals[good].astype(np.float64), m[good])
                 if np.isfinite(sc):
                     scores[j] = sc
         fin = scores[np.isfinite(scores)]
@@ -269,7 +319,7 @@ for tis in TISSUES_U1:
         bd.append(d_); bb.append(b_)
     bd = np.array(bd); bb = np.array(bb, dtype=float)
     rules = ci_rules(bb, x)
-    s1_rows.append({"tissue": tis, "scoring": "panel_internal_rank",
+    s1_rows.append({"tissue": tis, "scoring": "fractional_rank",
                     "dbic_full": round(float(db), 2), "break_full": brk,
                     "plateau_supported": bool(db <= PASS_DBIC),
                     "bootstrap_pass_frac": round(float(np.mean(bd <= PASS_DBIC)), 3),
@@ -490,23 +540,29 @@ for i, s in enumerate(gene_annot[sym_col].astype(str)):
 log("target rows:", {k: SYNAPTIC16[v] for k, v in panel_row_map.items()})
 panel_rows0 = np.array(sorted(panel_row_map.keys()), dtype=np.int64) - 1
 
-# single MatrixMarket scan - PANEL ROWS ONLY (detection = explicit entry with count > 0)
+# single MatrixMarket scan (v3) - accumulate ALL entries of selected nuclei (raw counts > 0),
+# buffered PER PLATE, to compute exact per-nucleus panel midranks among ndet; the panel flag is
+# carried alongside so panel entries are identified exactly as in v1/v2
 colmap = np.full(len(cell_annot) + 2, -1, dtype=np.int64)
 colmap[sel_idx + 1] = np.arange(n_sel)
 del cell_annot, sel_all
 import gc; gc.collect()
 from array import array
-A_r = array("i"); A_c = array("i"); A_v = array("f")
 pset = set(int(r) for r in panel_rows0)
-p2i = {int(r): panel_row_map[int(r) + 1] for r in panel_rows0}
+sc_pansci = np.full(n_sel, np.nan, dtype=np.float64)
+kdet_p = np.zeros(n_sel, dtype=np.int32)
+nndet_p = np.zeros(n_sel, dtype=np.int64)   # per-nucleus detected-gene count from matrix
+ndet_ref = pd.to_numeric(pd.Series(sel_det), errors="coerce").values  # annotation Gene_count
 tf = tarfile.open(TAR, "r|*")
 n = 0
+plate_i = 0
 for m in tf:
     name = m.name.split("/")[-1]
     if "_RNA_gene_count" not in name:
         continue
     fo = tf.extractfile(m)
     w = gzip.open(fo, "rb") if name.endswith(".gz") else fo
+    B_c = array("i"); B_v = array("f"); B_p = bytearray()
     for raw in io.TextIOWrapper(w, "utf-8"):
         if raw.startswith("%") or n == 0:
             n += 1
@@ -515,41 +571,38 @@ for m in tf:
         a = raw.split()
         if len(a) < 3:
             continue
-        r0_ = int(a[0]) - 1
-        if r0_ not in pset:
-            continue
         pos = colmap[int(a[1])]
         v = float(a[2])
         if pos >= 0 and v > 0:
-            A_c.append(pos)
-            A_r.append(p2i[r0_])
-            A_v.append(v)
+            B_c.append(pos)
+            B_v.append(v)
+            B_p.append(1 if (int(a[0]) - 1) in pset else 0)
         if n % 20000000 == 0:
             log("mm lines:", n)
-    log("mm nnz:", n)
+    plate_i += 1
+    cols_np = np.frombuffer(B_c, dtype=np.int32).astype(np.int64)
+    vals_np = np.frombuffer(B_v, dtype=np.float32).astype(np.float64)
+    pan_np = np.frombuffer(bytes(B_p), dtype=np.uint8).astype(bool)
+    order = np.lexsort((vals_np, cols_np))
+    s_c, k_p = pansci_cell_scores(cols_np[order], vals_np[order], pan_np[order], ndet_ref)
+    fin = np.isfinite(s_c)
+    sc_pansci[fin] = s_c[fin]
+    kdet_p[fin] = k_p[fin]
+    nndet_p[fin] = np.bincount(cols_np[fin].astype(np.int64), minlength=n_sel)[fin]
+    if plate_i % 10 == 0:
+        log(f"plate files processed: {plate_i} | mm lines so far: {n} | scored so far: {int(np.isfinite(sc_pansci).sum())}")
+    del cols_np, vals_np, pan_np, B_c, B_v, B_p, s_c, k_p
 tf.close()
 del colmap
-log("panel-entry nnz:", len(A_v))
-
-P = sparse.coo_matrix((np.frombuffer(A_v, dtype=np.float32),
-                       (np.frombuffer(A_r, dtype=np.int32), np.frombuffer(A_c, dtype=np.int32))),
-                      shape=(len(SYNAPTIC16), n_sel)).tocsc()
-del A_r, A_c, A_v
-sc_pansci = np.full(n_sel, np.nan, dtype=np.float64)
-kdet_p = np.zeros(n_sel, dtype=np.int32)
-ip, dat = P.indptr, P.data
-for j in range(n_sel):
-    lo_, hi_ = ip[j], ip[j + 1]
-    k = hi_ - lo_
-    kdet_p[j] = k
-    if k:
-        sc, _ = panel_internal_score(dat[lo_:hi_])
-        if np.isfinite(sc):
-            sc_pansci[j] = sc
-log("PanSci panel-internal score mean/median/n:", float(np.nanmean(sc_pansci)),
+log("total mm lines:", n, "| plates with gene_count members:", plate_i)
+log("panel-entry nuclei scored:", int(np.isfinite(sc_pansci).sum()), "of", n_sel)
+mm_ok = np.isfinite(sc_pansci)
+mm_det_agree = float((nndet_p[mm_ok] == ndet_ref[mm_ok]).mean()) if mm_ok.any() else float("nan")
+log("matrix ndet vs annotation Gene_count agreement (scored nuclei):", round(mm_det_agree, 6))
+log("PanSci fractional-rank score mean/median/n:", float(np.nanmean(sc_pansci)),
     float(np.nanmedian(sc_pansci)), int(np.isfinite(sc_pansci).sum()))
 log("PanSci panel-detected k median:", float(np.median(kdet_p[kdet_p > 0])) if (kdet_p > 0).any() else 0)
-del P
+log("PanSci ndet (annotation Gene_count) median:", float(np.nanmedian(ndet_ref[mm_ok])) if mm_ok.any() else float("nan"))
 
 sel["score"] = sc_pansci
 ok_cells = sel[np.isfinite(sel.score)]
@@ -587,7 +640,7 @@ seam = abs(v3 - enc2)
 g3p = {"v_enc4_2mo_panelrank": enc2, "v_pansci_3mo_panelrank": v3, "seam_abs": seam,
        "max_internal_step": max_step, "threshold_3x": 3 * max_step,
        "pass": bool(seam <= 3 * max_step and np.isfinite(v3))}
-gates = {"g1_detection_depth_context": g1_ctx, "g2_panel_internal_occupancy": g2p,
+gates = {"g1_detection_depth_context": g1_ctx, "g2_fractional_rank_occupancy": g2p,
          "g3_seam_jump": g3p}
 all_pass = bool(g2p["pass"] and g3p["pass"] and np.isfinite(v3))
 log("STEP0 (g1 context-only):", json.dumps(gates, default=str))
@@ -666,7 +719,7 @@ res = {"branch": branch, "g2_pass": g2p["pass"], "g3_pass": g3p["pass"],
        "enc4_panelrank_tp_means": {str(t): float(v) for t, v in enc_tp_means.items()},
        "sex_fits": sex_fits,
        "join": {"key": "plate|RT", "joined": n_join, "sex_agreement": sex_agree},
-       "scoring": "panel-internal nuclear ranks, identical 16-gene synaptic panel both sides"}
+       "scoring": "depth-normalized fractional rank (frozen score / ndet), identical 16-gene synaptic panel both sides"}
 log("RESULT branch:", branch)
 log("RESULT:", json.dumps(res, default=str))
 pd.DataFrame([res]).to_csv(f"{OUT}/calib_joint_fit.csv", index=False)
@@ -679,13 +732,17 @@ with open(f"{OUT}/calib_report.md", "w") as fh:
     fh.write(
         "# U1 same-cohort scale-calibration sensitivity report (prereg sec 2-3 verbatim)\n\n"
         "## Branch: **%s**\n\n"
-        "Scoring: panel-internal nuclear ranks (prereg sec 2) - among the k detected panel genes\n"
-        "per nucleus, rank log1p-CP10K values 1..k, score = mean(ranks) - (k+1)/2, NaN if k < 5.\n"
-        "Detection-depth invariant. Identical frozen panels both sides; join plate|RT full key\n"
-        "(Sex cross-validation %.4f); PanSci brain WT ages 3/6/21 (v24 actual tiers).\n\n"
+        "Scoring (v3, user-adjudicated 2026-12-16; prereg sec 2 formula was mathematically\n"
+        "degenerate - mean of panel-internal ranks 1..k is identically (k+1)/2, see prereg sec 6\n"
+        "deviation 2): DEPTH-NORMALIZED FRACTIONAL RANK - score = mean(midrank of detected panel\n"
+        "genes among ALL detected genes of the nucleus) / ndet - 0.5, NaN if detected panel < 5;\n"
+        "ties = midranks; log1p-CP10K; identical formula both sides. This is the frozen\n"
+        "enc4_maturity statistic normalized by ndet. Identical frozen panels both sides;\n"
+        "join plate|RT full key (Sex cross-validation %.4f); PanSci brain WT ages 3/6/21\n"
+        "(v24 actual tiers).\n\n"
         "g1 detection depth = CONTEXT ONLY (scheme-invariant data property; v24 FAIL stands; not a\n"
         "branch criterion per prereg sec 3 S2).\n\n"
-        "## S1 ENCODE4 within-cohort (panel-internal vs frozen full-transcriptome ranks)\n\n%s\n\n"
+        "## S1 ENCODE4 within-cohort (fractional rank vs frozen full-transcriptome ranks)\n\n%s\n\n"
         "## S2 gates + joint fit\n\n%s\n\n"
         "Sensitivity-grade CI rules applied verbatim (strict > 0.6 on candidate domain, edge-touch\n"
         "-> censored). Any verdict-changing consequence is a user-adjudication item, not executed\n"

@@ -1,0 +1,4 @@
+gate,detail
+g1_detection_depth_context,"{""pansci_median_ndet"": 549.0, ""threshold"": 1500.0, ""v24_verdict"": ""FAIL (scheme-invariant data property; context only - not a branch criterion)"", ""pass"": false}"
+g2_panel_internal_occupancy,"{""median_pansci_samplemeans"": 0.0, ""median_enc4_bundlemeans"": 0.0, ""abs_median_diff"": 0.0, ""span"": 0.0, ""pass"": true}"
+g3_seam_jump,"{""v_enc4_2mo_panelrank"": 0.0, ""v_pansci_3mo_panelrank"": 0.0, ""seam_abs"": 0.0, ""max_internal_step"": 0.0, ""threshold_3x"": 0.0, ""pass"": true}"
