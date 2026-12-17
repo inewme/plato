@@ -1,0 +1,2 @@
+B,resampling_unit,dbic_le_minus6_frac,dbic_median,break_p2.5,break_p50,break_p97.5,break_at_grid_upper_2.0_frac,break_at_grid_lower_0.333_frac,width_months,note
+4000,"animal (rep,sex; 9 sublibraries each), 4 draws with replacement per timepoint",0.933,-10.91,0.833,0.833,2.0,0.1407,0.0,1.167,"animal-level bootstrap; expected wide; reported as-is, no verdict re-adjudication"
