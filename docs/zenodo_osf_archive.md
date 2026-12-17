@@ -1,6 +1,6 @@
 # OSF/Zenodo 公开存档指引（预注册时间戳）
 
-**【状态 2026-12-13】Zenodo 已完成（GitHub 联动路线）**：仓库 https://github.com/inewme/plato（master + tag v1.0-atlas-audit + tag v1.5-maturity-localization）；Release v1.5-maturity-localization（含归档 zip 资产）触发 Zenodo 自动建档 → **concept DOI 10.5281/zenodo.25146921**、version DOI 10.5281/zenodo.25146922。已回填论文 §8（中/英）。后续流程：新措辞修订 → 新 tag（v1.6+）→ 新 Release → Zenodo 自动出新 version DOI，**不覆盖**。注意：GitHub 联动版元数据由 Zenodo 自动生成（标题 "inewme/plato: v1.5-maturity-localization"），如需精修元数据（作者署名/描述/CC0）可在 zenodo.org 该记录页 Edit；OSF 项目仍未开（非必需，Zenodo DOI 已满足引用需求）。原始指引保留如下。
+**【状态 2026-12-13】Zenodo 已完成（GitHub 联动路线）**：仓库 https://github.com/inewme/plato（master + tag v1.0-atlas-audit + tag v1.5-maturity-localization）；Release v1.5-maturity-localization（含归档 zip 资产）触发 Zenodo 自动建档 → **concept DOI 10.5281/zenodo.25146921**、version DOI 10.5281/zenodo.25146922。已回填论文 §8（中/英）。**【更新 2026-12-17】投稿版：tag v1.6-submission（805e827，v1.5.17 作者信息落稿）→ GitHub release（id 486617030）→ Zenodo version DOI **10.5281/zenodo.25334527**（concept 仍 25146921；IsVersionOf 关系经 DataCite 确认）；§8/附录 C note 2/cover letter 已回填该 DOI。**后续流程：新措辞修订 → 新 tag（v1.6+）→ 新 Release → Zenodo 自动出新 version DOI，**不覆盖**。注意：GitHub 联动版元数据由 Zenodo 自动生成（标题 "inewme/plato: v1.5-maturity-localization"），如需精修元数据（作者署名/描述/CC0）可在 zenodo.org 该记录页 Edit；OSF 项目仍未开（非必需，Zenodo DOI 已满足引用需求）。原始指引保留如下。
 
 目的：把预注册判据框架（贡献 1）固化为**第三方可验证的时间戳**。本文件给出精确的打包清单与上传步骤；上传需用户账号，agent 不代持凭证。
 
