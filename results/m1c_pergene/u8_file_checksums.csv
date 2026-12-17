@@ -1,0 +1,13 @@
+file,bytes,sha256,note
+pergene_allorgans_pergene.csv,139022158,c7d38b223b46f3ab1b4ff6e0b651977fa00eb8a08ccffe066ab0773cc7e81631,raw Kaggle kernel output (v5)
+pergene_liver_pergene.csv,7524000,8623b7b0379e03cfa16b59aca8381fe9b791e957b1a2f259782dbc5f278c9382,raw Kaggle kernel output (v5)
+pergene_segsummary.csv,3694,bad1e8b4ef7b60d98a121595cd20fc32e493db51c62906c93327b3ffc0cbf6d6,raw Kaggle kernel output (v5)
+pergene_break_distribution.csv,3840,018e059b66e0647921c65227578a0f68c96a5fdbec28c06a2a7f533d9731bd71,raw Kaggle kernel output (v5)
+pergene_sanity.csv,156,daacc077f21d46cd5404e689ef2e6a4d9c82ddc6d068cddd98e71bfac8856fde,raw Kaggle kernel output (v5)
+pergene_allorgans_pergene.csv.gz,43593854,ad51ee94194f4c65565715094988859850550e027bdea80e436871f1818cde19,reassembled gzip -9 archive (concat part00..part05)
+pergene_allorgans_pergene.csv.gz.part00,8388608,f271b9359ff767dbe37ce14835d7b859c4058038a6e7d92a73cff5b9b8f2c681,gzip archive part 1 of 6
+pergene_allorgans_pergene.csv.gz.part01,8388608,78085936facb6df2ecaecb49792641f96200242fda6d83c6bbff37907786261e,gzip archive part 2 of 6
+pergene_allorgans_pergene.csv.gz.part02,8388608,4d68e84467d1c6398fef2f6816f2518379122d16c735dfbfa03dad1b94cef354,gzip archive part 3 of 6
+pergene_allorgans_pergene.csv.gz.part03,8388608,9fca5daa33bfcdd5b5afc85240eaa7520c80b369f24419c116daff90445e9bb4,gzip archive part 4 of 6
+pergene_allorgans_pergene.csv.gz.part04,8388608,71ec9ffc5d19ddf4f032b35276afe371648173a36753d12f9e5f356b89f4185c,gzip archive part 5 of 6
+pergene_allorgans_pergene.csv.gz.part05,1650814,5284f0e834602382ed695ecd5766472f85713d9e72c1970914fe3ea7c9afa927,gzip archive part 6 of 6
