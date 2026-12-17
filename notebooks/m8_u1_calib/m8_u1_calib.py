@@ -627,7 +627,8 @@ mm_ok = np.isfinite(sc_pansci)
 log("PanSci fractional-rank score mean/median/n:", float(np.nanmean(sc_pansci)),
     float(np.nanmedian(sc_pansci)), int(np.isfinite(sc_pansci).sum()))
 log("PanSci panel-detected k median:", float(np.median(kdet_p[kdet_p > 0])) if (kdet_p > 0).any() else 0)
-log("PanSci ndet (annotation Gene_count) median:", float(np.nanmedian(ann_gc[mm_ok])) if mm_ok.any() else float("nan"))
+log("PanSci ndet (annotation Gene_count) median (scored nuclei):",
+    float(np.nanmedian(sel_det[mm_ok])) if mm_ok.any() else float("nan"))
 
 sel["score"] = sc_pansci
 ok_cells = sel[np.isfinite(sel.score)]
