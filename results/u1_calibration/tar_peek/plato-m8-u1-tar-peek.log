@@ -1,0 +1,104 @@
+[{"stream_name":"stdout","time":4.830738768,"data":"[peek] downloading tar (13.74 GB, curl stream)...\n"}
+,{"stream_name":"stdout","time":394.186998896,"data":"[peek] tar size GB: 13.74\n"}
+,{"stream_name":"stdout","time":442.828270031,"data":"[peek] members: 13\n"}
+,{"stream_name":"stdout","time":443.004164902,"data":"[peek] gene_count members: 1\n"}
+,{"stream_name":"stdout","time":443.004294307,"data":"[peek] non-gene_count members:\n"}
+,{"stream_name":"stdout","time":443.043761825,"data":"[peek]     GSM6538356_RNA_cell_annotation.csv.gz 81977060\n"}
+,{"stream_name":"stdout","time":443.045503299,"data":"[peek]     GSM6538356_RNA_exon_annotation.csv.gz 3618392\n"}
+,{"stream_name":"stdout","time":443.046983978,"data":"[peek]     GSM6538356_RNA_exon_count.txt.gz 3066478791\n"}
+,{"stream_name":"stdout","time":443.0477254,"data":"[peek]     GSM6538356_RNA_gene_annotation.csv.gz 492459\n"}
+,{"stream_name":"stdout","time":443.048857744,"data":"[peek]     GSM6538357_ATAC_cell_annotation.csv.gz 13668725\n"}
+,{"stream_name":"stdout","time":443.050544142,"data":"[peek]     GSM6538357_ATAC_gene_activity.txt.gz 3498251670\n"}
+,{"stream_name":"stdout","time":443.051152403,"data":"[peek]     GSM6538357_ATAC_gene_annotation.csv.gz 220303\n"}
+,{"stream_name":"stdout","time":443.051887952,"data":"[peek]     GSM6538357_ATAC_peak_annotation.csv.gz 2756903\n"}
+,{"stream_name":"stdout","time":443.052770936,"data":"[peek]     GSM6538357_ATAC_peak_count.txt.gz 2606823673\n"}
+,{"stream_name":"stdout","time":443.053655784,"data":"[peek]     GSM6657986_cell_annotation.csv.gz 3806071\n"}
+,{"stream_name":"stdout","time":443.056011293,"data":"[peek]     GSM6657986_gene_annotation.csv.gz 577532\n"}
+,{"stream_name":"stdout","time":443.058839661,"data":"[peek]     GSM6657986_gene_count.txt.gz 406524679\n"}
+,{"stream_name":"stdout","time":443.059633256,"data":"[peek] content probes: {'GSM6538356_RNA_cell_annotation.csv.gz': 'annot', 'GSM6538356_RNA_exon_annotation.csv.gz': 'annot', 'GSM6538356_RNA_exon_count.txt.gz': 'annot', 'GSM6538356_RNA_gene_annotation.csv.gz': 'annot', 'GSM6538356_RNA_gene_count.txt.gz': 'gc_head', 'GSM6538357_ATAC_cell_annotation.csv.gz': 'annot', 'GSM6538357_ATAC_gene_activity.txt.gz': 'annot', 'GSM6538357_ATAC_gene_annotation.csv.gz': 'annot', 'GSM6538357_ATAC_peak_annotation.csv.gz': 'annot', 'GSM6538357_ATAC_peak_count.txt.gz': 'annot', 'GSM6657986_cell_annotation.csv.gz': 'annot', 'GSM6657986_gene_annotation.csv.gz': 'annot', 'GSM6657986_gene_count.txt.gz': 'annot'}\n"}
+,{"stream_name":"stdout","time":443.075248023,"data":"[peek] --- GSM6538356_RNA_cell_annotation.csv.gz (81977060 B) ---\n"}
+,{"stream_name":"stdout","time":443.075284348,"data":"[peek]     sample,UMI_count,Gene_count,PCR_sample_name,Ligation_barcode,RT_barcode,umap_1,umap_2,Louvain_cluster,Type,Sex,Replicate_ID,Main_cluster_name,Subcluster_id,Subcluster_umap_1,Subcluster_umap_2,Sub_cluster_num\n"}
+,{"stream_name":"stdout","time":443.07528903,"data":"[peek]     EasySci_001.AACCGATTGCAATCGAACTC,558,379,EasySci_001,AACCGATTGC,AATCGAACTC,0.345946460393736,4.79239864338789,7,5xFAD,male,1,Cerebellum granule neurons,Cerebellum granule neurons_1,1.33766313926322,-3.19610543535461,1\n"}
+,{"stream_name":"stdout","time":443.075293162,"data":"[peek]     EasySci_001.AACCGATTGCACTCCGCCAA,3180,1371,EasySci_001,AACCGATTGC,ACTCCGCCAA,7.55991768780119,-3.93570165644731,6,3mo,male,2,Interbrain and midbrain neurons 2,Interbrain and midbrain neurons 2_1,-0.875214898223614,-2.43368038700039,1\n"}
+,{"stream_name":"stdout","time":443.075296592,"data":"[peek]     EasySci_001.AACCGATTGCAGCGATCCGC,3132,1657,EasySci_001,AACCGATTGC,AGCGATCCGC,8.76319813671476,-3.25315027247515,31,6mo,male,1,Interbrain and midbrain neurons 2,Interbrain and midbrain neurons 2_2,2.8080764178088,3.22660055591648,2\n"}
+,{"stream_name":"stdout","time":443.075300066,"data":"[peek]     EasySci_001.AACCGATTGCCATCCAGCCA,10028,3436,EasySci_001,AACCGATTGC,CATCCAGCCA,7.85368466320402,-3.67307620059099,30,APOE4/TREM2,male,2,Interbrain and midbrain neurons 2,Interbrain and midbrain neurons 2_3,1.55594805515316,0.093578426380801,3\n"}
+,{"stream_name":"stdout","time":443.189839549,"data":"[peek] --- GSM6538356_RNA_exon_annotation.csv.gz (3618392 B) ---\n"}
+,{"stream_name":"stdout","time":443.190026966,"data":"[peek]     exon_id,gene_type,gene_name\n"}
+,{"stream_name":"stdout","time":443.190033122,"data":"[peek]     ENSMUSG00000102693.2-ENSMUSE00001343744.2,TEC,4933401J01Rik\n"}
+,{"stream_name":"stdout","time":443.190036202,"data":"[peek]     ENSMUSG00000064842.3-ENSMUSE00000522066.2,snRNA,Gm26206\n"}
+,{"stream_name":"stdout","time":443.190038913,"data":"[peek]     ENSMUSG00000051951.6-ENSMUSE00000858910.2,protein_coding,Xkr4\n"}
+,{"stream_name":"stdout","time":443.190041802,"data":"[peek]     ENSMUSG00000051951.6-ENSMUSE00000866652.2,protein_coding,Xkr4\n"}
+,{"stream_name":"stdout","time":443.200099194,"data":"[peek] --- GSM6538356_RNA_exon_count.txt.gz (3066478791 B) ---\n"}
+,{"stream_name":"stdout","time":443.20014693,"data":"[peek]     %%MatrixMarket matrix coordinate real general\n"}
+,{"stream_name":"stdout","time":443.200153019,"data":"[peek]     527041 1469111 743314736\n"}
+,{"stream_name":"stdout","time":443.200157397,"data":"[peek]     12710 1 1\n"}
+,{"stream_name":"stdout","time":443.200161703,"data":"[peek]     17602 1 1.5\n"}
+,{"stream_name":"stdout","time":443.200165788,"data":"[peek]     17605 1 .5\n"}
+,{"stream_name":"stdout","time":446.649262118,"data":"[peek] --- GSM6538356_RNA_gene_annotation.csv.gz (492459 B) ---\n"}
+,{"stream_name":"stdout","time":446.651073165,"data":"[peek]     gene_id,gene_type,gene_short_name\n"}
+,{"stream_name":"stdout","time":446.65112798,"data":"[peek]     ENSMUSG00000102693.2,TEC,4933401J01Rik\n"}
+,{"stream_name":"stdout","time":446.651134259,"data":"[peek]     ENSMUSG00000064842.3,snRNA,Gm26206\n"}
+,{"stream_name":"stdout","time":446.65113822,"data":"[peek]     ENSMUSG00000051951.6,protein_coding,Xkr4\n"}
+,{"stream_name":"stdout","time":446.651141805,"data":"[peek]     ENSMUSG00000102851.2,processed_pseudogene,Gm18956\n"}
+,{"stream_name":"stdout","time":446.654916078,"data":"[peek] --- GSM6538356_RNA_gene_count.txt.gz (4054439225 B) ---\n"}
+,{"stream_name":"stdout","time":446.654967301,"data":"[peek]     %%MatrixMarket matrix coordinate integer general\n"}
+,{"stream_name":"stdout","time":446.654972851,"data":"[peek]     55416 1469111 1217134367\n"}
+,{"stream_name":"stdout","time":446.654977259,"data":"[peek]     442 1 1\n"}
+,{"stream_name":"stdout","time":446.654982014,"data":"[peek]     792 1 1\n"}
+,{"stream_name":"stdout","time":446.654986025,"data":"[peek]     815 1 1\n"}
+,{"stream_name":"stdout","time":451.232472674,"data":"[peek] --- GSM6538357_ATAC_cell_annotation.csv.gz (13668725 B) ---\n"}
+,{"stream_name":"stdout","time":451.232534196,"data":"[peek]     \"sample\",\"total_reads\",\"reads_in_peaks\",\"peak_ratio\",\"Main_cluster_name\",\"UMAP_1\",\"UMAP_2\",\"Conditions\"\n"}
+,{"stream_name":"stdout","time":451.232540309,"data":"[peek]     \"Novaseq_220316_075.GTTGCCTCGGGCGTAATCGAAC\",6760,2551,0.377366863905325,\"Interbrain and midbrain neurons 2\",8.991096,0.063562036,\"5xFAD_Male_Repeat2\"\n"}
+,{"stream_name":"stdout","time":451.232544933,"data":"[peek]     \"Novaseq_220316_027.AGTATTCAGGCACAGTTCTCGA\",11732,3948,0.336515513126492,\"Interbrain and midbrain neurons 2\",9.38853,-0.64102685,\"Young_Female_Repeat2\"\n"}
+,{"stream_name":"stdout","time":451.232563317,"data":"[peek]     \"Novaseq_220316_098.CATTACCAAGGGTCTACAGATC\",8972,2465,0.274743646901471,\"Interbrain and midbrain neurons 2\",9.142412,-0.18722634,\"5xFAD_Female_Repeat1\"\n"}
+,{"stream_name":"stdout","time":451.232590248,"data":"[peek]     \"Novaseq_220316_005.GAAGAGGCAGTGTTGGTACCAG\",29008,5078,0.175055157198014,\"Interbrain and midbrain neurons 2\",8.846509,-1.0058721,\"APOE_Female_Repeat2\"\n"}
+,{"stream_name":"stdout","time":451.257387186,"data":"[peek] --- GSM6538357_ATAC_gene_activity.txt.gz (3498251670 B) ---\n"}
+,{"stream_name":"stdout","time":451.257438876,"data":"[peek]     %%MatrixMarket matrix coordinate integer general\n"}
+,{"stream_name":"stdout","time":451.2574442,"data":"[peek]     53819 376309 1157174582\n"}
+,{"stream_name":"stdout","time":451.257505524,"data":"[peek]     29 1 2\n"}
+,{"stream_name":"stdout","time":451.25754797,"data":"[peek]     52 1 2\n"}
+,{"stream_name":"stdout","time":451.257551411,"data":"[peek]     73 1 3\n"}
+,{"stream_name":"stdout","time":455.88099801,"data":"[peek] --- GSM6538357_ATAC_gene_annotation.csv.gz (220303 B) ---\n"}
+,{"stream_name":"stdout","time":455.881046511,"data":"[peek]     \"gene_short_name\"\n"}
+,{"stream_name":"stdout","time":455.881052565,"data":"[peek]     \"Gm28841\"\n"}
+,{"stream_name":"stdout","time":455.881057033,"data":"[peek]     \"Gm45877\"\n"}
+,{"stream_name":"stdout","time":455.881061023,"data":"[peek]     \"Akap17b\"\n"}
+,{"stream_name":"stdout","time":455.881065048,"data":"[peek]     \"Mir15b\"\n"}
+,{"stream_name":"stdout","time":455.883302895,"data":"[peek] --- GSM6538357_ATAC_peak_annotation.csv.gz (2756903 B) ---\n"}
+,{"stream_name":"stdout","time":455.883351392,"data":"[peek]     \"peak\"\n"}
+,{"stream_name":"stdout","time":455.883357554,"data":"[peek]     \"chr1-3050920-3052634\"\n"}
+,{"stream_name":"stdout","time":455.883362008,"data":"[peek]     \"chr1-3053141-3053642\"\n"}
+,{"stream_name":"stdout","time":455.883367058,"data":"[peek]     \"chr1-3066390-3067396\"\n"}
+,{"stream_name":"stdout","time":455.88337124,"data":"[peek]     \"chr1-3068512-3069014\"\n"}
+,{"stream_name":"stdout","time":455.891355289,"data":"[peek] --- GSM6538357_ATAC_peak_count.txt.gz (2606823673 B) ---\n"}
+,{"stream_name":"stdout","time":455.891664446,"data":"[peek]     %%MatrixMarket matrix coordinate integer general\n"}
+,{"stream_name":"stdout","time":455.891850089,"data":"[peek]     339951 376309 756374708\n"}
+,{"stream_name":"stdout","time":455.891858086,"data":"[peek]     31 1 2\n"}
+,{"stream_name":"stdout","time":455.891862861,"data":"[peek]     464 1 1\n"}
+,{"stream_name":"stdout","time":455.891868579,"data":"[peek]     847 1 1\n"}
+,{"stream_name":"stdout","time":458.837480957,"data":"[peek] --- GSM6657986_cell_annotation.csv.gz (3806071 B) ---\n"}
+,{"stream_name":"stdout","time":458.837538844,"data":"[peek]     Cell_ID,UMI_count,Gene_count,Region,Cell_type,Condition,Individual_ID,UMAP_1,UMAP_2\n"}
+,{"stream_name":"stdout","time":458.837545814,"data":"[peek]     Hippocampus_1_01.AACCGATTGCAATCCGGTCA,1286,882,Hippocampus,Microglia,WT,1304,-14.1830594192949,-1.14042327873483\n"}
+,{"stream_name":"stdout","time":458.837550577,"data":"[peek]     Hippocampus_1_01.AACCGATTGCAATTGAGAGA,3083,1526,Hippocampus,Astrocytes,WT,5459,-6.10523482670452,10.6760812593244\n"}
+,{"stream_name":"stdout","time":458.837555285,"data":"[peek]     Hippocampus_1_01.AACCGATTGCATTAACTTAA,349,213,Hippocampus,Cortical projection neurons 1,WT,1306,5.07058027873371,-1.49692467920556\n"}
+,{"stream_name":"stdout","time":458.837559542,"data":"[peek]     Hippocampus_1_01.AACCGATTGCACTACTGAAG,778,571,Hippocampus,Oligodendrocytes,AD,1248,-3.79994436611797,-4.2664965795733\n"}
+,{"stream_name":"stdout","time":458.841435751,"data":"[peek] --- GSM6657986_gene_annotation.csv.gz (577532 B) ---\n"}
+,{"stream_name":"stdout","time":458.841485985,"data":"[peek]     gene_id,gene_type,gene_short_name\n"}
+,{"stream_name":"stdout","time":458.841523693,"data":"[peek]     ENSG00000223972.5,transcribed_unprocessed_pseudogene,DDX11L1\n"}
+,{"stream_name":"stdout","time":458.841528897,"data":"[peek]     ENSG00000227232.5,unprocessed_pseudogene,WASH7P\n"}
+,{"stream_name":"stdout","time":458.841532849,"data":"[peek]     ENSG00000278267.1,miRNA,MIR6859-1\n"}
+,{"stream_name":"stdout","time":458.841536505,"data":"[peek]     ENSG00000243485.5,lncRNA,MIR1302-2HG\n"}
+,{"stream_name":"stdout","time":458.844768354,"data":"[peek] --- GSM6657986_gene_count.txt.gz (406524679 B) ---\n"}
+,{"stream_name":"stdout","time":458.844829469,"data":"[peek]     %%MatrixMarket matrix coordinate integer general\n"}
+,{"stream_name":"stdout","time":458.844834452,"data":"[peek]     60706 118240 122820812\n"}
+,{"stream_name":"stdout","time":458.844837443,"data":"[peek]     123 1 1\n"}
+,{"stream_name":"stdout","time":458.844840011,"data":"[peek]     131 1 1\n"}
+,{"stream_name":"stdout","time":458.84484283,"data":"[peek]     141 1 1\n"}
+,{"stream_name":"stdout","time":459.323444334,"data":"[peek] peek complete\n"}
+,{"stream_name":"stderr","time":468.238863639,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":468.238921069,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":469.277346094,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":469.277397288,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":475.681140437,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":479.327002781,"data":"[NbConvertApp] Writing 287593 bytes to __results__.html\n"}
+]

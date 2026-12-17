@@ -56,7 +56,11 @@ PANELS = {
 SYNAPTIC16 = PANELS["Cortex"]
 X_M = {"PND_04": 0.133, "PND_10": 0.333, "PND_14": 0.467, "PND_25": 0.833,
        "PND_36": 1.2, "PNM_02": 2.0, "PNM_18": 18.0}
-TISSUES_U1 = ["Gastrocnemius", "Cortex", "Hippocampus"]
+# v5 (deviation 4 amendment): S1 for all three tissues was delivered in v3 AND v4 with
+# identical values (determinism double-validated, artifacts archived) - v5 reruns S2 only,
+# so the ENCODE4 stage is restricted to Cortex, the only tissue the preregistered S2
+# (joint fit + gates + source-stratified bootstrap) consumes.
+TISSUES_U1 = ["Cortex"]
 
 # frozen ENCODE4 artifact (full-transcriptome rank caliber) for descriptive comparison only -
 # results/m6_radar/encode4_maturity/{plateau_onset_point,plateau_onset_ci}.csv
@@ -309,9 +313,9 @@ pd.DataFrame(s1_ci_rows).to_csv(f"{OUT}/enc4_panelrank_ci.csv", index=False)
 
 # S1 determinism self-check vs v3 archived run (same code path, fixed seed; v3 artifacts
 # results/u1_calibration/v3_s1_valid/) - any mismatch is registered, not silently ignored
-V3_S1 = {"Gastrocnemius": (4.28, 2.0, 0.0, 2.0, 2.0),
-         "Cortex": (-19.33, 0.333, 1.0, 0.333, 0.467),
-         "Hippocampus": (-13.45, 0.833, 0.824, 0.833, 1.2)}
+# S1 determinism self-check vs v3/v4 archived runs (v4 embedded check ALL MATCH; artifacts
+# results/u1_calibration/{v3_s1_valid,v4_run}/) - Cortex is the only S1 tissue rerun in v5
+V3_S1 = {"Cortex": (-19.33, 0.333, 1.0, 0.333, 0.467)}
 for row, crow in zip(s1_rows, s1_ci_rows):
     exp = V3_S1[row["tissue"]]
     got = (row["dbic_full"], row["break_full"], row["bootstrap_pass_frac"],
@@ -523,68 +527,62 @@ for i, s in enumerate(gene_annot[sym_col].astype(str)):
 log("target rows:", {k: SYNAPTIC16[v] for k, v in panel_row_map.items()})
 panel_rows0 = np.array(sorted(panel_row_map.keys()), dtype=np.int64) - 1
 
-# single MatrixMarket scan (v4) - PER-FILE column mapping + STREAMING per-cell scoring.
-# v3 defects fixed here (prereg sec 6 deviation 3): (a) v3 buffered all entries of a whole MM
-# file -> OOM-killed at ~1.2B lines; (b) v3 mapped MM columns to annotation rows with one GLOBAL
-# colmap, but each per-sample MM file numbers its columns 1..n_cols internally - the correct
-# mapping is the file sample's annotation block plus the file-internal offset. v4 validations:
-# annotation block contiguous AND length == MM header n_cols; header n_rows == gene_annot rows;
-# per-column matrix nnz vs annotation Gene_count agreement (blocker < 0.85); column-major guard.
+# single MatrixMarket scan (v5) - GLOBAL column mapping + STREAMING per-cell scoring.
+# The tar-peek probe (plato-m8-u1-tar-peek) established the actual tar structure: ONE global
+# gene_count matrix (55416 x 1469111) whose columns correspond 1:1 to the global cell
+# annotation rows (GSM6538356_RNA_cell_annotation.csv.gz, 1469111 rows, identical column set),
+# so deviation 3's v4 blocker rested on a wrong premise ("MM files are per-sample"); the
+# v1-v3 global mapping (MM col c -> annotation row c-1) was structurally correct and v5
+# restores it, keeping v4's streaming per-cell scoring (the only true v3 defect was OOM
+# buffering). v5 validations: header dims vs annotation/gene lengths; strictly increasing
+# column guard (column-major); per-column matrix nnz vs annotation Gene_count agreement
+# (blocker < 0.85) - the last is the empirical test of row-order alignment.
 pos_by_ann = np.full(len(cell_annot), -1, dtype=np.int64)
 pos_by_ann[sel_idx] = np.arange(n_sel)
-ann_pcrs = cell_annot["PCR_sample_name"].astype(str).values
 ann_gc = pd.to_numeric(cell_annot["Gene_count"], errors="coerce").values
+n_annot = len(cell_annot)
 del cell_annot, sel_all
 import gc; gc.collect()
 pset = set(int(r) for r in panel_rows0)
 sc_pansci = np.full(n_sel, np.nan, dtype=np.float64)
 kdet_p = np.zeros(n_sel, dtype=np.int32)
-cnt = {"mm": 0, "compared": 0, "mismatch": 0, "files": 0}
+cnt = {"mm": 0, "compared": 0, "mismatch": 0}
 tf = tarfile.open(TAR, "r|*")
+state = {"cur": 0, "vals": [], "pans": []}   # cur = current MM column (1-based), 0 = none
+
+def flush(c):
+    vals = state["vals"]; pans = state["pans"]
+    state["vals"] = []; state["pans"] = []
+    if c < 1 or c > n_annot or not vals:
+        return
+    pos = int(pos_by_ann[c - 1])
+    if pos < 0:
+        return
+    arr = np.asarray(vals, dtype=np.float64)
+    pan = np.asarray(pans, dtype=bool)
+    ndet = len(arr)
+    k = int(pan.sum())
+    kdet_p[pos] = k
+    gcv = ann_gc[c - 1]
+    if not np.isnan(gcv):
+        cnt["compared"] += 1
+        if int(gcv) != ndet:
+            cnt["mismatch"] += 1
+    if k < 5:
+        return
+    order = np.argsort(arr, kind="stable")
+    sv = arr[order]
+    lo_ = np.searchsorted(sv, sv, side="left")
+    hi_ = np.searchsorted(sv, sv, side="right")
+    mid = lo_ + (hi_ - lo_ + 1) / 2.0
+    sc_pansci[pos] = float(np.mean(mid[pan])) / ndet - 0.5
+
 for m in tf:
     name = m.name.split("/")[-1]
     if "_RNA_gene_count" not in name:
         continue
-    fsample = name.split("_RNA_gene_count")[0]
     fo = tf.extractfile(m)
     w = gzip.open(fo, "rb") if name.endswith(".gz") else fo
-    rows_of_sample = np.where(ann_pcrs == fsample)[0]
-    if len(rows_of_sample) == 0:
-        write_blocker("MM file sample has no annotation block", {"file": name})
-    if rows_of_sample.max() - rows_of_sample.min() + 1 != len(rows_of_sample):
-        write_blocker("annotation block not contiguous for MM file sample", {"file": name})
-    colmap_local = pos_by_ann[rows_of_sample]     # MM col c (1-based) -> pos (or -1)
-    gc_local = ann_gc[rows_of_sample]
-    seen = set()
-    state = {"cur": -1, "vals": [], "pans": []}
-
-    def flush(c, colmap_local=colmap_local, gc_local=gc_local, state=state):
-        vals = state["vals"]; pans = state["pans"]
-        state["vals"] = []; state["pans"] = []
-        if c < 0 or c > len(colmap_local) or not vals:
-            return
-        pos = int(colmap_local[c - 1])
-        if pos < 0:
-            return
-        arr = np.asarray(vals, dtype=np.float64)
-        pan = np.asarray(pans, dtype=bool)
-        ndet = len(arr)
-        k = int(pan.sum())
-        kdet_p[pos] = k
-        gcv = gc_local[c - 1]
-        if not np.isnan(gcv):
-            cnt["compared"] += 1
-            if int(gcv) != ndet:
-                cnt["mismatch"] += 1
-        if k < 5:
-            return
-        order = np.argsort(arr, kind="stable")
-        sv = arr[order]
-        lo_ = np.searchsorted(sv, sv, side="left")
-        hi_ = np.searchsorted(sv, sv, side="right")
-        mid = lo_ + (hi_ - lo_ + 1) / 2.0
-        sc_pansci[pos] = float(np.mean(mid[pan])) / ndet - 0.5
-
     first = True
     for raw in io.TextIOWrapper(w, "utf-8"):
         if raw.startswith("%"):
@@ -595,33 +593,29 @@ for m in tf:
             first = False
             if len(a) != 3 or int(a[0]) != len(gene_annot):
                 write_blocker("MM header rows mismatch vs gene_annot", {"file": name, "header": a})
-            if int(a[1]) != len(rows_of_sample):
-                write_blocker("MM header n_cols != annotation block length",
-                              {"file": name, "n_cols": int(a[1]), "block": len(rows_of_sample)})
+            if int(a[1]) != n_annot:
+                write_blocker("MM header n_cols != annotation rows",
+                              {"file": name, "n_cols": int(a[1]), "n_annot": n_annot})
             continue
         if len(a) < 3:
             continue
         c = int(a[1])
         if c != state["cur"]:
-            if state["cur"] in seen:
-                write_blocker("MM not column-major; streaming per-cell invalid",
-                              {"file": name, "col": state["cur"]})
-            seen.add(state["cur"])
+            if c < state["cur"]:
+                write_blocker("MM columns not strictly increasing - not column-major; "
+                              "streaming per-cell invalid",
+                              {"file": name, "col": c, "prev": state["cur"]})
             flush(state["cur"])
             state["cur"] = c
         v = float(a[2])
-        if v > 0 and colmap_local[c - 1] >= 0:
+        if v > 0 and pos_by_ann[c - 1] >= 0:
             state["vals"].append(v)
             state["pans"].append((int(a[0]) - 1) in pset)
         if cnt["mm"] % 50000000 == 0:
             log("mm lines:", cnt["mm"])
     flush(state["cur"])
-    cnt["files"] += 1
-    if cnt["files"] % 50 == 0:
-        log(f"gene_count files processed: {cnt['files']} | mm lines: {cnt['mm']} | "
-            f"scored so far: {int(np.isfinite(sc_pansci).sum())}")
 tf.close()
-log("total mm lines:", cnt["mm"], "| gene_count files:", cnt["files"])
+log("total mm lines:", cnt["mm"])
 mm_agree = 1.0 - cnt["mismatch"] / cnt["compared"] if cnt["compared"] else float("nan")
 log("matrix nnz vs annotation Gene_count per-column agreement:", round(mm_agree, 6),
     f"(compared {cnt['compared']}, mismatched {cnt['mismatch']})")

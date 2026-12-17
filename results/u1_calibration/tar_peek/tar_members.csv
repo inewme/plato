@@ -1,0 +1,14 @@
+name,size_bytes
+GSM6538356_RNA_cell_annotation.csv.gz,81977060
+GSM6538356_RNA_exon_annotation.csv.gz,3618392
+GSM6538356_RNA_exon_count.txt.gz,3066478791
+GSM6538356_RNA_gene_annotation.csv.gz,492459
+GSM6538356_RNA_gene_count.txt.gz,4054439225
+GSM6538357_ATAC_cell_annotation.csv.gz,13668725
+GSM6538357_ATAC_gene_activity.txt.gz,3498251670
+GSM6538357_ATAC_gene_annotation.csv.gz,220303
+GSM6538357_ATAC_peak_annotation.csv.gz,2756903
+GSM6538357_ATAC_peak_count.txt.gz,2606823673
+GSM6657986_cell_annotation.csv.gz,3806071
+GSM6657986_gene_annotation.csv.gz,577532
+GSM6657986_gene_count.txt.gz,406524679
