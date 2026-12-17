@@ -92,7 +92,7 @@
   <text x="616" y="566" class="body">brain = latest tissue ≈ 2 mo</text>
 
   <rect x="444" y="592" width="356" height="46" rx="6" fill="#0e7c7b" opacity="0.12"/>
-  <text x="622" y="611" text-anchor="middle" class="body" font-weight="700">wing intervals + cortex direction converge on ≈ 2 mo</text>
+  <text x="622" y="611" text-anchor="middle" class="body" font-weight="700" font-size="13px">wing intervals + cortex direction converge on ≈ 2 mo</text>
   <text x="622" y="630" text-anchor="middle" class="small">(scheme-conditional, §5.5)</text>
 
   <!-- ============ PANEL 3: four gates ============ -->

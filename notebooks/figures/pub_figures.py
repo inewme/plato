@@ -79,10 +79,14 @@ ax.set_yscale("symlog", linthresh=100)
 ax.axhline(0, color="#bbbbbb", lw=0.6)
 ax.set_title("(B) Per-cell-type func score (hepatocyte flat;\nKupffer/NK drop — cell decline masked at bulk level)")
 ax.set_xlabel("age (months)"); ax.set_ylabel("func score (symlog)")
-ax.legend(fontsize=6, ncol=2, loc="upper left", bbox_to_anchor=(0.0, -0.14), frameon=False)
+# R6.2 (fourth-round review E5 pass): legend was anchored to panel B at (0.0, -0.14), overlapping the
+# B-panel x-axis title; moved to a figure-level legend in a reserved bottom margin band.
 fig.suptitle("Aging-func signal is cell-type-specific: hepatocyte flat, Kupffer/NK drop; "
              "bulk func shows no net decline (male)", fontsize=9)
-fig.tight_layout(rect=[0, 0, 1, 0.92])
+handles, labels = ax.get_legend_handles_labels()
+fig.tight_layout(rect=[0, 0.10, 1, 0.92])
+fig.legend(handles, labels, ncol=3, loc="lower center", bbox_to_anchor=(0.5, 0.008),
+           frameon=False, fontsize=7)
 fig.savefig(os.path.join(FIGDIR, "fig2_liver_composition_pair.png"))
 plt.close(fig)
 print("fig2 saved", flush=True)
@@ -120,10 +124,10 @@ for ax in (axes[0], axes[5], axes[10]):
     ax.set_ylabel("aging-axis score")
 for ax in axes[len(order):]:
     ax.axis("off")
-fig.suptitle("Human adult aging-axis trajectories, 13 GTEx tissues (24.5-74.5 y, six 10-year bins; "
-             "all near-linear: ΔBIC_1brk<6 in 13/13, panel titles show values; red dashed = per-sample "
-             "linear fit over bins with n≥3; open marker = bin with n<3 displayed but excluded from fits)",
-             fontsize=9)
+# R6.1 (fourth-round review E5 pass): the previous suptitle (~250 chars) was clipped at both figure
+# edges; details live in the manuscript figure caption, so the suptitle is kept to one short line.
+fig.suptitle("Human adult aging-axis trajectories, 13 GTEx tissues "
+             "(24.5-74.5 y, six 10-year bins; 13/13 near-linear, ΔBIC_1brk < 6)", fontsize=9)
 fig.tight_layout(rect=[0, 0, 1, 0.94])
 fig.savefig(os.path.join(FIGDIR, "fig3_m4_gtex_13tissue_trajectories.png"))
 plt.close(fig)
