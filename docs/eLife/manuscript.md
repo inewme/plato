@@ -32,7 +32,7 @@ This paper makes three contributions, ordered from method to biology:
 
 ### 1.3 The "found ≠ measured" discipline
 
-Throughout, two phrases are kept strictly apart. **"Found"**: the first-generation localization — a literature-anchored completion point, cross-checked by two wing-level measured CIs, carried by a conservative band. **"Not measured"**: curve-level direct estimation of the completion point under the locked criteria; this is what the four gates close, and what the future-data specification (Section 6) is designed to open. We never write "the completion point was located in public data"; we write "the completion point is localized to ≈ 2 months (first generation), and public data under locked criteria can only reach literature-anchored precision, for the four quantified reasons given".
+Throughout, two phrases are kept strictly apart. **"Found"**: the first-generation localization — a literature-anchored completion point, cross-checked by two wing-level measured intervals, carried by a conservative band. **"Not measured"**: curve-level direct estimation of the completion point under the locked criteria; this is what the four gates close, and what the future-data specification (Section 6) is designed to open. We never write "the completion point was located in public data"; we write "the completion point is localized to ≈ 2 months (first generation), and public data under locked criteria can only reach literature-anchored precision, for the four quantified reasons given".
 
 ### 1.4 Preregistration chain
 
@@ -96,7 +96,7 @@ The replay's verdict vocabulary — p1_tissue_pass_celltype_not_executable / exp
 
 ---
 
-## 5. Result III — gates 3 and 4, the first-generation anchors, and the two wing-level measured CIs
+## 5. Result III — gates 3 and 4, the first-generation anchors, and the two wing-level measured intervals
 
 ### 5.1 Gate 3 — explanation discrimination is inestimable
 
@@ -128,7 +128,7 @@ Why the "last function" reading is the correct one: (i) logical consistency — 
 
 **Downstream use scenario (registered answer to the use-case question)**: the completion point's intended consumer is intervention scheduling — a partial-reprogramming (or any rejuvenation) study needs a *maturity-verified baseline age*: animals/donors enrolled at or after the completion point but before aging onset, so that "rejuvenation" is not confounded by ongoing maturation. Concretely, the three-layer structure converts to a screening rule — enroll at ≥ the completion point (mouse ≈ 2 months; human ≈ 18–20 years), never calibrate "youthfulness" against a pubertal milestone (sexual maturity is only a lower-bound landmark, §5.4), and treat the conservative band's upper end as the enrollment deadline beyond which aging-side drift must be modeled. The dual-marker specification (§6) is the measurement instrument that would convert this rule from literature-anchored to measured.
 
-### 5.5 Two wing-level measured CIs — the first transcriptome-level consistency checks of the anchor
+### 5.5 Two wing-level measured intervals — the first transcriptome-level consistency checks of the anchor
 
 These are the measurement deliverables of the M6 close-out: two peripheral tissues where public data *do* satisfy the locked criteria, yielding two measured plateau-onset intervals — the first under our locked criteria — against which the literature-anchored completion point can be consistency-checked. **Both are consistency checks, not validation**: the muscle interval measures adult-identity maintenance (descending-to-plateau, opposite direction from the rising liver/brain panels), the liver interval misses the preregistered band, and neither substitutes for a brain-side interval.
 
@@ -168,7 +168,7 @@ The distance between the two anchors defines the **post-pubertal maturation tail
 
 *(eLife-format adaptation: this section carries the Discussion function — principal findings and their meaning (this section), position relative to prior work (§1.2 item 2, §7 item 5), limitations (§7, ten items with the scoping added during revision), and the forward path (§6). No claim originates here; every statement is sourced to a numbered section and its archived artifact.)*
 
-The paper's "found" and its "cannot" have exact meanings. **Found**: the first-generation localization of the maturity-completion point — the three-layer structure (completion point / conservative band / sexual-maturity landmark) and the post-pubertal tail hypothesis, evidenced by literature anchoring consistency-checked by two wing-level measured intervals (muscle: lower bound 0.833 months with grid-censored ceiling ≤ 2.0; liver [0.016, 0.411] months, exploratory). **Cannot**: curve-level direct measurement of the completion point under the locked criteria — closed by the four gates plus the five-sweep finding that no 4–6-month functional-measurement density was identified under the frozen gates. The first is the paper's claim; the second is the argument fixing the first's precision — **a claim about what public data yield under this paper's frozen panel, scoring, and criteria, not a property of the data independent of method choices** — and "cannot" is not "did not find": it is the honest account of why the conservative band has the width it has. Curve-level measurement is inherited by the specification experiment. Nothing in this paragraph overclaims in either direction; both halves are archived with their preregistrations.
+The paper's "found" and its "cannot" have exact meanings. **Found**: the first-generation localization of the maturity-completion point — the three-layer structure (completion point / conservative band / sexual-maturity landmark) and the post-pubertal tail hypothesis, evidenced by literature anchoring consistency-checked by two wing-level measured intervals (muscle: lower bound 0.833 months with grid-censored ceiling ≤ 2.0 — scheme-conditional, §5.5; liver [0.016, 0.411] months, exploratory). **Cannot**: curve-level direct measurement of the completion point under the locked criteria — closed by the four gates plus the five-sweep finding that no 4–6-month functional-measurement density was identified under the frozen gates. The first is the paper's claim; the second is the argument fixing the first's precision — **a claim about what public data yield under this paper's frozen panel, scoring, and criteria, not a property of the data independent of method choices** — and "cannot" is not "did not find": it is the honest account of why the conservative band has the width it has. Curve-level measurement is inherited by the specification experiment. Nothing in this paragraph overclaims in either direction; both halves are archived with their preregistrations.
 
 ---
 
@@ -183,7 +183,7 @@ The paper's "found" and its "cannot" have exact meanings. **Found**: the first-g
 7. The wing-level CIs carry the modality caveats of their sources: the muscle CI is descriptive-grade (4 animals/point, 2 per sex, sex-pooled fit; nucleus-level bootstrap only — no animal-level frequentist coverage as preregistered; upper bound grid-censored); the liver CI is exploratory (FPKM-only pipeline deviation). Neither substitutes for a brain-side interval.
 8. Sex dimorphism of the completion point is untested: female data are descriptive only (n = 2/age, 1–21 months), puberty timing differs by sex, and the ≈ 2-month mouse anchor is a male-stratum inference extended to the species level through the sex-pooled physiological endpoint set; a female-side replication is part of the specification experiment's scope; additionally, the per-sex point fits under the alternative scoring scheme were skipped on a case-matching bug (U1 deviation ⑥, report-only), so the scoring-scheme sensitivity of the verdict family is untested by sex.
 9. Strain homogeneity is partial: the mouse bulk data are C57BL/6J (GSE132040), the ENCODE4 nuclei are B6/CAST F1 hybrids, and the endpoint literature spans C57BL/6-background variants; strain effects on puberty timing are documented, and strain robustness of the ≈ 2-month anchor is part of the specification experiment's replication scope.
-10. The threshold constants of the audit (δ_bio's 10% coefficient, ΔBIC ≥ 6, the 0.6×span CI-width rule) are preregistered choices, not derived optima; a threshold sensitivity table is a v2 item, and the audit's conclusion should be read as conditional on them (§6.1's scoping).
+10. The threshold constants of the audit (δ_bio's 10% coefficient, ΔBIC ≥ 6, the 0.6×span CI-width rule) are preregistered choices, not derived optima; the threshold sensitivity table is delivered in Appendix D (registered, executed once; results/m8_threshold_sensitivity/), and the audit's conclusion remains conditional on the frozen coefficients (§6.1's scoping).
 
 ---
 
@@ -269,7 +269,7 @@ For every preregistered module, the commit that froze the criteria/preregistrati
 
 Do the structure verdicts depend on the frozen coefficient choices? All inputs are frozen artifacts; nothing is refit; no verdict or number in the paper is changed. Artifacts: results/m8_threshold_sensitivity/ (dbic_threshold_sensitivity.csv + .md; muscle_animal_loo.csv + .md); scripts notebooks/m8_threshold_sensitivity/.
 
-**E.1 ΔBIC threshold {4, 6, 8}.**
+**D.1 ΔBIC threshold {4, 6, 8}.**
 
 | Module | Thr 4 | Thr 6 (frozen) | Thr 8 |
 |---|---|---|---|
@@ -280,7 +280,7 @@ Do the structure verdicts depend on the frozen coefficient choices? All inputs a
 
 Honest readings: bulk 1-break and the ENCODE4 muscle verdict are robust across the whole range (liver M 8.6 and Gastrocnemius −12.9 are the only seats at every threshold; next-highest bulk 1-break value anywhere is 3.2). The 0/17 dual verdict is threshold-sensitive at the lower edge: at threshold 4, liver M (ΔBIC_2brk = 5.2) would become a post-rule dual seat. GTEx "13/13 near-linear" holds at 6 and 8, not at 4 (skin 4.0). All recorded as-is.
 
-**E.2 δ_bio coefficient {5%, 10% (frozen), 15%}.** The noise/bio ratio scales exactly inversely with the coefficient: single-cell 46.4× / 23.2× / 15.4×; bulk 11.6× / 5.80× / 3.86×. Gate 1 ("noise ≫ bio") is unchanged for every coefficient — the ratio never approaches 1.
+**D.2 δ_bio coefficient {5%, 10% (frozen), 15%}.** The noise/bio ratio scales exactly inversely with the coefficient: single-cell 46.4× / 23.2× / 15.4×; bulk 11.6× / 5.80× / 3.86×. Gate 1 ("noise ≫ bio") is unchanged for every coefficient — the ratio never approaches 1.
 
 **D.3 CI-width coefficient {0.6 (frozen), 0.8} — under the per-module fitted-domain definitions (§1.5).** Ratios of CI width to breakpoint-candidate-domain span (with full-fit-window values in parentheses): muscle 1.167/1.667 = 0.70 (full series 0.133–18 mo: 1.167/17.867 = 0.065) — under the candidate-domain convention the ratio exceeds 0.6 and the upper bound sits at the grid edge, so the muscle interval is **delivered as grid-censored one-sided** (onset ≤ 2.0 months, lower bound 0.833) and is exempt from the two-sided width rule (§5.5); liver-dev 0.394/2.04 = 0.193 (fitted window D−2 → D60 = −0.066 → 1.971 mo; postnatal-only convention 0.394/1.971 = 0.200) — the earlier 2.583-month span in the sensitivity script incorrectly converted the Day−2 (= GD17.5) point as −0.583 months; corrected here, verdict unchanged (estimable under all conventions); bulk liver M 1-break t-CI 12.0/23.5 = 0.511 (candidate domain 2–25.5 mo; full fit window 1–27 mo: 12.0/26 = 0.462) — the sensitivity script's "x-span 1–21 mo = 20.0" giving exactly 0.600 was a transcription error (the frozen kernel's own check used the full window, 0.462); both corrected values are below 0.6 at both coefficients and the CI touches no domain edge. Corrections registered; no delivered verdict changes (the muscle two-sided estimable reading is replaced by the censored one-sided delivery per §1.5).
 
