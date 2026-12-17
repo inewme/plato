@@ -1,6 +1,6 @@
 # A first-generation localization of the maturation-completion point: mouse ≈ 2 months, human 18–20 years, and the post-pubertal maturation tail — with a preregistered audit of why public data reach only literature-anchored precision
 
-> Authors, affiliations, ORCID, funding, competing interests: [to be completed by the authors].
+> **Author**: Lianqing Huang — Independent Researcher, Zhenjiang, Jiangsu, China. ORCID: 0009-0001-7723-066X. Corresponding author: Lianqing Huang (ihwork@163.com).
 
 **Running head**: First-generation localization of the maturation-completion point
 
@@ -24,7 +24,7 @@ Reprogramming and rejuvenation interventions need a target coordinate: the age a
 
 This paper makes three contributions, ordered from method to biology:
 
-1. **A preregistered criterion framework** (methods). Segmented-regression model comparison at ΔBIC ≥ 6; bootstrap breakpoint CIs with a success-rate requirement ≥ 0.6 (resample counts are module-preregistered: 4000 for the bulk modules and the liver-dev CI, 500 nucleus-level for the ENCODE4 maturity kernel — Appendix B row 6); a strict **CI-only reporting discipline** (no point estimates are reported without an interval); a one-shot validation-replay design (each validation dataset analyzed once, pre-specified, no iterative tuning); and a four-branch discriminator for the maturation-versus-aging attribution. All criteria were frozen in commits **before** any batch was run (commit chain 36fcdcf → 2578ed1) — with the attestation caveat disclosed once: commit timestamps are author-side, and third-party timestamping (Zenodo) covers the archived snapshot only, so for the early modules "preregistered" reads as *criteria documented before verdict, author-side timestamps* pending the OSF immutable registration the authors will complete before submission (Appendix C, notes 2–3), and every deviation or expectation mismatch is recorded as such, never retrofitted.
+1. **A preregistered criterion framework** (methods). Segmented-regression model comparison at ΔBIC ≥ 6; bootstrap breakpoint CIs with a success-rate requirement ≥ 0.6 (resample counts are module-preregistered: 4000 for the bulk modules and the liver-dev CI, 500 nucleus-level for the ENCODE4 maturity kernel — Appendix B row 6); a strict **CI-only reporting discipline** (no point estimates are reported without an interval); a one-shot validation-replay design (each validation dataset analyzed once, pre-specified, no iterative tuning); and a four-branch discriminator for the maturation-versus-aging attribution. All criteria were frozen in commits **before** any batch was run (commit chain 36fcdcf → 2578ed1) — with the attestation caveat disclosed once: commit timestamps are author-side, and third-party timestamping (Zenodo) covers the archived snapshot only, so for the early modules "preregistered" reads as *criteria documented before verdict, author-side timestamps* pending the OSF immutable registration the author will complete before submission (Appendix C, notes 2–3), and every deviation or expectation mismatch is recorded as such, never retrofitted.
 
 2. **A non-locatability audit with quantified gates** (the precision-boundary argument). Four gates — signal-to-noise, structure, explanation, and human-side design — are each quantified on public data (Section 3–5), closing curve-level direct measurement under locked criteria. The audit is *not* the paper's conclusion; it is the argument that fixes the precision the first-generation localization can honestly claim, and hence the width of the conservative band. Its verdicts are conditional on the frozen panel, scoring, and threshold choices (§1.5) — "public data cannot do better" is shorthand for "public data cannot do better under these locked criteria", not a method-independent property of the data.
 
@@ -197,9 +197,15 @@ Frozen criterion and preregistration documents: commit chain 36fcdcf … tag v1.
 
 ## Author contributions / funding / conflicts
 
-[To be completed by the authors.]
+**Author**: Lianqing Huang — Independent Researcher, Zhenjiang, Jiangsu, China. ORCID: 0009-0001-7723-066X. Corresponding author: Lianqing Huang (ihwork@163.com).
 
-**Use of AI-assisted tools (disclosure per journal policy).** Manuscript preparation, code development, and data-analysis execution were assisted by AI tools under author direction; all analyses, text, and decisions were reviewed, verified, and approved by the authors, who take full responsibility for the integrity and content of this work.
+**Author contributions**: Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Writing – original draft, Writing – review & editing, Visualization: Lianqing Huang.
+
+**Funding**: This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+
+**Competing interests**: The author declares no competing interests.
+
+**Use of AI-assisted tools (disclosure per journal policy).** Manuscript preparation, code development, and data-analysis execution were assisted by AI tools under author direction; all analyses, text, and decisions were reviewed, verified, and approved by the author, who takes full responsibility for the integrity and content of this work.
 
 ---
 

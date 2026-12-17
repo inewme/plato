@@ -16,4 +16,8 @@ We believe the paper fits eLife's readership at the intersection of aging biolog
 
 Sincerely,
 
-The Authors
+Lianqing Huang
+Independent Researcher, Zhenjiang, Jiangsu, China
+ORCID: 0009-0001-7723-066X
+Corresponding author — ihwork@163.com
+17 December 2026
