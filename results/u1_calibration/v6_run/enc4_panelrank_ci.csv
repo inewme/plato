@@ -1,0 +1,2 @@
+tissue,brk_ci_lo,brk_ci_hi,cand_span,ci_width_over_span,touch_edge,inestimable,censored,boot_pass_frac,frozen_ci_lo,frozen_ci_hi,frozen_boot_pass_frac
+Cortex,0.333,0.467,1.667,0.08038392321535694,True,True,True,1.0,0.333,1.2,0.0

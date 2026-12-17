@@ -1,0 +1,2 @@
+tissue,scoring,dbic_full,break_full,plateau_supported,bootstrap_pass_frac,boot_dbic_median,frozen_dbic,frozen_break,frozen_supported,verdict_flip_vs_frozen
+Cortex,fractional_rank,-19.33,0.333,True,1.0,-19.19,-0.34,1.2,False,True

@@ -1,0 +1,4 @@
+gate,detail
+g1_detection_depth_context,"{""pansci_median_ndet"": 549.0, ""threshold"": 1500.0, ""v24_verdict"": ""FAIL (scheme-invariant data property; context only - not a branch criterion)"", ""pass"": false}"
+g2_fractional_rank_occupancy,"{""median_pansci_samplemeans"": 0.005815203161845927, ""median_enc4_bundlemeans"": 0.03879595547914505, ""abs_median_diff"": 0.03298075231729912, ""span"": 0.07547133276239038, ""pass"": true}"
+g3_seam_jump,"{""v_enc4_2mo_panelrank"": 0.04139289665701134, ""v_pansci_3mo_panelrank"": 0.006604606495319095, ""seam_abs"": 0.03478829016169224, ""max_internal_step"": 0.027927059517034135, ""threshold_3x"": 0.0837811785511024, ""pass"": true}"
