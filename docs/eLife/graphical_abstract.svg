@@ -67,8 +67,8 @@
   <!-- ============ PANEL 2: two-wing CIs ============ -->
   <rect x="428" y="84" width="388" height="560" rx="10" fill="#ffffff" stroke="#d6dfec"/>
   <rect x="428" y="84" width="388" height="42" rx="10" fill="#0e7c7b"/>
-  <text x="622" y="112" text-anchor="middle" class="h1">② MEASURED — two wing CIs</text>
-  <text x="622" y="148" text-anchor="middle" class="small">measured under locked criteria · consistency checks</text>
+  <text x="622" y="112" text-anchor="middle" class="h1">② MEASURED — two wing intervals</text>
+  <text x="622" y="148" text-anchor="middle" class="small">one censored, one exploratory · consistency checks</text>
 
   <!-- liver mini-curve -->
   <text x="444" y="176" class="h2" fill="#0e7c7b">LIVER (GSE58827, 12 ages)</text>
@@ -83,7 +83,7 @@
   <path d="M 460 370 C 505 412, 555 426, 635 426 L 790 426" stroke="#0e7c7b" stroke-width="3.5" fill="none"/>
   <rect x="556" y="438" width="66" height="13" fill="#b23a48" opacity="0.35"/>
   <text x="589" y="466" text-anchor="middle" class="key">onset ≤ 2.0 mo · lower bound 0.833 mo</text>
-  <text x="589" y="484" text-anchor="middle" class="small">grid-censored · bootstrap 100% · descriptive grade</text>
+  <text x="589" y="484" text-anchor="middle" class="small">grid-censored · descriptive grade · scheme-sensitive (§5.5 U1)</text>
 
   <!-- cortex rising -->
   <text x="444" y="516" class="h2" fill="#b23a48">CORTEX (ENCODE4 snRNA)</text>
@@ -92,7 +92,7 @@
   <text x="616" y="566" class="body">brain = latest tissue ≈ 2 mo</text>
 
   <rect x="444" y="600" width="356" height="28" rx="6" fill="#0e7c7b" opacity="0.12"/>
-  <text x="622" y="620" text-anchor="middle" class="body" font-weight="700">wing CIs + cortex direction converge on ≈ 2 mo</text>
+  <text x="622" y="620" text-anchor="middle" class="body" font-weight="700">wing intervals + cortex direction converge on ≈ 2 mo (scheme-conditional)</text>
 
   <!-- ============ PANEL 3: four gates ============ -->
   <rect x="836" y="84" width="388" height="560" rx="10" fill="#ffffff" stroke="#d6dfec"/>
@@ -143,22 +143,22 @@
   <text x="1260" y="288" class="small">first point at 2 mo lands on the mouse completion point</text>
 
   <rect x="1260" y="316" width="344" height="140" rx="8" fill="#fbf3e6" stroke="#ecd9b8"/>
-  <text x="1274" y="342" class="h2">Brain CI blocked twice on public data</text>
+  <text x="1274" y="342" class="h2">Brain CI blocked — three public-data attempts</text>
   <text x="1274" y="366" class="body">density: &lt; 3 measured points in 4–18 mo domain</text>
   <text x="1274" y="386" class="body">scale: cross-modal rank-centering discontinuity</text>
-  <text x="1274" y="410" class="small">ENCODE4 upgrade condition (≥3 points in 2–15 mo)</text>
-  <text x="1274" y="428" class="small">= the audit's upgrade condition coincides with the spec design</text>
+  <text x="1274" y="410" class="small">two incompatibility instances + one calibration re-audit (U1)</text>
+  <text x="1274" y="428" class="small">the audit's upgrade condition coincides with the spec design</text>
 
   <rect x="1260" y="474" width="344" height="146" rx="8" fill="#f2f6fb" stroke="#d6dfec"/>
   <text x="1274" y="500" class="h2">Deliverables</text>
   <text x="1274" y="524" class="body">• three-layer localization + conservative band</text>
-  <text x="1274" y="544" class="body">• two wing CIs — first measured under locked criteria</text>
+  <text x="1274" y="544" class="body">• two wing intervals — first measured under locked criteria</text>
   <text x="1274" y="564" class="body">• tail W — hypothesis-level observable</text>
   <text x="1274" y="584" class="body">• composition evidence pair (bulk is masked)</text>
   <text x="1274" y="604" class="small">all criteria frozen in commits before execution</text>
 
   <!-- footer -->
   <rect x="0" y="656" width="1640" height="56" fill="#14243c"/>
-  <text x="24" y="682" font-family="Segoe UI, Arial" font-size="15" fill="#ffffff">Wording discipline: "found" = first-generation localization (literature-anchored + two wing CIs + conservative band) ·  "cannot" = curve-level direct measurement under locked criteria on public data</text>
+  <text x="24" y="682" font-family="Segoe UI, Arial" font-size="15" fill="#ffffff">Wording discipline: "found" = first-generation localization (literature-anchored + two wing intervals + conservative band) ·  "cannot" = curve-level direct measurement under locked criteria on public data</text>
   <text x="24" y="700" font-family="Segoe UI, Arial" font-size="12.5" fill="#9fb3d1">All preregistrations and per-dataset verdicts: MANIFEST.csv + results/m6_radar/ (sweeps R1–R5)</text>
 </svg>
