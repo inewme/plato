@@ -1,0 +1,295 @@
+[{"stream_name":"stdout","time":5.32923128,"data":"plato_assets loaded: 300 aging_high, 300 aging_low\n"}
+,{"stream_name":"stdout","time":5.431711972,"data":"inputs: /kaggle/input/notebooks/williamhlq/plato-v2-regeneron-fetch/data/GSE314817_mouse_raw_counts_wo_muscle.txt.gz /kaggle/input/notebooks/williamhlq/plato-v2-regeneron-fetch/data/GSE314970_rat_raw_counts_wo_muscle.txt.gz /kaggle/input/notebooks/williamhlq/plato-v2-regeneron-fetch/design_mouse.csv /kaggle/input/notebooks/williamhlq/plato-v2-regeneron-fetch/design_rat.csv\n"}
+,{"stream_name":"stdout","time":5.431770136,"data":"\n"}
+,{"stream_name":"stdout","time":5.431776014,"data":"===== scoring mouse =====\n"}
+,{"stream_name":"stdout","time":16.266638644,"data":"counts: (25113, 2432)\n"}
+,{"stream_name":"stdout","time":16.275002356999998,"data":"mouse coverage: aging_high 286/300, aging_low 285/300\n"}
+,{"stream_name":"stdout","time":22.906533741,"data":"mouse design rows=2432, scored=2432, nan=0\n"}
+,{"stream_name":"stdout","time":22.911523604,"data":"mouse tissues=24, ages=[6.0, 12.0, 18.0, 21.0, 24.0, 27.0], sexes=['F', 'M']\n"}
+,{"stream_name":"stdout","time":22.912767832,"data":"\n"}
+,{"stream_name":"stdout","time":22.912797346,"data":"===== scoring rat =====\n"}
+,{"stream_name":"stdout","time":33.366826603,"data":"counts: (30454, 2160)\n"}
+,{"stream_name":"stdout","time":33.380526144,"data":"rat coverage: aging_high 271/300, aging_low 243/300\n"}
+,{"stream_name":"stdout","time":40.114266525,"data":"rat design rows=2160, scored=2160, nan=0\n"}
+,{"stream_name":"stdout","time":40.115356429,"data":"rat tissues=28, ages=[6.0, 9.0, 12.0, 18.0, 21.0, 24.0, 27.0], sexes=['M']\n"}
+,{"stream_name":"stdout","time":40.255691387,"data":"[mouse adrenal gland F] n=52 d1=3.5 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.376 flags=delta_bic_1brk=3.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.297512078,"data":"[mouse adrenal gland M] n=51 d1=-0.6 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.34 flags=delta_bic_1brk=-0.6\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.332341234,"data":"[mouse bone marrow F] n=52 d1=-1.5 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.687 flags=delta_bic_1brk=-1.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.363305264,"data":"[mouse bone marrow M] n=52 d1=-2.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.431 flags=delta_bic_1brk=-2.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.412896017,"data":"[mouse cerebellum F] n=52 d1=-3.8 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.526 flags=delta_bic_1brk=-3.8\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.443268021,"data":"[mouse cerebellum M] n=52 d1=-2.9 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.586 flags=delta_bic_1brk=-2.9\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.472955755,"data":"[mouse colon F] n=51 d1=2.6 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=-0.059 flags=delta_bic_1brk=2.6\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.512321046,"data":"[mouse colon M] n=52 d1=-3.2 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.079 flags=delta_bic_1brk=-3.2\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.551883023,"data":"[mouse cortex F] n=52 d1=-3.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.194 flags=delta_bic_1brk=-3.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.579754119,"data":"[mouse cortex M] n=52 d1=-1.2 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.364 flags=delta_bic_1brk=-1.2\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.599013337,"data":"[mouse duodenum F] n=52 d1=-3.6 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.251 flags=delta_bic_1brk=-3.6\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.638040014,"data":"[mouse duodenum M] n=52 d1=-0.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.516 flags=delta_bic_1brk=-0.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.680193208,"data":"[mouse femur F] n=47 d1=0.2 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.237 flags=delta_bic_1brk=0.2\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.708457587,"data":"[mouse femur M] n=47 d1=-1.9 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.291 flags=delta_bic_1brk=-1.9\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.736635549,"data":"[mouse gWAT F] n=52 d1=-3.4 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.539 flags=delta_bic_1brk=-3.4\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.769208905,"data":"[mouse gWAT M] n=49 d1=-1.8 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.674 flags=delta_bic_1brk=-1.8\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":40.800402909,"data":"[mouse hippocampus F] n=52 d1=-1.7 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.435 flags=delta_bic_1brk=-1.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.67700229,"data":"[mouse hippocampus M] n=51 d1=8.6 single=1 ratio=-0.693(direction_flip) rep=1 ci=[15.0,19.5] rho=0.384 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":42.711251974,"data":"[mouse hypothalamus F] n=52 d1=-3.5 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.347 flags=delta_bic_1brk=-3.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.750914627,"data":"[mouse hypothalamus M] n=51 d1=-3.7 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.295 flags=delta_bic_1brk=-3.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.774686022,"data":"[mouse ileum F] n=52 d1=-1.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.192 flags=delta_bic_1brk=-1.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.812581374,"data":"[mouse ileum M] n=52 d1=-2.6 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.064 flags=delta_bic_1brk=-2.6\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.850088592,"data":"[mouse jejunum F] n=52 d1=-2.4 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.182 flags=delta_bic_1brk=-2.4\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.881677727,"data":"[mouse jejunum M] n=52 d1=-1.3 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=-0.038 flags=delta_bic_1brk=-1.3\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.921722727,"data":"[mouse kidney F] n=52 d1=3.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.538 flags=delta_bic_1brk=3.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":42.965529715,"data":"[mouse kidney M] n=51 d1=-2.7 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.503 flags=delta_bic_1brk=-2.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":43.000882627,"data":"[mouse left atrium F] n=52 d1=-3.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.472 flags=delta_bic_1brk=-3.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":43.030297467,"data":"[mouse left atrium M] n=52 d1=-3.5 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.328 flags=delta_bic_1brk=-3.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":43.094676621,"data":"[mouse left ventricle F] n=52 d1=-2.5 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.483 flags=delta_bic_1brk=-2.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":43.136357829,"data":"[mouse left ventricle M] n=52 d1=-1.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.322 flags=delta_bic_1brk=-1.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.097559452,"data":"[mouse liver F] n=50 d1=7.6 single=1 ratio=0.052(deceleration) rep=1 ci=[15.0,22.5] rho=0.47 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":45.139982957,"data":"[mouse liver M] n=51 d1=-3.5 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.798 flags=delta_bic_1brk=-3.5\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.171536546,"data":"[mouse lymph node F] n=51 d1=4.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.456 flags=delta_bic_1brk=4.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.228874336,"data":"[mouse lymph node M] n=48 d1=-3.7 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.221 flags=delta_bic_1brk=-3.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.273398083000004,"data":"[mouse pituitary gland F] n=48 d1=-3.7 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.743 flags=delta_bic_1brk=-3.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.312389208,"data":"[mouse pituitary gland M] n=52 d1=-0.3 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.379 flags=delta_bic_1brk=-0.3\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.341909661,"data":"[mouse right atrium F] n=51 d1=-2.6 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.424 flags=delta_bic_1brk=-2.6\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.388843631,"data":"[mouse right atrium M] n=50 d1=-1.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.275 flags=delta_bic_1brk=-1.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.428781477,"data":"[mouse right ventricle F] n=50 d1=3.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.475 flags=delta_bic_1brk=3.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.457595893,"data":"[mouse right ventricle M] n=51 d1=-3.4 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.35 flags=delta_bic_1brk=-3.4\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":45.506699313,"data":"[mouse skin F] n=40 d1=-1.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.212 flags=delta_bic_1brk=-1.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":47.419542787,"data":"[mouse skin M] n=40 d1=7.6 single=1 ratio=-0.734(direction_flip) rep=1 ci=[15.0,22.5] rho=-0.061 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":47.454253661,"data":"[mouse spleen F] n=51 d1=0.3 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.131 flags=delta_bic_1brk=0.3\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":47.495535104,"data":"[mouse spleen M] n=52 d1=2.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=-0.122 flags=delta_bic_1brk=2.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":47.530783659,"data":"[mouse thymus F] n=52 d1=-3.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.758 flags=delta_bic_1brk=-3.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":49.399000348,"data":"[mouse thymus M] n=52 d1=6.1 single=1 ratio=5.247(acceleration) rep=1 ci=[15.0,22.5] rho=0.755 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":51.311638688,"data":"[mouse thyroid gland F] n=50 d1=7.3 single=1 ratio=-0.184(direction_flip) rep=1 ci=[15.0,21.04] rho=0.472 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":51.36346516,"data":"[mouse thyroid gland M] n=51 d1=-3.7 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.712 flags=delta_bic_1brk=-3.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":51.389201906,"data":"[rat Peyer's patch M] n=73 d1=0.2 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.085 flags=delta_bic_1brk=0.2\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":51.433460247,"data":"[rat RPE and choroid M] n=75 d1=-0.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.668 flags=delta_bic_1brk=-0.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":53.861390815,"data":"[rat bone marrow M] n=84 d1=6.2 single=1 ratio=-4.039(direction_flip) rep=1 ci=[10.5,22.5] rho=0.316 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":53.904143248,"data":"[rat cerebellum M] n=82 d1=-1.9 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.24 flags=delta_bic_1brk=-1.9\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":53.957545878,"data":"[rat colon M] n=77 d1=-1.8 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.218 flags=delta_bic_1brk=-1.8\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":56.224657108,"data":"[rat cornea M] n=83 d1=11.7 single=1 ratio=-4.938(direction_flip) rep=1 ci=[19.5,22.5] rho=-0.176 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":56.261266716,"data":"[rat cortex M] n=47 d1=-3.6 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.291 flags=delta_bic_1brk=-3.6\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.630775917,"data":"[rat duodenum M] n=66 d1=7.6 single=1 ratio=-3.897(direction_flip) rep=1 ci=[15.0,22.5] rho=0.082 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":58.684761629,"data":"[rat femur M] n=68 d1=2.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.343 flags=delta_bic_1brk=2.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.712250144,"data":"[rat gWAT M] n=83 d1=-0.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.276 flags=delta_bic_1brk=-0.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.74387877,"data":"[rat hippocampus M] n=85 d1=-3.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.292 flags=delta_bic_1brk=-3.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.799314578,"data":"[rat hypothalamus M] n=78 d1=-0.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.317 flags=delta_bic_1brk=-0.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.841375579,"data":"[rat ileum M] n=71 d1=-1.8 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.521 flags=delta_bic_1brk=-1.8\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.871042957,"data":"[rat iris M] n=80 d1=-1.8 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.189 flags=delta_bic_1brk=-1.8\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.906615748,"data":"[rat jejunum M] n=75 d1=-1.8 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.087 flags=delta_bic_1brk=-1.8\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.92034002,"data":"[rat kidney M] n=57 d1=-3.3 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.537 flags=delta_bic_1brk=-3.3\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":58.987561071,"data":"[rat left atrium M] n=84 d1=-4.3 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.551 flags=delta_bic_1brk=-4.3\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":59.025913343,"data":"[rat left ventricle M] n=85 d1=-2.3 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.68 flags=delta_bic_1brk=-2.3\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":59.052011718,"data":"[rat lens M] n=83 d1=-4.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.3 flags=delta_bic_1brk=-4.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":59.0943848,"data":"[rat liver M] n=77 d1=0.6 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.551 flags=delta_bic_1brk=0.6\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":59.122085227,"data":"[rat lymph node M] n=73 d1=-1.9 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.286 flags=delta_bic_1brk=-1.9\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":61.599133894,"data":"[rat retina M] n=85 d1=9.3 single=1 ratio=-4.294(direction_flip) rep=1 ci=[15.0,22.5] rho=0.318 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":61.628900898,"data":"[rat right atrium M] n=82 d1=-1.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.309 flags=delta_bic_1brk=-1.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":61.692905693,"data":"[rat right ventricle M] n=80 d1=-2.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.387 flags=delta_bic_1brk=-2.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":61.756388627,"data":"[rat spinal cord M] n=85 d1=-3.7 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.607 flags=delta_bic_1brk=-3.7\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":61.795941575,"data":"[rat spleen M] n=85 d1=5.0 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=-0.003 flags=delta_bic_1brk=5.0\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":64.133220061,"data":"[rat thymus M] n=77 d1=9.3 single=1 ratio=-2.818(direction_flip) rep=1 ci=[22.5,22.5] rho=0.533 flags=touch_edge=False; too_wide=False\n"}
+,{"stream_name":"stdout","time":64.17807801,"data":"[rat trabecular meshwork M] n=80 d1=0.1 single=0 ratio=nan(NA) rep=0 ci=[nan,nan] rho=0.336 flags=delta_bic_1brk=0.1\u003c6 (near-linear)\n"}
+,{"stream_name":"stdout","time":64.219352359,"data":"\n"}
+,{"stream_name":"stdout","time":64.219378235,"data":"=== SUMMARY ===\n"}
+,{"stream_name":"stdout","time":64.219383932,"data":"{\n"}
+,{"stream_name":"stdout","time":64.219388298,"data":" \"n_cells\": 76,\n"}
+,{"stream_name":"stdout","time":64.219392376,"data":" \"coverage\": {\n"}
+,{"stream_name":"stdout","time":64.219396638,"data":"  \"mouse\": {\n"}
+,{"stream_name":"stdout","time":64.219400776,"data":"   \"aging_high\": 286,\n"}
+,{"stream_name":"stdout","time":64.219404854,"data":"   \"aging_low\": 285,\n"}
+,{"stream_name":"stdout","time":64.219408694,"data":"   \"n_genes_matrix\": 25113\n"}
+,{"stream_name":"stdout","time":64.219413103,"data":"  },\n"}
+,{"stream_name":"stdout","time":64.219417026,"data":"  \"rat\": {\n"}
+,{"stream_name":"stdout","time":64.219420885,"data":"   \"aging_high\": 271,\n"}
+,{"stream_name":"stdout","time":64.219424598,"data":"   \"aging_low\": 243,\n"}
+,{"stream_name":"stdout","time":64.219428294,"data":"   \"n_genes_matrix\": 30454\n"}
+,{"stream_name":"stdout","time":64.219432399,"data":"  }\n"}
+,{"stream_name":"stdout","time":64.219435645,"data":" },\n"}
+,{"stream_name":"stdout","time":64.219439135,"data":" \"endpoints\": {\n"}
+,{"stream_name":"stdout","time":64.219443098,"data":"  \"E1_near_linear\": {\n"}
+,{"stream_name":"stdout","time":64.219445714,"data":"   \"mouse_M\": {\n"}
+,{"stream_name":"stdout","time":64.219448197,"data":"    \"n_tissues\": 24,\n"}
+,{"stream_name":"stdout","time":64.219450706,"data":"    \"n_single_turn\": 3,\n"}
+,{"stream_name":"stdout","time":64.219453175,"data":"    \"single_turn_tissues\": [\n"}
+,{"stream_name":"stdout","time":64.21945573,"data":"     \"hippocampus\",\n"}
+,{"stream_name":"stdout","time":64.21945821,"data":"     \"skin\",\n"}
+,{"stream_name":"stdout","time":64.219460632,"data":"     \"thymus\"\n"}
+,{"stream_name":"stdout","time":64.219463264,"data":"    ],\n"}
+,{"stream_name":"stdout","time":64.219465746,"data":"    \"n_reportable\": 3\n"}
+,{"stream_name":"stdout","time":64.21946825,"data":"   },\n"}
+,{"stream_name":"stdout","time":64.219470654,"data":"   \"mouse_F\": {\n"}
+,{"stream_name":"stdout","time":64.219473175,"data":"    \"n_tissues\": 24,\n"}
+,{"stream_name":"stdout","time":64.219476843,"data":"    \"n_single_turn\": 2,\n"}
+,{"stream_name":"stdout","time":64.219480415,"data":"    \"single_turn_tissues\": [\n"}
+,{"stream_name":"stdout","time":64.219483972,"data":"     \"liver\",\n"}
+,{"stream_name":"stdout","time":64.219488094,"data":"     \"thyroid gland\"\n"}
+,{"stream_name":"stdout","time":64.219492038,"data":"    ],\n"}
+,{"stream_name":"stdout","time":64.219495992,"data":"    \"n_reportable\": 2\n"}
+,{"stream_name":"stdout","time":64.219499602,"data":"   },\n"}
+,{"stream_name":"stdout","time":64.219502764,"data":"   \"rat_M\": {\n"}
+,{"stream_name":"stdout","time":64.219517563,"data":"    \"n_tissues\": 28,\n"}
+,{"stream_name":"stdout","time":64.219521658,"data":"    \"n_single_turn\": 5,\n"}
+,{"stream_name":"stdout","time":64.219525521,"data":"    \"single_turn_tissues\": [\n"}
+,{"stream_name":"stdout","time":64.21952987,"data":"     \"bone marrow\",\n"}
+,{"stream_name":"stdout","time":64.219534075,"data":"     \"cornea\",\n"}
+,{"stream_name":"stdout","time":64.21953783,"data":"     \"duodenum\",\n"}
+,{"stream_name":"stdout","time":64.219541805,"data":"     \"retina\",\n"}
+,{"stream_name":"stdout","time":64.219545541,"data":"     \"thymus\"\n"}
+,{"stream_name":"stdout","time":64.219549299,"data":"    ],\n"}
+,{"stream_name":"stdout","time":64.219552685,"data":"    \"n_reportable\": 5\n"}
+,{"stream_name":"stdout","time":64.219556724,"data":"   }\n"}
+,{"stream_name":"stdout","time":64.219625934,"data":"  },\n"}
+,{"stream_name":"stdout","time":64.219630991,"data":"  \"E2_liver\": {\n"}
+,{"stream_name":"stdout","time":64.219634818,"data":"   \"mouse_M\": [\n"}
+,{"stream_name":"stdout","time":64.219638844,"data":"    {\n"}
+,{"stream_name":"stdout","time":64.219642499,"data":"     \"species\": \"mouse\",\n"}
+,{"stream_name":"stdout","time":64.219646746,"data":"     \"tissue\": \"liver\",\n"}
+,{"stream_name":"stdout","time":64.219650826,"data":"     \"sex\": \"M\",\n"}
+,{"stream_name":"stdout","time":64.219654937,"data":"     \"role\": \"primary\",\n"}
+,{"stream_name":"stdout","time":64.219658872,"data":"     \"n_obs\": 51,\n"}
+,{"stream_name":"stdout","time":64.219662711,"data":"     \"n_ages\": 6,\n"}
+,{"stream_name":"stdout","time":64.219666525,"data":"     \"n_min_per_age\": 7,\n"}
+,{"stream_name":"stdout","time":64.219670329,"data":"     \"n_max_per_age\": 10,\n"}
+,{"stream_name":"stdout","time":64.21967377,"data":"     \"lin_slope\": 53.1403,\n"}
+,{"stream_name":"stdout","time":64.219678118,"data":"     \"lin_bic\": 603.83,\n"}
+,{"stream_name":"stdout","time":64.219682185,"data":"     \"delta_bic_1brk\": -3.5,\n"}
+,{"stream_name":"stdout","time":64.219686271,"data":"     \"single_turn\": 0,\n"}
+,{"stream_name":"stdout","time":64.219690632,"data":"     \"s1\": NaN,\n"}
+,{"stream_name":"stdout","time":64.21969433,"data":"     \"s2\": NaN,\n"}
+,{"stream_name":"stdout","time":64.21969811,"data":"     \"slope_ratio\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219702006,"data":"     \"ratio_class\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.219705846,"data":"     \"ratio_ci\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.219709686,"data":"     \"s1_ci\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.219713598,"data":"     \"boot_success\": NaN,\n"}
+,{"stream_name":"stdout","time":64.21971741,"data":"     \"t_ci_low\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219721276,"data":"     \"t_ci_high\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219725075,"data":"     \"t_reportable\": 0,\n"}
+,{"stream_name":"stdout","time":64.219728875,"data":"     \"t_ci_flags\": \"delta_bic_1brk=-3.5\u003c6 (near-linear)\",\n"}
+,{"stream_name":"stdout","time":64.219733496,"data":"     \"hpd\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.219737383,"data":"     \"delta_bic_2brk\": -4.4,\n"}
+,{"stream_name":"stdout","time":64.219741478,"data":"     \"n_valid_grid_1brk\": 3,\n"}
+,{"stream_name":"stdout","time":64.219745341,"data":"     \"n_valid_grid_2brk\": 1,\n"}
+,{"stream_name":"stdout","time":64.219749065,"data":"     \"dual_note\": \"constrained\",\n"}
+,{"stream_name":"stdout","time":64.219753286,"data":"     \"spearman_rho\": 0.798,\n"}
+,{"stream_name":"stdout","time":64.21976242,"data":"     \"spearman_p\": \"2.24e-12\"\n"}
+,{"stream_name":"stdout","time":64.219766271,"data":"    }\n"}
+,{"stream_name":"stdout","time":64.219769973,"data":"   ],\n"}
+,{"stream_name":"stdout","time":64.219773408,"data":"   \"mouse_F\": [\n"}
+,{"stream_name":"stdout","time":64.219777875,"data":"    {\n"}
+,{"stream_name":"stdout","time":64.219781775,"data":"     \"species\": \"mouse\",\n"}
+,{"stream_name":"stdout","time":64.219785872,"data":"     \"tissue\": \"liver\",\n"}
+,{"stream_name":"stdout","time":64.219789501,"data":"     \"sex\": \"F\",\n"}
+,{"stream_name":"stdout","time":64.219793545,"data":"     \"role\": \"secondary\",\n"}
+,{"stream_name":"stdout","time":64.219797241,"data":"     \"n_obs\": 50,\n"}
+,{"stream_name":"stdout","time":64.219801048,"data":"     \"n_ages\": 6,\n"}
+,{"stream_name":"stdout","time":64.219804787,"data":"     \"n_min_per_age\": 7,\n"}
+,{"stream_name":"stdout","time":64.219809046,"data":"     \"n_max_per_age\": 10,\n"}
+,{"stream_name":"stdout","time":64.219812908,"data":"     \"lin_slope\": 33.1635,\n"}
+,{"stream_name":"stdout","time":64.219816805,"data":"     \"lin_bic\": 582.83,\n"}
+,{"stream_name":"stdout","time":64.219820586,"data":"     \"delta_bic_1brk\": 7.6,\n"}
+,{"stream_name":"stdout","time":64.219824633,"data":"     \"single_turn\": 1,\n"}
+,{"stream_name":"stdout","time":64.219828396,"data":"     \"s1\": 106.4798,\n"}
+,{"stream_name":"stdout","time":64.21983229,"data":"     \"s2\": 5.5377,\n"}
+,{"stream_name":"stdout","time":64.219836128,"data":"     \"slope_ratio\": 0.052,\n"}
+,{"stream_name":"stdout","time":64.219840284,"data":"     \"ratio_class\": \"deceleration\",\n"}
+,{"stream_name":"stdout","time":64.219846633,"data":"     \"ratio_ci\": \"(-2.057,0.269)\",\n"}
+,{"stream_name":"stdout","time":64.219850002,"data":"     \"s1_ci\": \"(41.87,112.48)\",\n"}
+,{"stream_name":"stdout","time":64.219853951,"data":"     \"boot_success\": 1.0,\n"}
+,{"stream_name":"stdout","time":64.219857662,"data":"     \"t_ci_low\": 15.0,\n"}
+,{"stream_name":"stdout","time":64.219861435,"data":"     \"t_ci_high\": 22.5,\n"}
+,{"stream_name":"stdout","time":64.219865391,"data":"     \"t_reportable\": 1,\n"}
+,{"stream_name":"stdout","time":64.219869409,"data":"     \"t_ci_flags\": \"touch_edge=False; too_wide=False\",\n"}
+,{"stream_name":"stdout","time":64.2198737,"data":"     \"hpd\": \"[15.0,22.5]\",\n"}
+,{"stream_name":"stdout","time":64.219877892,"data":"     \"delta_bic_2brk\": 6.9,\n"}
+,{"stream_name":"stdout","time":64.219881886,"data":"     \"n_valid_grid_1brk\": 3,\n"}
+,{"stream_name":"stdout","time":64.219885394,"data":"     \"n_valid_grid_2brk\": 1,\n"}
+,{"stream_name":"stdout","time":64.219889293,"data":"     \"dual_note\": \"constrained\",\n"}
+,{"stream_name":"stdout","time":64.219893206,"data":"     \"spearman_rho\": 0.47,\n"}
+,{"stream_name":"stdout","time":64.21989712,"data":"     \"spearman_p\": \"5.65e-04\"\n"}
+,{"stream_name":"stdout","time":64.219901086,"data":"    }\n"}
+,{"stream_name":"stdout","time":64.21990501,"data":"   ],\n"}
+,{"stream_name":"stdout","time":64.219908683,"data":"   \"rat_M\": [\n"}
+,{"stream_name":"stdout","time":64.219912507,"data":"    {\n"}
+,{"stream_name":"stdout","time":64.219916146,"data":"     \"species\": \"rat\",\n"}
+,{"stream_name":"stdout","time":64.219920032,"data":"     \"tissue\": \"liver\",\n"}
+,{"stream_name":"stdout","time":64.219923885,"data":"     \"sex\": \"M\",\n"}
+,{"stream_name":"stdout","time":64.219927626,"data":"     \"role\": \"secondary\",\n"}
+,{"stream_name":"stdout","time":64.219935028,"data":"     \"n_obs\": 77,\n"}
+,{"stream_name":"stdout","time":64.219939084,"data":"     \"n_ages\": 7,\n"}
+,{"stream_name":"stdout","time":64.219942834,"data":"     \"n_min_per_age\": 6,\n"}
+,{"stream_name":"stdout","time":64.219945321,"data":"     \"n_max_per_age\": 12,\n"}
+,{"stream_name":"stdout","time":64.219948896,"data":"     \"lin_slope\": 12.6417,\n"}
+,{"stream_name":"stdout","time":64.219952605,"data":"     \"lin_bic\": 771.92,\n"}
+,{"stream_name":"stdout","time":64.219956315,"data":"     \"delta_bic_1brk\": 0.6,\n"}
+,{"stream_name":"stdout","time":64.219960322,"data":"     \"single_turn\": 0,\n"}
+,{"stream_name":"stdout","time":64.219964206,"data":"     \"s1\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219968455,"data":"     \"s2\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219972398,"data":"     \"slope_ratio\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219976456,"data":"     \"ratio_class\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.21998063,"data":"     \"ratio_ci\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.219984001,"data":"     \"s1_ci\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.219987796,"data":"     \"boot_success\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219991584,"data":"     \"t_ci_low\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219995616,"data":"     \"t_ci_high\": NaN,\n"}
+,{"stream_name":"stdout","time":64.219999701,"data":"     \"t_reportable\": 0,\n"}
+,{"stream_name":"stdout","time":64.220003563,"data":"     \"t_ci_flags\": \"delta_bic_1brk=0.6\u003c6 (near-linear)\",\n"}
+,{"stream_name":"stdout","time":64.220007678,"data":"     \"hpd\": \"NA\",\n"}
+,{"stream_name":"stdout","time":64.220011563,"data":"     \"delta_bic_2brk\": -2.0,\n"}
+,{"stream_name":"stdout","time":64.220015589,"data":"     \"n_valid_grid_1brk\": 4,\n"}
+,{"stream_name":"stdout","time":64.220019454,"data":"     \"n_valid_grid_2brk\": 3,\n"}
+,{"stream_name":"stdout","time":64.220023379,"data":"     \"dual_note\": \"constrained\",\n"}
+,{"stream_name":"stdout","time":64.220027305,"data":"     \"spearman_rho\": 0.551,\n"}
+,{"stream_name":"stdout","time":64.220031456,"data":"     \"spearman_p\": \"2.07e-07\"\n"}
+,{"stream_name":"stdout","time":64.220035707,"data":"    }\n"}
+,{"stream_name":"stdout","time":64.220038298,"data":"   ]\n"}
+,{"stream_name":"stdout","time":64.220041237,"data":"  },\n"}
+,{"stream_name":"stdout","time":64.220044902,"data":"  \"E3_sex_consistency\": {\n"}
+,{"stream_name":"stdout","time":64.220048733,"data":"   \"n_common_tissues\": 24,\n"}
+,{"stream_name":"stdout","time":64.220052755,"data":"   \"single_turn_agreement\": 0.7916666666666666,\n"}
+,{"stream_name":"stdout","time":64.220057012,"data":"   \"linear_slope_sign_agreement\": 0.9166666666666666,\n"}
+,{"stream_name":"stdout","time":64.220061287,"data":"   \"delta_bic_cross_tissue_spearman\": -0.331,\n"}
+,{"stream_name":"stdout","time":64.220065671,"data":"   \"slope_ratio_cross_tissue_spearman\": null,\n"}
+,{"stream_name":"stdout","time":64.220069506,"data":"   \"n_slope_ratio_both\": 0\n"}
+,{"stream_name":"stdout","time":64.220073603,"data":"  },\n"}
+,{"stream_name":"stdout","time":64.220077494,"data":"  \"E4_species_consistency\": {\n"}
+,{"stream_name":"stdout","time":64.220081471,"data":"   \"n_common_tissues\": 20,\n"}
+,{"stream_name":"stdout","time":64.220085325,"data":"   \"common_tissues\": [\n"}
+,{"stream_name":"stdout","time":64.220089077,"data":"    \"bone marrow\",\n"}
+,{"stream_name":"stdout","time":64.220097622,"data":"    \"cerebellum\",\n"}
+,{"stream_name":"stdout","time":64.220105552,"data":"    \"colon\",\n"}
+,{"stream_name":"stdout","time":64.220109533,"data":"    \"cortex\",\n"}
+,{"stream_name":"stdout","time":64.220113307,"data":"    \"duodenum\",\n"}
+,{"stream_name":"stdout","time":64.220117226,"data":"    \"femur\",\n"}
+,{"stream_name":"stdout","time":64.220120994,"data":"    \"gWAT\",\n"}
+,{"stream_name":"stdout","time":64.220124752,"data":"    \"hippocampus\",\n"}
+,{"stream_name":"stdout","time":64.220128478,"data":"    \"hypothalamus\",\n"}
+,{"stream_name":"stdout","time":64.220132283,"data":"    \"ileum\",\n"}
+,{"stream_name":"stdout","time":64.220136107,"data":"    \"jejunum\",\n"}
+,{"stream_name":"stdout","time":64.220139738,"data":"    \"kidney\",\n"}
+,{"stream_name":"stdout","time":64.220143222,"data":"    \"left atrium\",\n"}
+,{"stream_name":"stdout","time":64.220146825,"data":"    \"left ventricle\",\n"}
+,{"stream_name":"stdout","time":64.220150323,"data":"    \"liver\",\n"}
+,{"stream_name":"stdout","time":64.220154024,"data":"    \"lymph node\",\n"}
+,{"stream_name":"stdout","time":64.220157889,"data":"    \"right atrium\",\n"}
+,{"stream_name":"stdout","time":64.220161936,"data":"    \"right ventricle\",\n"}
+,{"stream_name":"stdout","time":64.220165869,"data":"    \"spleen\",\n"}
+,{"stream_name":"stdout","time":64.220169766,"data":"    \"thymus\"\n"}
+,{"stream_name":"stdout","time":64.22017336,"data":"   ],\n"}
+,{"stream_name":"stdout","time":64.220177117,"data":"   \"single_turn_agreement\": 0.85,\n"}
+,{"stream_name":"stdout","time":64.220181036,"data":"   \"linear_slope_sign_agreement\": 0.95,\n"}
+,{"stream_name":"stdout","time":64.220184896,"data":"   \"delta_bic_cross_tissue_spearman\": 0.253\n"}
+,{"stream_name":"stdout","time":64.220188791,"data":"  },\n"}
+,{"stream_name":"stdout","time":64.220192802,"data":"  \"E5_dual\": {\n"}
+,{"stream_name":"stdout","time":64.220197098,"data":"   \"note\": \"2-brk constrained by design; delta_bic_2brk recorded only\",\n"}
+,{"stream_name":"stdout","time":64.220201257,"data":"   \"n_valid_grid_2brk_mouse\": 1,\n"}
+,{"stream_name":"stdout","time":64.220205166,"data":"   \"n_valid_grid_2brk_rat\": 3\n"}
+,{"stream_name":"stdout","time":64.220208971,"data":"  }\n"}
+,{"stream_name":"stdout","time":64.220212533,"data":" }\n"}
+,{"stream_name":"stdout","time":64.220216333,"data":"}\n"}
+,{"stream_name":"stdout","time":64.220220035,"data":"DONE\n"}
+,{"stream_name":"stderr","time":67.572723054,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":67.572761025,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":67.963383508,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":67.963418539,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":70.171769911,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":71.625713962,"data":"[NbConvertApp] Writing 356817 bytes to __results__.html\n"}
+]

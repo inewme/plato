@@ -1,0 +1,195 @@
+{
+ "n_cells": 76,
+ "coverage": {
+  "mouse": {
+   "aging_high": 286,
+   "aging_low": 285,
+   "n_genes_matrix": 25113
+  },
+  "rat": {
+   "aging_high": 271,
+   "aging_low": 243,
+   "n_genes_matrix": 30454
+  }
+ },
+ "endpoints": {
+  "E1_near_linear": {
+   "mouse_M": {
+    "n_tissues": 24,
+    "n_single_turn": 3,
+    "single_turn_tissues": [
+     "hippocampus",
+     "skin",
+     "thymus"
+    ],
+    "n_reportable": 3
+   },
+   "mouse_F": {
+    "n_tissues": 24,
+    "n_single_turn": 2,
+    "single_turn_tissues": [
+     "liver",
+     "thyroid gland"
+    ],
+    "n_reportable": 2
+   },
+   "rat_M": {
+    "n_tissues": 28,
+    "n_single_turn": 5,
+    "single_turn_tissues": [
+     "bone marrow",
+     "cornea",
+     "duodenum",
+     "retina",
+     "thymus"
+    ],
+    "n_reportable": 5
+   }
+  },
+  "E2_liver": {
+   "mouse_M": [
+    {
+     "species": "mouse",
+     "tissue": "liver",
+     "sex": "M",
+     "role": "primary",
+     "n_obs": 51,
+     "n_ages": 6,
+     "n_min_per_age": 7,
+     "n_max_per_age": 10,
+     "lin_slope": 53.1403,
+     "lin_bic": 603.83,
+     "delta_bic_1brk": -3.5,
+     "single_turn": 0,
+     "s1": NaN,
+     "s2": NaN,
+     "slope_ratio": NaN,
+     "ratio_class": "NA",
+     "ratio_ci": "NA",
+     "s1_ci": "NA",
+     "boot_success": NaN,
+     "t_ci_low": NaN,
+     "t_ci_high": NaN,
+     "t_reportable": 0,
+     "t_ci_flags": "delta_bic_1brk=-3.5<6 (near-linear)",
+     "hpd": "NA",
+     "delta_bic_2brk": -4.4,
+     "n_valid_grid_1brk": 3,
+     "n_valid_grid_2brk": 1,
+     "dual_note": "constrained",
+     "spearman_rho": 0.798,
+     "spearman_p": "2.24e-12"
+    }
+   ],
+   "mouse_F": [
+    {
+     "species": "mouse",
+     "tissue": "liver",
+     "sex": "F",
+     "role": "secondary",
+     "n_obs": 50,
+     "n_ages": 6,
+     "n_min_per_age": 7,
+     "n_max_per_age": 10,
+     "lin_slope": 33.1635,
+     "lin_bic": 582.83,
+     "delta_bic_1brk": 7.6,
+     "single_turn": 1,
+     "s1": 106.4798,
+     "s2": 5.5377,
+     "slope_ratio": 0.052,
+     "ratio_class": "deceleration",
+     "ratio_ci": "(-2.057,0.269)",
+     "s1_ci": "(41.87,112.48)",
+     "boot_success": 1.0,
+     "t_ci_low": 15.0,
+     "t_ci_high": 22.5,
+     "t_reportable": 1,
+     "t_ci_flags": "touch_edge=False; too_wide=False",
+     "hpd": "[15.0,22.5]",
+     "delta_bic_2brk": 6.9,
+     "n_valid_grid_1brk": 3,
+     "n_valid_grid_2brk": 1,
+     "dual_note": "constrained",
+     "spearman_rho": 0.47,
+     "spearman_p": "5.65e-04"
+    }
+   ],
+   "rat_M": [
+    {
+     "species": "rat",
+     "tissue": "liver",
+     "sex": "M",
+     "role": "secondary",
+     "n_obs": 77,
+     "n_ages": 7,
+     "n_min_per_age": 6,
+     "n_max_per_age": 12,
+     "lin_slope": 12.6417,
+     "lin_bic": 771.92,
+     "delta_bic_1brk": 0.6,
+     "single_turn": 0,
+     "s1": NaN,
+     "s2": NaN,
+     "slope_ratio": NaN,
+     "ratio_class": "NA",
+     "ratio_ci": "NA",
+     "s1_ci": "NA",
+     "boot_success": NaN,
+     "t_ci_low": NaN,
+     "t_ci_high": NaN,
+     "t_reportable": 0,
+     "t_ci_flags": "delta_bic_1brk=0.6<6 (near-linear)",
+     "hpd": "NA",
+     "delta_bic_2brk": -2.0,
+     "n_valid_grid_1brk": 4,
+     "n_valid_grid_2brk": 3,
+     "dual_note": "constrained",
+     "spearman_rho": 0.551,
+     "spearman_p": "2.07e-07"
+    }
+   ]
+  },
+  "E3_sex_consistency": {
+   "n_common_tissues": 24,
+   "single_turn_agreement": 0.7916666666666666,
+   "linear_slope_sign_agreement": 0.9166666666666666,
+   "delta_bic_cross_tissue_spearman": -0.331,
+   "slope_ratio_cross_tissue_spearman": null,
+   "n_slope_ratio_both": 0
+  },
+  "E4_species_consistency": {
+   "n_common_tissues": 20,
+   "common_tissues": [
+    "bone marrow",
+    "cerebellum",
+    "colon",
+    "cortex",
+    "duodenum",
+    "femur",
+    "gWAT",
+    "hippocampus",
+    "hypothalamus",
+    "ileum",
+    "jejunum",
+    "kidney",
+    "left atrium",
+    "left ventricle",
+    "liver",
+    "lymph node",
+    "right atrium",
+    "right ventricle",
+    "spleen",
+    "thymus"
+   ],
+   "single_turn_agreement": 0.85,
+   "linear_slope_sign_agreement": 0.95,
+   "delta_bic_cross_tissue_spearman": 0.253
+  },
+  "E5_dual": {
+   "note": "2-brk constrained by design; delta_bic_2brk recorded only",
+   "n_valid_grid_2brk_mouse": 1,
+   "n_valid_grid_2brk_rat": 3
+  }
+ }
+}

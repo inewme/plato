@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-v2-regeneron-fetch",
+  "title": "plato-v2-regeneron-fetch",
+  "code_file": "v2_regeneron_fetch.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

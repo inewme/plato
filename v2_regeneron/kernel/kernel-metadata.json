@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/plato-v2-regeneron-replication",
+  "title": "plato-v2-regeneron-replication",
+  "code_file": "v2_regeneron_replication.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["williamhlq/plato-plateau-assets", "williamhlq/plato-v2-regeneron-fetch"],
+  "model_sources": []
+}

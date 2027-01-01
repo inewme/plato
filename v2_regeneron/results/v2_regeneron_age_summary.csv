@@ -1,0 +1,483 @@
+species,tissue,sex,age_months,n,mean,sem
+mouse,adrenal gland,F,6.0,8,853.551,101.804
+mouse,adrenal gland,F,12.0,8,585.274,97.458
+mouse,adrenal gland,F,18.0,8,804.116,62.89
+mouse,adrenal gland,F,21.0,8,870.816,67.185
+mouse,adrenal gland,F,24.0,10,907.04,160.087
+mouse,adrenal gland,F,27.0,10,1168.328,91.718
+mouse,adrenal gland,M,6.0,8,878.483,80.453
+mouse,adrenal gland,M,12.0,8,1191.893,110.835
+mouse,adrenal gland,M,18.0,8,1181.91,95.953
+mouse,adrenal gland,M,21.0,7,1318.778,57.982
+mouse,adrenal gland,M,24.0,10,1308.691,67.587
+mouse,adrenal gland,M,27.0,10,1210.135,125.044
+mouse,bone marrow,F,6.0,8,1001.266,31.548
+mouse,bone marrow,F,12.0,8,1206.67,40.921
+mouse,bone marrow,F,18.0,8,1218.836,26.035
+mouse,bone marrow,F,21.0,8,1312.662,27.865
+mouse,bone marrow,F,24.0,10,1269.213,39.179
+mouse,bone marrow,F,27.0,10,1444.28,67.456
+mouse,bone marrow,M,6.0,8,1064.302,36.696
+mouse,bone marrow,M,12.0,8,1244.321,40.34
+mouse,bone marrow,M,18.0,8,1264.174,47.184
+mouse,bone marrow,M,21.0,8,1279.523,48.22
+mouse,bone marrow,M,24.0,10,1281.982,65.199
+mouse,bone marrow,M,27.0,10,1366.457,62.081
+mouse,cerebellum,F,6.0,8,134.572,37.258
+mouse,cerebellum,F,12.0,8,234.393,48.534
+mouse,cerebellum,F,18.0,8,243.601,60.206
+mouse,cerebellum,F,21.0,8,363.379,34.25
+mouse,cerebellum,F,24.0,10,304.37,50.06
+mouse,cerebellum,F,27.0,10,392.098,41.942
+mouse,cerebellum,M,6.0,8,78.51,30.776
+mouse,cerebellum,M,12.0,8,189.141,41.313
+mouse,cerebellum,M,18.0,8,142.778,30.302
+mouse,cerebellum,M,21.0,8,260.793,59.687
+mouse,cerebellum,M,24.0,10,311.155,31.183
+mouse,cerebellum,M,27.0,10,274.226,17.877
+mouse,colon,F,6.0,8,77.271,97.125
+mouse,colon,F,12.0,8,7.543,59.537
+mouse,colon,F,18.0,8,155.022,76.058
+mouse,colon,F,21.0,8,165.018,69.325
+mouse,colon,F,24.0,9,173.729,52.992
+mouse,colon,F,27.0,10,-16.564,46.72
+mouse,colon,M,6.0,8,59.507,62.286
+mouse,colon,M,12.0,8,108.965,49.089
+mouse,colon,M,18.0,8,18.636,44.059
+mouse,colon,M,21.0,8,71.617,44.961
+mouse,colon,M,24.0,10,167.947,74.163
+mouse,colon,M,27.0,10,106.16,63.855
+mouse,cortex,F,6.0,8,465.711,39.275
+mouse,cortex,F,12.0,8,579.74,38.901
+mouse,cortex,F,18.0,8,405.681,51.628
+mouse,cortex,F,21.0,8,602.603,32.778
+mouse,cortex,F,24.0,10,543.66,43.652
+mouse,cortex,F,27.0,10,558.526,46.437
+mouse,cortex,M,6.0,8,455.198,26.65
+mouse,cortex,M,12.0,8,504.295,36.761
+mouse,cortex,M,18.0,8,508.968,44.877
+mouse,cortex,M,21.0,8,494.827,39.254
+mouse,cortex,M,24.0,10,566.848,45.837
+mouse,cortex,M,27.0,10,635.603,55.569
+mouse,duodenum,F,6.0,8,-302.853,83.929
+mouse,duodenum,F,12.0,8,-231.05,30.347
+mouse,duodenum,F,18.0,8,-192.756,61.099
+mouse,duodenum,F,21.0,8,-220.441,58.743
+mouse,duodenum,F,24.0,10,-175.941,66.88
+mouse,duodenum,F,27.0,10,-109.66,67.388
+mouse,duodenum,M,6.0,8,-365.183,45.546
+mouse,duodenum,M,12.0,8,-111.091,109.548
+mouse,duodenum,M,18.0,8,-316.227,63.806
+mouse,duodenum,M,21.0,8,-204.747,76.434
+mouse,duodenum,M,24.0,10,-27.487,66.816
+mouse,duodenum,M,27.0,10,49.821,70.104
+mouse,femur,F,6.0,8,1276.293,94.613
+mouse,femur,F,12.0,8,1487.832,68.675
+mouse,femur,F,18.0,8,1403.115,77.511
+mouse,femur,F,21.0,8,1522.335,106.577
+mouse,femur,F,24.0,10,1654.063,114.386
+mouse,femur,F,27.0,5,1367.508,81.836
+mouse,femur,M,6.0,8,1190.431,75.946
+mouse,femur,M,12.0,8,1159.812,189.596
+mouse,femur,M,18.0,7,1413.973,92.722
+mouse,femur,M,21.0,8,1374.554,69.334
+mouse,femur,M,24.0,10,1436.708,64.985
+mouse,femur,M,27.0,6,1280.774,115.992
+mouse,gWAT,F,6.0,8,1399.918,61.722
+mouse,gWAT,F,12.0,8,1623.624,69.033
+mouse,gWAT,F,18.0,8,1796.524,112.907
+mouse,gWAT,F,21.0,8,1848.327,99.698
+mouse,gWAT,F,24.0,10,1751.105,82.987
+mouse,gWAT,F,27.0,10,2008.742,78.704
+mouse,gWAT,M,6.0,8,1222.755,107.434
+mouse,gWAT,M,12.0,7,1603.412,70.492
+mouse,gWAT,M,18.0,8,1558.612,62.064
+mouse,gWAT,M,21.0,7,1741.706,105.037
+mouse,gWAT,M,24.0,10,1858.264,94.518
+mouse,gWAT,M,27.0,9,2116.851,145.52
+mouse,hippocampus,F,6.0,8,453.772,49.365
+mouse,hippocampus,F,12.0,8,408.916,58.45
+mouse,hippocampus,F,18.0,8,484.478,47.802
+mouse,hippocampus,F,21.0,8,532.614,68.272
+mouse,hippocampus,F,24.0,10,614.553,44.998
+mouse,hippocampus,F,27.0,10,593.804,38.718
+mouse,hippocampus,M,6.0,8,454.643,34.884
+mouse,hippocampus,M,12.0,8,280.878,55.072
+mouse,hippocampus,M,18.0,8,341.982,37.472
+mouse,hippocampus,M,21.0,8,463.369,72.494
+mouse,hippocampus,M,24.0,10,528.951,32.157
+mouse,hippocampus,M,27.0,9,522.236,47.951
+mouse,hypothalamus,F,6.0,8,351.877,49.791
+mouse,hypothalamus,F,12.0,8,444.657,33.917
+mouse,hypothalamus,F,18.0,8,461.52,74.744
+mouse,hypothalamus,F,21.0,8,536.495,66.704
+mouse,hypothalamus,F,24.0,10,484.773,35.93
+mouse,hypothalamus,F,27.0,10,539.295,35.702
+mouse,hypothalamus,M,6.0,8,320.294,51.22
+mouse,hypothalamus,M,12.0,8,385.493,24.785
+mouse,hypothalamus,M,18.0,7,389.264,64.229
+mouse,hypothalamus,M,21.0,8,379.009,45.274
+mouse,hypothalamus,M,24.0,10,458.384,39.63
+mouse,hypothalamus,M,27.0,10,450.326,51.488
+mouse,ileum,F,6.0,8,-186.296,88.004
+mouse,ileum,F,12.0,8,-24.329,47.19
+mouse,ileum,F,18.0,8,94.451,101.352
+mouse,ileum,F,21.0,8,4.01,80.411
+mouse,ileum,F,24.0,10,-19.067,53.595
+mouse,ileum,F,27.0,10,39.129,69.641
+mouse,ileum,M,6.0,8,-81.07,57.986
+mouse,ileum,M,12.0,8,62.38,89.847
+mouse,ileum,M,18.0,8,-15.536,46.153
+mouse,ileum,M,21.0,8,-97.563,68.521
+mouse,ileum,M,24.0,10,-14.882,70.265
+mouse,ileum,M,27.0,10,-0.874,50.692
+mouse,jejunum,F,6.0,8,-290.615,64.03
+mouse,jejunum,F,12.0,8,-196.325,60.673
+mouse,jejunum,F,18.0,8,-152.934,59.409
+mouse,jejunum,F,21.0,8,-95.756,75.997
+mouse,jejunum,F,24.0,10,-177.245,76.035
+mouse,jejunum,F,27.0,10,-161.45,70.512
+mouse,jejunum,M,6.0,8,-236.618,64.89
+mouse,jejunum,M,12.0,8,-190.756,35.888
+mouse,jejunum,M,18.0,8,-252.674,28.938
+mouse,jejunum,M,21.0,8,-329.709,47.461
+mouse,jejunum,M,24.0,10,-246.932,76.954
+mouse,jejunum,M,27.0,10,-182.498,64.337
+mouse,kidney,F,6.0,8,243.137,21.402
+mouse,kidney,F,12.0,8,259.839,59.998
+mouse,kidney,F,18.0,8,313.331,37.887
+mouse,kidney,F,21.0,8,274.353,57.874
+mouse,kidney,F,24.0,10,462.301,83.877
+mouse,kidney,F,27.0,10,567.66,68.825
+mouse,kidney,M,6.0,8,-256.458,77.055
+mouse,kidney,M,12.0,8,-171.777,39.392
+mouse,kidney,M,18.0,8,-149.624,66.525
+mouse,kidney,M,21.0,8,-125.698,60.889
+mouse,kidney,M,24.0,10,99.084,92.002
+mouse,kidney,M,27.0,9,49.861,75.835
+mouse,left atrium,F,6.0,8,264.241,64.192
+mouse,left atrium,F,12.0,8,422.329,58.22
+mouse,left atrium,F,18.0,8,491.735,66.137
+mouse,left atrium,F,21.0,8,602.771,62.475
+mouse,left atrium,F,24.0,10,437.867,40.112
+mouse,left atrium,F,27.0,10,643.918,53.657
+mouse,left atrium,M,6.0,8,302.249,50.597
+mouse,left atrium,M,12.0,8,382.049,33.521
+mouse,left atrium,M,18.0,8,418.262,62.691
+mouse,left atrium,M,21.0,8,440.042,37.746
+mouse,left atrium,M,24.0,10,426.426,72.874
+mouse,left atrium,M,27.0,10,459.554,39.878
+mouse,left ventricle,F,6.0,8,175.004,64.252
+mouse,left ventricle,F,12.0,8,279.894,36.094
+mouse,left ventricle,F,18.0,8,336.55,58.805
+mouse,left ventricle,F,21.0,8,400.968,77.602
+mouse,left ventricle,F,24.0,10,481.741,42.538
+mouse,left ventricle,F,27.0,10,426.67,61.904
+mouse,left ventricle,M,6.0,8,208.975,85.164
+mouse,left ventricle,M,12.0,8,431.996,46.217
+mouse,left ventricle,M,18.0,8,402.369,46.38
+mouse,left ventricle,M,21.0,8,453.527,33.505
+mouse,left ventricle,M,24.0,10,445.124,68.566
+mouse,left ventricle,M,27.0,10,494.692,73.176
+mouse,liver,F,6.0,8,-1581.532,83.346
+mouse,liver,F,12.0,7,-942.653,53.947
+mouse,liver,F,18.0,8,-924.798,80.536
+mouse,liver,F,21.0,8,-778.288,111.244
+mouse,liver,F,24.0,10,-690.64,110.24
+mouse,liver,F,27.0,9,-895.751,114.945
+mouse,liver,M,6.0,8,-2206.077,107.676
+mouse,liver,M,12.0,8,-1637.798,65.692
+mouse,liver,M,18.0,8,-1554.961,69.255
+mouse,liver,M,21.0,7,-1443.007,53.361
+mouse,liver,M,24.0,10,-1178.018,192.556
+mouse,liver,M,27.0,10,-974.889,106.846
+mouse,lymph node,F,6.0,8,1222.203,150.126
+mouse,lymph node,F,12.0,7,1421.936,93.513
+mouse,lymph node,F,18.0,8,1668.35,62.383
+mouse,lymph node,F,21.0,8,1845.22,138.15
+mouse,lymph node,F,24.0,10,2041.702,118.687
+mouse,lymph node,F,27.0,10,1729.167,99.476
+mouse,lymph node,M,6.0,6,1464.045,77.667
+mouse,lymph node,M,12.0,8,1607.584,115.134
+mouse,lymph node,M,18.0,8,1521.43,74.496
+mouse,lymph node,M,21.0,7,1714.9,84.786
+mouse,lymph node,M,24.0,9,1601.828,76.247
+mouse,lymph node,M,27.0,10,1653.088,84.947
+mouse,pituitary gland,F,6.0,8,-617.172,73.922
+mouse,pituitary gland,F,12.0,8,-419.967,42.365
+mouse,pituitary gland,F,18.0,4,-316.11,81.998
+mouse,pituitary gland,F,21.0,8,-317.91,45.293
+mouse,pituitary gland,F,24.0,10,-57.323,42.066
+mouse,pituitary gland,F,27.0,10,-117.582,53.145
+mouse,pituitary gland,M,6.0,8,-313.342,103.044
+mouse,pituitary gland,M,12.0,8,-384.897,104.633
+mouse,pituitary gland,M,18.0,8,-167.012,84.579
+mouse,pituitary gland,M,21.0,8,-204.811,89.862
+mouse,pituitary gland,M,24.0,10,-284.539,49.578
+mouse,pituitary gland,M,27.0,10,-23.542,40.854
+mouse,right atrium,F,6.0,8,371.2,140.161
+mouse,right atrium,F,12.0,7,722.079,147.622
+mouse,right atrium,F,18.0,8,706.516,123.348
+mouse,right atrium,F,21.0,8,708.777,63.979
+mouse,right atrium,F,24.0,10,802.33,89.015
+mouse,right atrium,F,27.0,10,928.539,75.272
+mouse,right atrium,M,6.0,8,553.845,74.996
+mouse,right atrium,M,12.0,8,708.491,88.092
+mouse,right atrium,M,18.0,8,594.442,146.056
+mouse,right atrium,M,21.0,6,520.307,68.913
+mouse,right atrium,M,24.0,10,864.956,132.608
+mouse,right atrium,M,27.0,10,885.506,114.27
+mouse,right ventricle,F,6.0,8,171.742,66.196
+mouse,right ventricle,F,12.0,8,473.223,26.461
+mouse,right ventricle,F,18.0,8,372.3,70.99
+mouse,right ventricle,F,21.0,8,512.878,61.033
+mouse,right ventricle,F,24.0,9,506.472,39.738
+mouse,right ventricle,F,27.0,9,513.499,37.386
+mouse,right ventricle,M,6.0,8,342.98,81.555
+mouse,right ventricle,M,12.0,8,428.27,49.551
+mouse,right ventricle,M,18.0,8,462.311,43.786
+mouse,right ventricle,M,21.0,8,522.293,34.248
+mouse,right ventricle,M,24.0,10,454.118,66.919
+mouse,right ventricle,M,27.0,9,573.762,75.174
+mouse,skin,F,6.0,6,855.122,120.038
+mouse,skin,F,12.0,7,807.476,102.46
+mouse,skin,F,18.0,7,881.949,84.879
+mouse,skin,F,21.0,7,1005.559,111.957
+mouse,skin,F,24.0,6,716.901,65.742
+mouse,skin,F,27.0,7,1060.567,56.427
+mouse,skin,M,6.0,7,659.056,123.743
+mouse,skin,M,12.0,7,910.447,74.213
+mouse,skin,M,18.0,6,950.258,49.657
+mouse,skin,M,21.0,6,891.215,53.522
+mouse,skin,M,24.0,8,767.177,69.121
+mouse,skin,M,27.0,6,685.088,81.005
+mouse,spleen,F,6.0,8,1413.269,72.686
+mouse,spleen,F,12.0,8,1590.44,93.665
+mouse,spleen,F,18.0,7,1593.312,87.636
+mouse,spleen,F,21.0,8,1665.719,53.001
+mouse,spleen,F,24.0,10,1623.144,57.485
+mouse,spleen,F,27.0,10,1542.402,57.457
+mouse,spleen,M,6.0,8,1712.803,71.764
+mouse,spleen,M,12.0,8,1771.077,81.848
+mouse,spleen,M,18.0,8,1623.949,58.405
+mouse,spleen,M,21.0,8,1465.313,36.923
+mouse,spleen,M,24.0,10,1641.465,73.104
+mouse,spleen,M,27.0,10,1689.586,52.981
+mouse,thymus,F,6.0,8,1072.397,62.89
+mouse,thymus,F,12.0,8,1250.859,60.599
+mouse,thymus,F,18.0,8,1503.182,72.927
+mouse,thymus,F,21.0,8,1476.764,69.696
+mouse,thymus,F,24.0,10,1563.772,58.54
+mouse,thymus,F,27.0,10,1740.358,50.369
+mouse,thymus,M,6.0,8,1123.977,48.517
+mouse,thymus,M,12.0,8,1148.546,53.642
+mouse,thymus,M,18.0,8,1368.553,43.87
+mouse,thymus,M,21.0,8,1305.202,75.157
+mouse,thymus,M,24.0,10,1518.972,74.925
+mouse,thymus,M,27.0,10,1766.217,78.433
+mouse,thyroid gland,F,6.0,8,447.551,80.059
+mouse,thyroid gland,F,12.0,8,758.191,74.458
+mouse,thyroid gland,F,18.0,8,1069.416,70.382
+mouse,thyroid gland,F,21.0,6,944.941,89.271
+mouse,thyroid gland,F,24.0,10,952.135,67.883
+mouse,thyroid gland,F,27.0,10,971.853,85.186
+mouse,thyroid gland,M,6.0,8,123.747,61.512
+mouse,thyroid gland,M,12.0,8,325.144,86.271
+mouse,thyroid gland,M,18.0,8,558.633,79.245
+mouse,thyroid gland,M,21.0,8,597.786,65.216
+mouse,thyroid gland,M,24.0,9,715.507,73.691
+mouse,thyroid gland,M,27.0,10,795.251,69.919
+rat,Peyer's patch,M,6.0,8,369.091,78.31
+rat,Peyer's patch,M,9.0,12,360.427,39.375
+rat,Peyer's patch,M,12.0,12,378.395,48.92
+rat,Peyer's patch,M,18.0,6,374.079,46.583
+rat,Peyer's patch,M,21.0,11,302.896,56.16
+rat,Peyer's patch,M,24.0,12,353.873,44.661
+rat,Peyer's patch,M,27.0,12,454.684,35.971
+rat,RPE and choroid,M,6.0,12,643.429,23.327
+rat,RPE and choroid,M,9.0,11,729.172,28.667
+rat,RPE and choroid,M,12.0,9,711.468,18.756
+rat,RPE and choroid,M,18.0,10,791.94,25.314
+rat,RPE and choroid,M,21.0,10,835.069,48.716
+rat,RPE and choroid,M,24.0,12,1018.851,35.666
+rat,RPE and choroid,M,27.0,11,899.641,53.09
+rat,bone marrow,M,6.0,12,844.001,33.267
+rat,bone marrow,M,9.0,12,901.74,39.129
+rat,bone marrow,M,12.0,12,932.272,19.385
+rat,bone marrow,M,18.0,12,917.096,40.22
+rat,bone marrow,M,21.0,12,1016.368,34.346
+rat,bone marrow,M,24.0,12,1071.585,51.941
+rat,bone marrow,M,27.0,12,913.887,33.073
+rat,cerebellum,M,6.0,12,-55.493,27.416
+rat,cerebellum,M,9.0,12,-60.074,23.275
+rat,cerebellum,M,12.0,12,-2.956,45.923
+rat,cerebellum,M,18.0,12,94.62,45.487
+rat,cerebellum,M,21.0,12,-5.464,42.761
+rat,cerebellum,M,24.0,12,10.755,58.791
+rat,cerebellum,M,27.0,10,48.739,33.354
+rat,colon,M,6.0,11,184.858,61.653
+rat,colon,M,9.0,12,261.396,78.639
+rat,colon,M,12.0,12,71.836,35.7
+rat,colon,M,18.0,6,358.386,72.562
+rat,colon,M,21.0,12,183.931,49.926
+rat,colon,M,24.0,12,266.849,64.122
+rat,colon,M,27.0,12,299.569,38.158
+rat,cornea,M,6.0,12,-433.399,29.344
+rat,cornea,M,9.0,12,-266.961,29.55
+rat,cornea,M,12.0,12,-468.007,32.578
+rat,cornea,M,18.0,12,-557.243,39.14
+rat,cornea,M,21.0,11,-490.903,32.098
+rat,cornea,M,24.0,12,-520.601,30.676
+rat,cornea,M,27.0,12,-355.376,54.097
+rat,cortex,M,6.0,12,599.52,47.417
+rat,cortex,M,9.0,2,436.868,180.124
+rat,cortex,M,12.0,2,735.345,84.565
+rat,cortex,M,18.0,11,690.956,50.567
+rat,cortex,M,21.0,7,630.756,36.57
+rat,cortex,M,24.0,4,720.865,55.267
+rat,cortex,M,27.0,9,701.624,51.353
+rat,duodenum,M,6.0,9,-351.026,55.412
+rat,duodenum,M,9.0,10,-285.125,46.367
+rat,duodenum,M,12.0,11,-498.397,48.785
+rat,duodenum,M,18.0,6,-411.566,32.305
+rat,duodenum,M,21.0,10,-496.33,33.184
+rat,duodenum,M,24.0,12,-303.12,62.541
+rat,duodenum,M,27.0,8,-258.298,47.611
+rat,femur,M,6.0,6,906.62,86.195
+rat,femur,M,9.0,12,973.989,38.04
+rat,femur,M,12.0,9,993.314,43.713
+rat,femur,M,18.0,12,1058.018,36.988
+rat,femur,M,21.0,8,1228.863,50.6
+rat,femur,M,24.0,12,1045.503,38.188
+rat,femur,M,27.0,9,1082.696,50.747
+rat,gWAT,M,6.0,12,742.178,76.619
+rat,gWAT,M,9.0,12,791.577,77.021
+rat,gWAT,M,12.0,12,804.302,58.572
+rat,gWAT,M,18.0,12,952.604,67.011
+rat,gWAT,M,21.0,13,970.748,86.047
+rat,gWAT,M,24.0,12,893.487,61.685
+rat,gWAT,M,27.0,10,850.212,63.844
+rat,hippocampus,M,6.0,12,385.296,54.214
+rat,hippocampus,M,9.0,12,436.599,38.355
+rat,hippocampus,M,12.0,12,453.214,25.775
+rat,hippocampus,M,18.0,12,466.452,63.814
+rat,hippocampus,M,21.0,13,414.316,42.944
+rat,hippocampus,M,24.0,12,552.21,30.211
+rat,hippocampus,M,27.0,12,531.277,39.606
+rat,hypothalamus,M,6.0,12,631.949,36.616
+rat,hypothalamus,M,9.0,12,559.039,40.902
+rat,hypothalamus,M,12.0,12,683.07,38.832
+rat,hypothalamus,M,18.0,12,782.04,62.629
+rat,hypothalamus,M,21.0,7,724.262,63.008
+rat,hypothalamus,M,24.0,11,739.028,45.115
+rat,hypothalamus,M,27.0,12,710.023,38.837
+rat,ileum,M,6.0,10,-338.821,43.55
+rat,ileum,M,9.0,12,-320.126,45.612
+rat,ileum,M,12.0,9,-193.065,63.566
+rat,ileum,M,18.0,6,-133.865,49.964
+rat,ileum,M,21.0,12,-74.541,69.107
+rat,ileum,M,24.0,11,-128.634,54.292
+rat,ileum,M,27.0,11,-85.912,36.899
+rat,iris,M,6.0,10,686.611,52.236
+rat,iris,M,9.0,12,600.352,62.721
+rat,iris,M,12.0,11,697.211,48.773
+rat,iris,M,18.0,12,639.599,57.689
+rat,iris,M,21.0,12,689.912,43.416
+rat,iris,M,24.0,11,711.289,31.056
+rat,iris,M,27.0,12,788.333,28.788
+rat,jejunum,M,6.0,12,-209.752,47.926
+rat,jejunum,M,9.0,11,-165.775,33.915
+rat,jejunum,M,12.0,11,-220.663,48.89
+rat,jejunum,M,18.0,6,-56.857,50.598
+rat,jejunum,M,21.0,13,-219.2,36.598
+rat,jejunum,M,24.0,10,-234.219,35.0
+rat,jejunum,M,27.0,12,-114.201,51.167
+rat,kidney,M,6.0,11,200.244,47.89
+rat,kidney,M,12.0,11,218.195,37.954
+rat,kidney,M,18.0,12,598.11,79.507
+rat,kidney,M,21.0,11,382.863,158.946
+rat,kidney,M,27.0,12,764.895,94.73
+rat,left atrium,M,6.0,12,-60.512,29.485
+rat,left atrium,M,9.0,12,-36.125,29.355
+rat,left atrium,M,12.0,11,43.939,51.439
+rat,left atrium,M,18.0,12,109.065,49.042
+rat,left atrium,M,21.0,13,69.045,20.172
+rat,left atrium,M,24.0,12,248.663,31.153
+rat,left atrium,M,27.0,12,176.439,61.531
+rat,left ventricle,M,6.0,12,-131.866,28.128
+rat,left ventricle,M,9.0,12,160.424,58.259
+rat,left ventricle,M,12.0,12,-7.314,40.587
+rat,left ventricle,M,18.0,12,118.535,48.388
+rat,left ventricle,M,21.0,13,213.327,35.504
+rat,left ventricle,M,24.0,12,253.354,44.105
+rat,left ventricle,M,27.0,12,386.487,23.063
+rat,lens,M,6.0,12,-528.59,44.954
+rat,lens,M,9.0,12,-505.826,45.79
+rat,lens,M,12.0,12,-453.934,58.498
+rat,lens,M,18.0,12,-392.771,48.214
+rat,lens,M,21.0,12,-445.592,59.385
+rat,lens,M,24.0,12,-324.888,40.686
+rat,lens,M,27.0,11,-380.949,55.871
+rat,liver,M,6.0,12,-1704.143,36.69
+rat,liver,M,9.0,12,-1715.178,33.741
+rat,liver,M,12.0,12,-1669.145,38.032
+rat,liver,M,18.0,11,-1553.806,37.843
+rat,liver,M,21.0,12,-1535.214,54.81
+rat,liver,M,24.0,12,-1580.104,35.382
+rat,liver,M,27.0,6,-1357.559,70.767
+rat,lymph node,M,6.0,11,1257.719,36.305
+rat,lymph node,M,9.0,9,1305.235,29.428
+rat,lymph node,M,12.0,12,1347.858,27.529
+rat,lymph node,M,18.0,6,1362.054,52.161
+rat,lymph node,M,21.0,12,1394.265,40.268
+rat,lymph node,M,24.0,12,1377.727,49.412
+rat,lymph node,M,27.0,11,1367.389,34.476
+rat,retina,M,6.0,12,-556.028,33.449
+rat,retina,M,9.0,12,-516.414,22.772
+rat,retina,M,12.0,12,-534.167,41.309
+rat,retina,M,18.0,12,-568.209,30.123
+rat,retina,M,21.0,13,-371.822,32.087
+rat,retina,M,24.0,12,-340.406,25.926
+rat,retina,M,27.0,12,-522.604,30.624
+rat,right atrium,M,6.0,11,-29.231,56.816
+rat,right atrium,M,9.0,12,64.569,45.036
+rat,right atrium,M,12.0,12,196.762,47.426
+rat,right atrium,M,18.0,11,106.574,48.292
+rat,right atrium,M,21.0,12,39.871,50.406
+rat,right atrium,M,24.0,12,205.2,53.157
+rat,right atrium,M,27.0,12,216.366,40.667
+rat,right ventricle,M,6.0,12,207.951,37.16
+rat,right ventricle,M,9.0,11,237.001,31.898
+rat,right ventricle,M,12.0,12,256.815,45.387
+rat,right ventricle,M,18.0,10,276.844,36.461
+rat,right ventricle,M,21.0,12,327.713,23.134
+rat,right ventricle,M,24.0,11,410.527,40.368
+rat,right ventricle,M,27.0,12,329.471,37.494
+rat,spinal cord,M,6.0,12,743.239,74.315
+rat,spinal cord,M,9.0,12,859.078,43.167
+rat,spinal cord,M,12.0,12,849.66,53.398
+rat,spinal cord,M,18.0,12,869.628,45.98
+rat,spinal cord,M,21.0,13,1125.373,48.348
+rat,spinal cord,M,24.0,12,1080.988,48.553
+rat,spinal cord,M,27.0,12,1139.879,38.977
+rat,spleen,M,6.0,12,1096.423,32.657
+rat,spleen,M,9.0,12,1201.262,41.288
+rat,spleen,M,12.0,12,1270.705,38.95
+rat,spleen,M,18.0,12,1174.099,38.849
+rat,spleen,M,21.0,13,1216.524,30.837
+rat,spleen,M,24.0,12,1070.193,43.543
+rat,spleen,M,27.0,12,1156.643,65.359
+rat,thymus,M,6.0,11,887.748,37.636
+rat,thymus,M,9.0,12,958.698,43.443
+rat,thymus,M,12.0,11,1076.452,38.112
+rat,thymus,M,18.0,6,886.962,77.205
+rat,thymus,M,21.0,13,1299.205,33.188
+rat,thymus,M,24.0,12,1286.574,62.762
+rat,thymus,M,27.0,12,1100.551,40.728
+rat,trabecular meshwork,M,6.0,12,634.959,33.293
+rat,trabecular meshwork,M,9.0,12,605.312,38.647
+rat,trabecular meshwork,M,12.0,7,664.262,55.84
+rat,trabecular meshwork,M,18.0,12,554.706,22.742
+rat,trabecular meshwork,M,21.0,13,715.59,49.461
+rat,trabecular meshwork,M,24.0,12,740.614,39.126
+rat,trabecular meshwork,M,27.0,12,722.077,37.335
