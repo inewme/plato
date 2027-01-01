@@ -57,8 +57,8 @@
 
   <rect x="36" y="470" width="356" height="150" rx="8" fill="#f2f6fb" stroke="#d6dfec"/>
   <text x="50" y="496" class="h2">W/lifespan — four measured species</text>
-  <text x="50" y="522" class="body">mouse 2–4% · rat 0.7–2%</text>
-  <text x="50" y="542" class="body">dog 3–12% · human 2.5–7.5%</text>
+  <text x="50" y="522" class="body">mouse 2–4% · rat 0.2–2%</text>
+  <text x="50" y="542" class="body">dog 2–12% · human 2.5–7.5%</text>
   <text x="50" y="562" class="body">(rhesus 3–12%, estimate-grade)</text>
   <text x="50" y="588" class="small">hypothesis-level observable · a small, order-consistent</text>
   <text x="50" y="604" class="small">slice of lifespan — the brain-plasticity window;</text>

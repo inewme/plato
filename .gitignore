@@ -2,3 +2,8 @@
 __pycache__/
 docs/eLife/response_to_review.md
 docs/eLife/cover_letter_draft.md
+archive/
+notebooks/**/_out/
+notebooks/**/_err/
+notebooks/**/_run*/
+results/**/_recompute_cache/
